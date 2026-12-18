@@ -54,6 +54,7 @@ Ne pas forcer artificiellement le quota rubrique par rubrique.
 ### Questions strictement identiques
 - Une même question (énoncé strictement identique) peut figurer dans **3 matchs au maximum**, le match d'origine compris.
 - Elle ne figure **jamais deux fois dans le même match**.
+- Les formules dont le sujet est fixé par la question précédente (Cantonade : « En quelle année mourut-il ? », rubrique Identification : « Qui suis-je ? ») ne comptent pas comme répétition tant que le sujet diffère.
 
 ### Quasi-doublons (toujours interdits)
 Interdit :
