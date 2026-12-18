@@ -7,7 +7,7 @@ Banque de matchs de Génie en herbe pour interclasse scolaire.
 - 96 questions par match
 - format Q puis R
 - environ 70 % de réponses en noms propres
-- aucune répétition ni quasi-doublon
+- aucun quasi-doublon ; une question strictement identique figure dans 3 matchs au maximum, jamais deux fois dans le même match
 - réponses courtes et arbitrables
 - véracité prioritaire
 
