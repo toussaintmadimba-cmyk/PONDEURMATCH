@@ -50,10 +50,17 @@ Les rubriques Langage et certaines questions scientifiques peuvent naturellement
 Ne pas forcer artificiellement le quota rubrique par rubrique.
 
 ## 5. Anti-répétition
+
+### Questions strictement identiques
+- Une même question (énoncé strictement identique) peut figurer dans **3 matchs au maximum**, le match d'origine compris.
+- Elle ne figure **jamais deux fois dans le même match**.
+- Les formules dont le sujet est fixé par la question précédente (Cantonade : « En quelle année mourut-il ? », rubrique Identification : « Qui suis-je ? ») ne comptent pas comme répétition tant que le sujet diffère.
+
+### Quasi-doublons (toujours interdits)
 Interdit :
-- même question ;
 - même fait testé avec formulation inversée ;
 - même exercice avec seulement des nombres changés ;
+- même question reformulée (quasi-doublon) ;
 - recyclage excessif d'un même personnage, pays, œuvre ou notion.
 
 Chaque question reçoit un identifiant de fait dans le registre interne.
