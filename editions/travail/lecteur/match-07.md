@@ -10,15 +10,15 @@
 
 ## 1. MANCHETTE A - ÉQUIPE A
 
-**Q1.** Au 6 octobre 2026, quelle est la capitale des Seychelles ?
+**Q1.** Au 19 décembre 2026, quelle est la capitale des Seychelles ?
 
-**Q2.** Au 6 octobre 2026, quelle monnaie a cours légal au Rwanda ?
+**Q2.** Au 19 décembre 2026, quelle monnaie a cours légal au Rwanda ?
 
 ## 2. MANCHETTE B - ÉQUIPE B
 
-**Q1.** Au 6 octobre 2026, quelle est la capitale du Kirghizistan ?
+**Q1.** Au 19 décembre 2026, quelle est la capitale du Kirghizistan ?
 
-**Q2.** Au 6 octobre 2026, quelle est la capitale du Guyana ?
+**Q2.** Au 19 décembre 2026, quelle est la capitale du Guyana ?
 
 ## 3. SPORTS ET JEUX
 
@@ -52,7 +52,7 @@
 
 **Q2.** Quel préfixe signifie « contre » dans le mot « antidote » ?
 
-**Q3.** Quel suffixe forme le nom de profession dans « boulanger » ?
+**Q3.** Quel suffixe forme le nom de métier dans « jardinier » ?
 
 **Q4.** Quel suffixe retrouve-t-on dans « rapidement » pour former un adverbe ?
 
@@ -100,7 +100,7 @@
 
 **Q3.** Où suis-je ? Archipel équatorien de l’océan Pacifique associé aux observations de Charles Darwin.
 
-**Q4.** Que suis-je ? Je suis le plus grand désert chaud d’Asie, couvrant notamment une partie de la Mongolie et de la Chine.
+**Q4.** Que suis-je ? Je suis un désert froid et pierreux qui s'étend sur le sud de la Mongolie et le nord de la Chine.
 
 **Q5.** Où suis-je ? Capitale péruvienne fondée par Francisco Pizarro en 1535.
 
@@ -234,7 +234,7 @@
 
 **Q1.** Quelle est la capitale du Portugal ?
 
-**Q2.** Quel écrivain tchèque est l’auteur de La Métamorphose ?
+**Q2.** Quel écrivain de langue allemande né à Prague est l'auteur de La Métamorphose ?
 
 **Q3.** Quelle ville espagnole est célèbre pour l’Alhambra ?
 

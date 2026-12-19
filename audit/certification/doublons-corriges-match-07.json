@@ -1,0 +1,111 @@
+{
+  "match": 7,
+  "replaced_question_count": 7,
+  "items": [
+    {
+      "id": "M07-R01-Q01",
+      "before": {
+        "question": "Au 6 octobre 2026, quelle est la capitale des Seychelles ?",
+        "answer": "Victoria",
+        "fact_id": "seychelles-capital-victoria"
+      },
+      "after": {
+        "question": "Au 19 décembre 2026, quelle est la capitale des Seychelles ?",
+        "answer": "Victoria",
+        "fact_id": "seychelles-capital-victoria"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Date de consultation alignée sur la vérification du 19 décembre 2026."
+    },
+    {
+      "id": "M07-R01-Q02",
+      "before": {
+        "question": "Au 6 octobre 2026, quelle monnaie a cours légal au Rwanda ?",
+        "answer": "Franc rwandais",
+        "fact_id": "rwanda-currency-franc"
+      },
+      "after": {
+        "question": "Au 19 décembre 2026, quelle monnaie a cours légal au Rwanda ?",
+        "answer": "Franc rwandais",
+        "fact_id": "rwanda-currency-franc"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Date de consultation alignée sur la vérification du 19 décembre 2026."
+    },
+    {
+      "id": "M07-R02-Q01",
+      "before": {
+        "question": "Au 6 octobre 2026, quelle est la capitale du Kirghizistan ?",
+        "answer": "Bichkek",
+        "fact_id": "kyrgyzstan-capital-bishkek"
+      },
+      "after": {
+        "question": "Au 19 décembre 2026, quelle est la capitale du Kirghizistan ?",
+        "answer": "Bichkek",
+        "fact_id": "kyrgyzstan-capital-bishkek"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Date de consultation alignée sur la vérification du 19 décembre 2026."
+    },
+    {
+      "id": "M07-R02-Q02",
+      "before": {
+        "question": "Au 6 octobre 2026, quelle est la capitale du Guyana ?",
+        "answer": "Georgetown",
+        "fact_id": "guyana-capital-georgetown"
+      },
+      "after": {
+        "question": "Au 19 décembre 2026, quelle est la capitale du Guyana ?",
+        "answer": "Georgetown",
+        "fact_id": "guyana-capital-georgetown"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Date de consultation alignée sur la vérification du 19 décembre 2026."
+    },
+    {
+      "id": "M07-R05-Q03",
+      "before": {
+        "question": "Quel suffixe forme le nom de profession dans « boulanger » ?",
+        "answer": "-er",
+        "fact_id": "suffix-boulanger-er"
+      },
+      "after": {
+        "question": "Quel suffixe forme le nom de métier dans « jardinier » ?",
+        "answer": "-ier",
+        "fact_id": "suffix-boulanger-er"
+      },
+      "decision": "QUESTION_ET_REPONSE_REFORMULEES",
+      "justification": "Réponse concurrente : « boulanger » est analysé tantôt avec -ier (feminin boulangère), tantôt avec -er; le mot « jardinier » (jardin + -ier) ne laisse aucune ambiguïté."
+    },
+    {
+      "id": "M07-R09-Q04",
+      "before": {
+        "question": "Que suis-je ? Je suis le plus grand désert chaud d’Asie, couvrant notamment une partie de la Mongolie et de la Chine.",
+        "answer": "Désert de Gobi",
+        "fact_id": "gobi-desert-mongolia-china"
+      },
+      "after": {
+        "question": "Que suis-je ? Je suis un désert froid et pierreux qui s'étend sur le sud de la Mongolie et le nord de la Chine.",
+        "answer": "Désert de Gobi",
+        "fact_id": "gobi-desert-mongolia-china"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Énoncé inexact : le Gobi n'est pas un désert chaud (hivers jusqu'à -40 °C) et le superlatif « plus grand désert d'Asie » est contestable (le désert d'Arabie est plus vaste). Reformulation sans superlatif; même réponse."
+    },
+    {
+      "id": "M07-R20-Q02",
+      "before": {
+        "question": "Quel écrivain tchèque est l’auteur de La Métamorphose ?",
+        "answer": "Franz Kafka",
+        "fact_id": "kafka-metamorphosis"
+      },
+      "after": {
+        "question": "Quel écrivain de langue allemande né à Prague est l'auteur de La Métamorphose ?",
+        "answer": "Franz Kafka",
+        "fact_id": "kafka-metamorphosis"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Précision de nationalité : Kafka est un écrivain de langue allemande né à Prague, sujet austro-hongrois; « tchèque » prête à discussion."
+    }
+  ]
+}

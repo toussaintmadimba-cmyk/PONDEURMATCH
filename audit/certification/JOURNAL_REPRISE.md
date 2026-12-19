@@ -62,3 +62,5 @@ Branche qc/niveau-1-certification, PR #1 en brouillon. Ne pas fusionner vers mai
 
 
 2026-12-19 : match 06 terminé (96 VALIDE_FINAL, 68 noms propres, 9 reformulations, 5 quasi-doublons ouverts vers M09/M10/M16/M25). Attente de l'accord avant M07.
+
+2026-12-19 : match 07 terminé (96 VALIDE_FINAL, 68 noms propres, 7 reformulations, 3 quasi-doublons ouverts vers M09/M10/M28). Attente de l'accord avant M08.

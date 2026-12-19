@@ -1,0 +1,16 @@
+{
+  "match": 7,
+  "reviewed_at": "2026-12-19",
+  "cantonades": {
+    "R06": "Mère Teresa: identité par le nom de naissance Anjezë Gonxhe Bojaxhiu et l'action auprès des plus démunis. Q1 ne donne ni la ville, ni le pays, ni la congrégation, ni l'année du Nobel. Skopje, Inde, Missionnaires de la Charité et 1979 sont demandés dans cet ordre, sans se révéler mutuellement.",
+    "R16": "Ibn Khaldoun: identité par l'historien-philosophe maghrébin pionnier de la réflexion sur les sociétés et les États. Q1 ne donne ni la ville de naissance, ni le titre de l'ouvrage, ni la ville égyptienne, ni le siècle. Tunis, Muqaddima, Le Caire et XIVe siècle restent indépendants; Muqaddima n'apparaît qu'après sa propre question."
+  },
+  "relais": {
+    "R15": "Quatre scientifiques distinctes: Dorothy Hodgkin (cristallographie, Nobel de chimie 1964), Barbara McClintock (éléments génétiques mobiles, Nobel 1983), Chien-Shiung Wu (non-conservation de la parité), Emmy Noether (théorème reliant symétries et lois de conservation). Diacritiques et variantes traités.",
+    "R17": "Quatre fleuves distincts: Niger, Orange, Sénégal, Limpopo. Chaque énoncé donne une relation géographique différente (traversée, frontière Afrique du Sud-Namibie, frontière avec le pays de Dakar, traversée Afrique du Sud-Mozambique). Limpopo : « traverse notamment » retenu, le fleuve formant aussi des frontières."
+  },
+  "identification": "Robert Mugabe: 40 points naissance à Kutama en 1924; 30 points figure de la ZANU pendant la lutte de libération; 20 points victoire de la ZANU aux élections de 1980; 10 points Premier ministre puis président du Zimbabwe. Quatre preuves 40/30/20/10.",
+  "oral_reading": "RELECTURE_INTELLECTUELLE_TERMINEE",
+  "arbitration_simulation": "96 énoncés, réponses, variantes et décisions relus. Horus (Ra est aussi représenté avec une tête de faucon), Largo (tempo lent et large; Grave, plus lent encore, n'est pas la réponse attendue), 147 (break maximal au snooker, balle libre exclue), Limpopo, Victoria (Seychelles), Georgetown et Gobi (énoncé reformulé) examinés pour réponses concurrentes. Lecture intellectuelle uniquement, sans répétition physique avec élèves.",
+  "status": "CONTROLE_EDITORIAL_TERMINE"
+}

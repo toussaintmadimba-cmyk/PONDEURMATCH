@@ -7,7 +7,7 @@ Acquis conservés : matchs 01–06, 576 fiches et douze PDF contrôlés; audit g
 - [x] Étape 1 : match 04 — TERMINÉE.
 - [x] Étape 2 : match 05 — TERMINÉE le 19 décembre 2026.
 - [x] Étape 3 : match 06 — TERMINÉE le 19 décembre 2026.
-- [ ] Étape 4 : match 07 — attendre l’accord après l’étape 3.
+- [x] Étape 4 : match 07 terminé; attendre l’accord avant le match 08.
 - [ ] Étape 5 : match 08 — attendre l’accord après l’étape 4.
 - [ ] Étape 6 : match 09 — attendre l’accord après l’étape 5.
 - [ ] Étape 7 : match 10 — attendre l’accord après l’étape 6.
@@ -54,6 +54,18 @@ Résultats : faits/arbitrage/final 96/96; intégrité 193/193; certification glo
 - [x] 96 réponses classées; 68 noms propres.
 - [x] Synchronisation, tests exécutés (intégrité 193/193; strict : aucun échec propre à M01–M06).
 - [x] Rapport MATCH_06.md et deux PDF rendus et inspectés (6 et 27 pages).
+- [x] Enregistrement GitHub vérifié sur qc/niveau-1-certification (commit dc13e6c).
+
+## Validations de l’étape 4
+
+- [x] Accord utilisateur (« LANCES M07 ») et lecture complète des 96 Q/R et des 20 rubriques.
+- [x] 96 preuves documentaires individuelles consignées; 7 questions reformulées (voir doublons-corriges-match-07.json).
+- [x] Arbitrage complet (96/96 décisions consignées).
+- [x] Déduplication : 404 paires closes le 19 décembre 2026; 3 paires quasi-doublons laissées ouvertes, à traiter dans M09, M10 et M28 (voir MATCH_07.md).
+- [x] Langage A/B, cantonades, relais, quatre indices 40/30/20/10.
+- [x] 96 réponses classées; 68 noms propres.
+- [x] Synchronisation, tests exécutés (intégrité 193/193; strict : aucun échec propre à M01–M07).
+- [x] Rapport MATCH_07.md et deux PDF rendus et inspectés (6 et 30 pages).
 - [ ] Enregistrement GitHub vérifié sur qc/niveau-1-certification.
 
-Ne pas lancer M07 sans un nouvel accord après clôture de cette étape.
+Ne pas lancer M08 sans un nouvel accord après clôture de cette étape.
