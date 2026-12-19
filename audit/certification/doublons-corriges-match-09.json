@@ -1,0 +1,216 @@
+{
+  "match": 9,
+  "replaced_question_count": 14,
+  "items": [
+    {
+      "id": "M09-R01-Q01",
+      "before": {
+        "question": "Au 7 octobre 2026, quelle est la capitale du Lesotho ?",
+        "answer": "Maseru",
+        "fact_id": "lesotho-capital"
+      },
+      "after": {
+        "question": "Au 19 décembre 2026, quelle est la capitale du Lesotho ?",
+        "answer": "Maseru",
+        "fact_id": "lesotho-capital"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Date de consultation alignée sur la vérification du 19 décembre 2026."
+    },
+    {
+      "id": "M09-R01-Q02",
+      "before": {
+        "question": "Au 7 octobre 2026, quelle monnaie a cours légal au Kenya ?",
+        "answer": "Shilling kényan",
+        "fact_id": "kenya-shilling-currency"
+      },
+      "after": {
+        "question": "Au 19 décembre 2026, quelle est la monnaie nationale du Kenya ?",
+        "answer": "Shilling kényan",
+        "fact_id": "kenya-shilling-currency"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Date de consultation alignée sur la vérification du 19 décembre 2026. « Cours légal » est remplacé par « monnaie nationale », formulation alignée sur les autres Manchettes."
+    },
+    {
+      "id": "M09-R02-Q01",
+      "before": {
+        "question": "Au 7 octobre 2026, quelle est la capitale de la Papouasie-Nouvelle-Guinée ?",
+        "answer": "Port Moresby",
+        "fact_id": "png-capital"
+      },
+      "after": {
+        "question": "Au 19 décembre 2026, quelle est la capitale de la Papouasie-Nouvelle-Guinée ?",
+        "answer": "Port Moresby",
+        "fact_id": "png-capital"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Date de consultation alignée sur la vérification du 19 décembre 2026."
+    },
+    {
+      "id": "M09-R02-Q02",
+      "before": {
+        "question": "Au 7 octobre 2026, quelle est la capitale de l'Azerbaïdjan ?",
+        "answer": "Bakou",
+        "fact_id": "azerbaijan-capital"
+      },
+      "after": {
+        "question": "Au 19 décembre 2026, quelle est la capitale de l'Azerbaïdjan ?",
+        "answer": "Bakou",
+        "fact_id": "azerbaijan-capital"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Date de consultation alignée sur la vérification du 19 décembre 2026."
+    },
+    {
+      "id": "M09-R03-Q05",
+      "before": {
+        "question": "Quel sport de combat japonais attribue notamment des ippons ?",
+        "answer": "Judo",
+        "fact_id": "judo-ippon"
+      },
+      "after": {
+        "question": "Quel sport de combat japonais, fondé par Jigorō Kanō en 1882, attribue notamment des ippons ?",
+        "answer": "Judo",
+        "fact_id": "judo-ippon"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "L'énoncé initial admettait plusieurs réponses : l'ippon est aussi un score du karaté, du kendo et du jujitsu. L'ajout du fondateur Jigorō Kanō désigne le judo seul."
+    },
+    {
+      "id": "M09-R05-Q04",
+      "before": {
+        "question": "Quel est le féminin de « époux » ?",
+        "answer": "Épouse",
+        "fact_id": "feminine-epoux"
+      },
+      "after": {
+        "question": "Quel est le féminin d’« époux » ?",
+        "answer": "Épouse",
+        "fact_id": "feminine-epoux"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Correction typographique : élision devant voyelle (« d’époux » et non « de époux »)."
+    },
+    {
+      "id": "M09-R06-Q02",
+      "before": {
+        "question": "Dans quel pays africain se trouve Lambaréné ?",
+        "answer": "Gabon",
+        "fact_id": "schweitzer-gabon"
+      },
+      "after": {
+        "question": "Dans quel pays africain fonda-t-il son célèbre hôpital ?",
+        "answer": "Gabon",
+        "fact_id": "schweitzer-gabon"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "L'énoncé initial (« Dans quel pays africain se trouve Lambaréné ? ») nommait la ville, réponse de la question 3 : la cantonade n'était pas indépendante. Le nouvel énoncé ne donne plus le nom de la ville."
+    },
+    {
+      "id": "M09-R06-Q04",
+      "before": {
+        "question": "En quelle année reçut-il le prix Nobel de la paix ?",
+        "answer": "1952",
+        "fact_id": "schweitzer-nobel-year-1952"
+      },
+      "after": {
+        "question": "Quel est le millésime du prix Nobel de la paix qui lui fut décerné ?",
+        "answer": "1952",
+        "fact_id": "schweitzer-nobel-year-1952"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Le prix Nobel de la paix 1952 a été réservé en 1952 puis remis le 10 décembre 1953 : « en quelle année reçut-il » était ambigu entre 1952 et 1953. L'énoncé vise désormais le millésime du prix."
+    },
+    {
+      "id": "M09-R09-Q02",
+      "before": {
+        "question": "Où suis-je ? Ville égyptienne célèbre pour les pyramides de Khéops, Khéphren et Mykérinos.",
+        "answer": "Gizeh",
+        "fact_id": "giza-pyramids-city"
+      },
+      "after": {
+        "question": "Où suis-je ? Ville égyptienne de Haute-Égypte, bâtie sur le Nil près des temples de Karnak et de la Vallée des Rois.",
+        "answer": "Louxor",
+        "fact_id": "luxor-karnak-nile-city"
+      },
+      "decision": "QUESTION_ET_REPONSE_REFORMULEES",
+      "justification": "Quasi-doublon fermé par remplacement : l'ancienne réponse « Gizeh » (pyramides de Khéops, Khéphren et Mykérinos) répétait, avec le même fait, la question M06-R11-Q06 (banlieue du Caire où se trouvent les pyramides). Nouvelle réponse : Louxor, choisie après vérification qu'aucun autre match du niveau 1 ne la demande."
+    },
+    {
+      "id": "M09-R09-Q04",
+      "before": {
+        "question": "Où suis-je ? Ville du nord du Portugal située à l'embouchure du Douro, célèbre pour ses ponts ?",
+        "answer": "Porto",
+        "fact_id": "porto-mouth-douro-bridges"
+      },
+      "after": {
+        "question": "Où suis-je ? Ville du nord du Portugal située à l'embouchure du Douro, célèbre pour ses ponts.",
+        "answer": "Porto",
+        "fact_id": "porto-mouth-douro-bridges"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Correction typographique : le point d'interrogation final de l'énoncé était fautif."
+    },
+    {
+      "id": "M09-R11-Q10",
+      "before": {
+        "question": "Quel organe humain produit la bile ?",
+        "answer": "Foie",
+        "fact_id": "liver-produces-bile"
+      },
+      "after": {
+        "question": "Quel est l'os le plus long du corps humain ?",
+        "answer": "Fémur",
+        "fact_id": "femur-longest-bone"
+      },
+      "decision": "QUESTION_ET_REPONSE_REFORMULEES",
+      "justification": "Quasi-doublon fermé par remplacement : l'ancienne question « Quel organe humain produit la bile ? » (réponse Foie) répétait M07-R11-Q10 avec le même fait. Un premier remplacement par le cœur répétait M02-R11-Q10 (organe qui pompe le sang); remplacement définitif par un fait non encore posé au niveau 1 (le fémur, os de la cuisse)."
+    },
+    {
+      "id": "M09-R12-Q05",
+      "before": {
+        "question": "Quel musicien congolais est connu comme le fondateur de l'OK Jazz ?",
+        "answer": "Franco Luambo",
+        "fact_id": "franco-luambo-ok-jazz"
+      },
+      "after": {
+        "question": "Quel guitariste congolais, surnommé « le Grand Maître de la musique zaïroise », co-fonda en 1956 l'orchestre OK Jazz ?",
+        "answer": "Franco Luambo",
+        "fact_id": "franco-luambo-ok-jazz"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Exactitude : l'énoncé d'origine présentait Franco comme « le fondateur » de l'OK Jazz, alors que l'orchestre fut fondé en 1956 par plusieurs musiciens (dont Vicky Longomba et Jean Serge Essous). La question précise désormais « co-fonda » et ajoute le surnom qui identifie Franco sans ambiguïté."
+    },
+    {
+      "id": "M09-R16-Q03",
+      "before": {
+        "question": "Quel lac d'Afrique orientale explora-t-il en partie au cours de ses voyages ?",
+        "answer": "Lac Malawi",
+        "fact_id": "livingstone-lake-malawi"
+      },
+      "after": {
+        "question": "Quel grand lac d'Afrique orientale atteignit-il en 1859 en remontant la rivière Shire ?",
+        "answer": "Lac Malawi",
+        "fact_id": "livingstone-lake-malawi"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Ambiguïté : l'énoncé d'origine (« quel lac d'Afrique orientale explora-t-il en partie ») admettait plusieurs lacs explorés par Livingstone (Tanganyika, Bangweulu, Mweru, Ngami). La question vise désormais sans équivoque le lac atteint en 1859 par la Shire, le lac Nyassa (actuel lac Malawi)."
+    },
+    {
+      "id": "M09-R19-Q01",
+      "before": {
+        "question": "40 points : Je suis né en 1913 au Nyassaland. 30 points : Médecin et homme politique, je deviens une figure majeure de la lutte anticoloniale. 20 points : Je dirige le Malawi après son indépendance en 1964. 10 points : Mon prénom est Hastings. Qui suis-je ?",
+        "answer": "Hastings Banda",
+        "fact_id": "hastings-banda-identification"
+      },
+      "after": {
+        "question": "40 points : Je suis né près de Kasungu, dans l'actuel Malawi, à une date que les historiens ne savent pas fixer avec certitude, et j'ai étudié aux États-Unis puis à Édimbourg. 30 points : Médecin installé en Grande-Bretagne puis en Gold Coast, je rentre au pays pour conduire la lutte anticoloniale. 20 points : Je dirige le Malawi à son indépendance en 1964 et le gouverne jusqu'en 1994. 10 points : Mon prénom est Hastings. Qui suis-je ?",
+        "answer": "Hastings Banda",
+        "fact_id": "hastings-banda-identification"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Exactitude : l'énoncé d'origine donnait « né en 1913 », date inexacte (les sources donnent entre 1896 et 1906 environ, la date de naissance de Banda étant incertaine). L'indice de 40 points est réécrit sans année précise; les autres indices sont reformulés et vérifiés (médecin au Royaume-Uni et en Gold Coast, retour au pays, indépendance 1964, pouvoir jusqu'en 1994)."
+    }
+  ]
+}

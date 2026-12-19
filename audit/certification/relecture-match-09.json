@@ -1,0 +1,16 @@
+{
+  "match": 9,
+  "reviewed_at": "2026-12-19",
+  "cantonades": {
+    "R06": "Albert Schweitzer: identité par le médecin et philosophe alsacien fondateur d'un hôpital en Afrique centrale. Q2 reformulée (« Dans quel pays africain… ») pour ne plus révéler la réponse de Q3 (Lambaréné); Q4 reformulée en « millésime du prix Nobel de la paix » (année 1952, prix remis en 1953 : ambiguïté levée); Gabon, Lambaréné, 1952 et Kaysersberg restent indépendants.",
+    "R16": "David Livingstone: identité par le missionnaire et explorateur écossais des chutes Victoria. Q3 reformulée (lac atteint en 1859 par la Shire) car « explora en partie » admettait Tanganyika, Bangweulu, Mweru ou Ngami; Kalahari, lac Malawi, ville de Livingstone et 1873 restent indépendants."
+  },
+  "relais": {
+    "R15": "Lauréats scientifiques, quatre lauréats distincts: Yukawa (physique 1949), Pauling (chimie 1954, paix 1962), Raman (physique 1930), Goeppert-Mayer (physique 1963). Chaque énoncé donne un prix, une année et un motif propres.",
+    "R17": "Capitales d'Europe, quatre capitales distinctes: Riga, Bratislava, Chișinău, Podgorica (Cetinje reste « ancienne capitale royale » du Monténégro)."
+  },
+  "identification": "Hastings Banda: 40 points né près de Kasungu (actuel Malawi), date de naissance incertaine, études aux États-Unis puis à Édimbourg; 30 points médecin en Grande-Bretagne puis en Gold Coast, retour au pays pour la lutte anticoloniale; 20 points chef du Malawi de l'indépendance (1964) à 1994; 10 points prénom Hastings. L'indice d'origine « né en 1913 » était inexact (les sources donnent des dates entre 1896 et 1906 environ) et a été retiré. Quatre preuves 40/30/20/10.",
+  "oral_reading": "RELECTURE_INTELLECTUELLE_TERMINEE",
+  "arbitration_simulation": "96 énoncés, réponses, variantes et décisions relus. Points examinés pour réponses concurrentes: Franco (OK Jazz co-fondé en 1956 avec d'autres musiciens; question reformulée en « co-fonda »), Banda (date de naissance incertaine), Yukawa/Pauling/Raman/Goeppert-Mayer (années de prix et partages vérifiés), Teide (3 715 ou 3 718 m selon les sources; l'altitude n'est pas demandée), Hermès (Iris est aussi messagère, mais l'énoncé demande un dieu), Podgorica (capitale; Cetinje capitale royale historique). Lecture intellectuelle uniquement, sans répétition physique avec élèves.",
+  "status": "CONTROLE_EDITORIAL_TERMINE"
+}

@@ -9,7 +9,7 @@ Acquis conservés : matchs 01–06, 576 fiches et douze PDF contrôlés; audit g
 - [x] Étape 3 : match 06 — TERMINÉE le 19 décembre 2026.
 - [x] Étape 4 : match 07 — TERMINÉE le 19 décembre 2026.
 - [x] Étape 5 : match 08 terminé; attendre l’accord avant le match 09.
-- [ ] Étape 6 : match 09 — attendre l’accord après l’étape 5.
+- [x] Étape 6 : match 09 terminé; attendre l’accord avant le match 10.
 - [ ] Étape 7 : match 10 — attendre l’accord après l’étape 6.
 - [ ] Étape 8 : audit transversal des 960 questions contre les 30 matchs.
 - [ ] Étape 9 : génération et inspection des 21 PDF officiels.
@@ -83,3 +83,17 @@ Ne pas lancer M08 sans un nouvel accord après clôture de cette étape.
 - [x] Enregistrement GitHub vérifié sur qc/niveau-1-certification (commit b6b645e).
 
 Ne pas lancer M09 sans un nouvel accord après clôture de cette étape.
+
+## Validations de l’étape 6
+
+- [x] Accord utilisateur (« LANCES M09 ») et lecture complète des 96 Q/R et des 20 rubriques.
+- [x] 96 preuves documentaires individuelles consignées; 14 questions reformulées (voir doublons-corriges-match-09.json).
+- [x] Arbitrage complet (96/96 décisions consignées).
+- [x] Déduplication : 260 paires candidates closes le 19 décembre 2026; aucune paire M09 laissée ouverte.
+- [x] Langage A/B, cantonades, relais, quatre indices 40/30/20/10 (indice « né en 1913 » corrigé).
+- [x] 96 réponses classées; 69 noms propres.
+- [x] Synchronisation, tests exécutés le 19 décembre 2026 (intégrité 193/193; strict : aucun échec propre à M01–M09, restent M10 et la clôture globale des alertes).
+- [x] Rapport MATCH_09.md et deux PDF rendus et inspectés (5 et 32 pages).
+- [ ] Enregistrement GitHub à vérifier sur qc/niveau-1-certification.
+
+Ne pas lancer M10 sans un nouvel accord après clôture de cette étape.

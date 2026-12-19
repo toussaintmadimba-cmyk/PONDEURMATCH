@@ -8,18 +8,18 @@
 
 ## 1. MANCHETTE A - ÉQUIPE A
 
-**Q1.** Au 7 octobre 2026, quelle est la capitale du Lesotho ?
+**Q1.** Au 19 décembre 2026, quelle est la capitale du Lesotho ?
 **R.** Maseru
 
-**Q2.** Au 7 octobre 2026, quelle monnaie a cours légal au Kenya ?
+**Q2.** Au 19 décembre 2026, quelle est la monnaie nationale du Kenya ?
 **R.** Shilling kényan
 
 ## 2. MANCHETTE B - ÉQUIPE B
 
-**Q1.** Au 7 octobre 2026, quelle est la capitale de la Papouasie-Nouvelle-Guinée ?
+**Q1.** Au 19 décembre 2026, quelle est la capitale de la Papouasie-Nouvelle-Guinée ?
 **R.** Port Moresby
 
-**Q2.** Au 7 octobre 2026, quelle est la capitale de l'Azerbaïdjan ?
+**Q2.** Au 19 décembre 2026, quelle est la capitale de l'Azerbaïdjan ?
 **R.** Bakou
 
 ## 3. SPORTS ET JEUX
@@ -36,7 +36,7 @@
 **Q4.** Combien de joueurs une équipe de futsal aligne-t-elle sur le terrain, gardien compris ?
 **R.** 5
 
-**Q5.** Quel sport de combat japonais attribue notamment des ippons ?
+**Q5.** Quel sport de combat japonais, fondé par Jigorō Kanō en 1882, attribue notamment des ippons ?
 **R.** Judo
 
 ## 4. CINÉMA ET MUSIQUE
@@ -69,7 +69,7 @@
 **Q3.** Quel est le féminin de « neveu » ?
 **R.** Nièce
 
-**Q4.** Quel est le féminin de « époux » ?
+**Q4.** Quel est le féminin d’« époux » ?
 **R.** Épouse
 
 ## 6. CANTONADE 1
@@ -77,13 +77,13 @@
 **Q1.** Quel médecin et philosophe alsacien fonda un hôpital en Afrique centrale et défendit une éthique du « respect de la vie » ?
 **R.** Albert Schweitzer
 
-**Q2.** Dans quel pays africain se trouve Lambaréné ?
+**Q2.** Dans quel pays africain fonda-t-il son célèbre hôpital ?
 **R.** Gabon
 
 **Q3.** Dans quelle ville fonda-t-il son célèbre hôpital ?
 **R.** Lambaréné
 
-**Q4.** En quelle année reçut-il le prix Nobel de la paix ?
+**Q4.** Quel est le millésime du prix Nobel de la paix qui lui fut décerné ?
 **R.** 1952
 
 **Q5.** Dans quelle localité d'Alsace est-il né ?
@@ -127,13 +127,13 @@
 **Q1.** Qui suis-je ? Philosophe français, je suis l'auteur du Discours de la méthode.
 **R.** René Descartes
 
-**Q2.** Où suis-je ? Ville égyptienne célèbre pour les pyramides de Khéops, Khéphren et Mykérinos.
-**R.** Gizeh
+**Q2.** Où suis-je ? Ville égyptienne de Haute-Égypte, bâtie sur le Nil près des temples de Karnak et de la Vallée des Rois.
+**R.** Louxor
 
 **Q3.** Que suis-je ? Mer intérieure d'Asie centrale située entre le Kazakhstan et l'Ouzbékistan.
 **R.** Mer d'Aral
 
-**Q4.** Où suis-je ? Ville du nord du Portugal située à l'embouchure du Douro, célèbre pour ses ponts ?
+**Q4.** Où suis-je ? Ville du nord du Portugal située à l'embouchure du Douro, célèbre pour ses ponts.
 **R.** Porto
 
 **Q5.** Que suis-je ? Chaîne montagneuse séparant en partie la France et l'Italie.
@@ -187,8 +187,8 @@
 **Q9.** Quel est le symbole chimique du chlore ?
 **R.** Cl
 
-**Q10.** Quel organe humain produit la bile ?
-**R.** Foie
+**Q10.** Quel est l'os le plus long du corps humain ?
+**R.** Fémur
 
 # MI-TEMPS
 
@@ -206,7 +206,7 @@
 **Q4.** Quelle province de la RDC a Kamina pour chef-lieu ?
 **R.** Haut-Lomami
 
-**Q5.** Quel musicien congolais est connu comme le fondateur de l'OK Jazz ?
+**Q5.** Quel guitariste congolais, surnommé « le Grand Maître de la musique zaïroise », co-fonda en 1956 l'orchestre OK Jazz ?
 **R.** Franco Luambo
 
 ## 13. LITTÉRATURE ET ART
@@ -267,7 +267,7 @@
 **Q2.** Quel vaste désert d'Afrique australe traversa-t-il au cours de ses expéditions au XIXe siècle ?
 **R.** Kalahari
 
-**Q3.** Quel lac d'Afrique orientale explora-t-il en partie au cours de ses voyages ?
+**Q3.** Quel grand lac d'Afrique orientale atteignit-il en 1859 en remontant la rivière Shire ?
 **R.** Lac Malawi
 
 **Q4.** Quelle ville zambienne porte aujourd'hui son nom ?
@@ -311,7 +311,7 @@
 
 ## 19. IDENTIFICATION
 
-**Q1.** 40 points : Je suis né en 1913 au Nyassaland. 30 points : Médecin et homme politique, je deviens une figure majeure de la lutte anticoloniale. 20 points : Je dirige le Malawi après son indépendance en 1964. 10 points : Mon prénom est Hastings. Qui suis-je ?
+**Q1.** 40 points : Je suis né près de Kasungu, dans l'actuel Malawi, à une date que les historiens ne savent pas fixer avec certitude, et j'ai étudié aux États-Unis puis à Édimbourg. 30 points : Médecin installé en Grande-Bretagne puis en Gold Coast, je rentre au pays pour conduire la lutte anticoloniale. 20 points : Je dirige le Malawi à son indépendance en 1964 et le gouverne jusqu'en 1994. 10 points : Mon prénom est Hastings. Qui suis-je ?
 **R.** Hastings Banda
 
 ## 20. ÉCLAIR 2

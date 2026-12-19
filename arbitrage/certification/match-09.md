@@ -8,65 +8,65 @@
 
 ## M09-R01-Q01 — MANCHETTE A - ÉQUIPE A
 
-Au 7 octobre 2026, quelle est la capitale du Lesotho ?
+Au 19 décembre 2026, quelle est la capitale du Lesotho ?
 
 **Réponse :** Maseru
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Maseru
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Maseru. Capitale depuis 1869, conservée à l'indépendance de 1966; aucune capitale concurrente.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://senat.fr/europe-et-international/le-senat-et-les-francais-de-letranger/les-dossiers-pays/lesotho.html — Carte d'identité.; https://www.universalis.fr/encyclopedie/lesotho/5-chronologie-contemporaine/ — Fiche d'en-tête.; https://unhabitat.org/sites/default/files/2022/07/maseru_fr.pdf — Premier paragraphe.
 
 
 
 ## M09-R01-Q02 — MANCHETTE A - ÉQUIPE A
 
-Au 7 octobre 2026, quelle monnaie a cours légal au Kenya ?
+Au 19 décembre 2026, quelle est la monnaie nationale du Kenya ?
 
 **Réponse :** Shilling kényan
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Shilling kényan; Shilling kenyan; Le shilling kényan; Shilling
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Shilling kényan (orthographe « kenyan » tolérée; « shilling » seul accepté). Monnaie introduite en 1966; code KES.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.routard.com/guide/kenya/437/argent_et_budget.htm — Section argent, banques, change.; https://www.westernunion.com/blog/fr/la-monnaie-au-kenya/ — Premier paragraphe.; https://www.babypips.com/fr/forexpedia/kenyan-shillings — Premier paragraphe.
 
 
 
 ## M09-R02-Q01 — MANCHETTE B - ÉQUIPE B
 
-Au 7 octobre 2026, quelle est la capitale de la Papouasie-Nouvelle-Guinée ?
+Au 19 décembre 2026, quelle est la capitale de la Papouasie-Nouvelle-Guinée ?
 
 **Réponse :** Port Moresby
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Port Moresby; Port-Moresby
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Port Moresby (graphie avec trait d'union tolérée). Aucune capitale concurrente.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.larousse.fr/encyclopedie/pays/Papouasie-Nouvelle-Guin%C3%A9e/137001 — Fiche d'en-tête.; https://fr.vikidia.org/wiki/Port_Moresby — Premier paragraphe.; https://www.countryreports.org/fr/country/PapuaNewGuinea — Fiche pays.
 
 
 
 ## M09-R02-Q02 — MANCHETTE B - ÉQUIPE B
 
-Au 7 octobre 2026, quelle est la capitale de l'Azerbaïdjan ?
+Au 19 décembre 2026, quelle est la capitale de l'Azerbaïdjan ?
 
 **Réponse :** Bakou
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Bakou; Baku; Bakı
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Bakou (graphies Baku et Bakı tolérées). Aucune capitale concurrente.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.larousse.fr/encyclopedie/ville/wd/98805 — Premier paragraphe.; https://www.universalis.fr/encyclopedie/azerbaidjan/2-histoire/ — Fiche d'en-tête.; https://senat.fr/europe-et-international/le-senat-et-les-francais-de-letranger/les-dossiers-pays/azerbaidjan.html — Carte d'identité.
 
 
 
@@ -76,13 +76,13 @@ Quelle gymnaste roumaine obtint le premier 10 parfait de l'histoire olympique en
 
 **Réponse :** Nadia Comăneci
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Nadia Comăneci; Nadia Comaneci; Comăneci; Comaneci
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Nadia Comăneci (sans diacritique accepté; nom seul toléré). Premier 10 parfait olympique le 18 juillet 1976 à Montréal, aux barres asymétriques. Vera Čáslavská avait obtenu un 10 en 1967, mais hors des Jeux, ce que la question exclut par « olympique ».
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.history.com/this-day-in-history/July-18/nadia-comaneci-first-perfect-10-gymnastics-montreal-olympics — Premier paragraphe.; https://olympics.com/en/news/nadia-comaneci-a-pioneer-in-perfection — Encadré « The deets ».; https://sports.orange.fr/plus-de-sport/article/jeux-olympiques-1976-la-perfection-de-la-gymnaste-nadia-comaneci-exclu-CNT000001BpKG3.html — Premier paragraphe.
 
 
 
@@ -92,13 +92,13 @@ Quel club italien joue ses matchs à domicile au stade Diego-Armando-Maradona ?
 
 **Réponse :** SSC Naples
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** SSC Naples; SSC Napoli; Naples; Napoli; SSC Napoli (Naples)
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter SSC Naples / SSC Napoli (Naples ou Napoli seuls tolérés). Le stade San Paolo a été rebaptisé Diego-Armando-Maradona en décembre 2020.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://sscnapoli.it/en/history — Histoire du stade.; https://www.soccerladuma.co.za/international/serie-a/official-napoli-rename-stadium-in-honour-of-diego-maradona-20201207 — Corps de l'article.; https://stadiumdb.com/stadiums/ita/stadio_san_paolo — Fiche stade.
 
 
 
@@ -108,13 +108,13 @@ Quelle sélection remporta la Coupe du monde féminine de football 2011 ?
 
 **Réponse :** Japon
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Japon; Le Japon; Équipe du Japon; Nadeshiko Japan
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Japon. Finale du 17 juillet 2011 à Francfort contre les États-Unis, 3-1 aux tirs au but après prolongation.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://inside.fifa.com/fr/news/le-reve-des-nadeshiko-apres-le-cauchemar-du-japon — Premier paragraphe.; https://fr.uefa.com/news-media/news/0252-0ce224b1382f-7107f4bd74b8-1000--la-coupe-du-monde-feminine-elargit-ses-horizons/ — Introduction.; https://Www.Wikipedia.org/wiki/2011_FIFA_Women%27s_World_Cup_Final — Résumé.
 
 
 
@@ -124,29 +124,29 @@ Combien de joueurs une équipe de futsal aligne-t-elle sur le terrain, gardien c
 
 **Réponse :** 5
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** 5; Cinq
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter 5 (ou cinq) : quatre joueurs de champ et un gardien.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://fr.uefa.com/futsaleuro/news/0262-1083c49d7c0a-8148f751cb01-1000--tout-savoir-sur-le-futsal/ — Premier paragraphe.; https://districtfoot08.fff.fr/wp-content/uploads/sites/57/2019/02/lois-du-jeu-futsal-spécifique.pdf — Loi 3.; https://www.regles.com/fiches/futsal-memo.pdf — Premier paragraphe.
 
 
 
 ## M09-R03-Q05 — SPORTS ET JEUX
 
-Quel sport de combat japonais attribue notamment des ippons ?
+Quel sport de combat japonais, fondé par Jigorō Kanō en 1882, attribue notamment des ippons ?
 
 **Réponse :** Judo
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Judo; Le judo
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Judo. L'ippon (« point entier ») est le score maximal et met fin au combat. Jigorō Kanō ouvre son premier dojo, le Kōdōkan, en 1882 : fondation du judo.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://olympics.com/en/paris-2024/sports/judo — Présentation du sport.; https://www.voanews.com/a/what-is-judo/1441999.html — Premier paragraphe.; https://en.wikipedia.org/wiki/Ippon — Premier paragraphe.
 
 
 
@@ -156,13 +156,13 @@ Quel acteur américain incarne Forrest Gump dans le film du même nom ?
 
 **Réponse :** Tom Hanks
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Tom Hanks; Hanks
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Tom Hanks (nom seul toléré). Forrest Gump, film de Robert Zemeckis, 1994; Hanks y joue aussi brièvement Nathan Bedford Forrest dans un retour en arrière, sans incidence sur la réponse.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://catalog.afi.com/Film/55201-Forrest-Gump — Notice du film.; https://www.allocine.fr/film/fichefilm_gen_cfilm=10568.html — Rubrique acteurs et actrices.; https://tv.apple.com/us/movie/id314029341?at=1000l3dGh — Résumé.
 
 
 
@@ -172,13 +172,13 @@ Quel chanteur malien a publié en 2002 l'album Moffou, qui comprend la chanson Y
 
 **Réponse :** Salif Keïta
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Salif Keïta; Salif Keita; Keïta; Keita
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Salif Keïta (graphie sans tréma acceptée). Moffou, sorti en 2002 (mars 2002 selon AllMusic); « Yamore » est en duo avec Cesária Évora; la question reste exacte : l'album comprend la chanson.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://en.wikipedia.org/wiki/Moffou — Premier paragraphe.; https://www.allmusic.com/album/MW0000225295 — Fiche de l'album.; https://musicbrainz.org/release/b67bd29e-83ec-4eed-92bd-8221426d4470 — Liste des pistes.
 
 
 
@@ -188,13 +188,13 @@ Quel réalisateur mexicain a réalisé Roma ?
 
 **Réponse :** Alfonso Cuarón
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Alfonso Cuarón; Alfonso Cuaron; Cuarón; Cuaron
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Alfonso Cuarón (sans accent accepté; nom seul toléré). Roma, 2018, réalisateur mexicain.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.Wikipedia.org/wiki/Roma_(2018_film) — Premier paragraphe.; https://www.labiennale.org/en/cinema/2018/lineup/venezia-75-competition/roma — Fiche du film.; https://www.filmaffinity.com/en/film850453.html — Fiche du film.
 
 
 
@@ -204,13 +204,13 @@ Quel instrument à clavier frappe des cordes à l'aide de marteaux ?
 
 **Réponse :** Piano
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Piano; Le piano; Pianoforte
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Piano (pianoforte toléré). Le clavecin pince ses cordes et n'est pas concerné; le clavicorde frappe aussi ses cordes, mais avec des tangentes et non des marteaux.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.universalis.fr/encyclopedie/piano-en-bref/ — Premier paragraphe.; https://www.larousse.fr/encyclopedie/divers/piano/79589 — Premier paragraphe.; https://fr.vikidia.org/wiki/Piano — Premier paragraphe.
 
 
 
@@ -220,13 +220,13 @@ Quel terme italien signifie qu'un passage doit être joué très doucement ?
 
 **Réponse :** Pianissimo
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Pianissimo; pp
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Pianissimo (abréviation pp acceptée). Terme italien de nuance : très doucement.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.merriam-webster.com/dictionary/pianissimo — Entrée du dictionnaire.; https://fr.vikidia.org/wiki/Nuance_(solfège) — Liste des nuances.; https://web.pdx.edu/~jnewton/assignments/043ft_finale_tutorials/finale_tutorials/Finale/Terms_P.htm — Entrée PIANISSIMO.
 
 
 
@@ -236,13 +236,13 @@ Quel est le féminin de « prince » ?
 
 **Réponse :** Princesse
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Princesse; La princesse; une princesse
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Princesse. Féminin en -esse (suffixe hérité du latin -issa, plus productif de nos jours).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://vitrinelinguistique.oqlf.gouv.qc.ca/23953/la-redaction-et-la-communication/feminisation-et-redaction-epicene/feminisation-des-appellations-de-personnes/formation-dappellations-de-personnes-au-feminin/appellations-de-personnes-en-8209esse — Tableau des noms de dignitaires.; https://dictionnaire-academie.fr/article/A9P4323 — Voisinage alphabétique de l'article prince.
 
 
 
@@ -252,13 +252,13 @@ Quel est le féminin de « héros » ?
 
 **Réponse :** Héroïne
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Héroïne; Heroine; héroïne
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Héroïne (sans tréma accepté à l'oral et si l'équipe précise l'orthographe). Le « h » de héros est aspiré; la réponse ne porte pas sur l'article.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26541396/heros — Fiche terminologique.; https://dumas.ccsd.cnrs.fr/dumas-01623901v1/file/904-16alecallonnec_Le%20callonnec_Anne-lise.pdf — Introduction.
 
 
 
@@ -268,29 +268,29 @@ Quel est le féminin de « neveu » ?
 
 **Réponse :** Nièce
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Nièce; Niece; nièce
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Nièce (le Wiktionnaire mentionne aussi « neveuse », rare et familier : non attendu).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.universalis.fr/dictionnaire/ni%C3%A8ce/ — Définition.; https://dictionnaire-academie.fr/article/A9A2632 — Article arrière-nièce.; https://www.modele-lettre-gratuit.com/dictionnaire/neveu/ — Définition de neveu.
 
 
 
 ## M09-R05-Q04 — LANGAGE A
 
-Quel est le féminin de « époux » ?
+Quel est le féminin d’« époux » ?
 
 **Réponse :** Épouse
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Épouse; Epouse; épouse
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Épouse (sans accent accepté à l'oral). Épouse est le féminin d'époux; « femme » est un synonyme et non le féminin morphologique attendu.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.larousse.fr/dictionnaires/francais-arabe/%c3%a9poux/14759 — Entrée époux, épouse.; https://dictionnaire-academie.fr/article/DNP1044 — Texte « Dire, Ne pas dire ».; https://fr.slideshare.net/slideshow/la-famille-daujourdhui-11914847/11914847 — Tableau masculin / féminin.
 
 
 
@@ -300,29 +300,29 @@ Quel médecin et philosophe alsacien fonda un hôpital en Afrique centrale et d�
 
 **Réponse :** Albert Schweitzer
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Albert Schweitzer; Schweitzer
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Albert Schweitzer (nom seul toléré). Né à Kaysersberg alors allemande; médecin, pasteur, philosophe et musicien alsacien; éthique du « respect de la vie ».
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://areq.net/lang/fr/Albert_Schweitzer.html — Premier paragraphe.; https://www.universalis.fr/encyclopedie/albert-schweitzer/ — Passage sur la pensée.; https://www.nobelprize.org/prizes/peace/1952/schweitzer/speedread/ — Résumé.
 
 
 
 ## M09-R06-Q02 — CANTONADE 1
 
-Dans quel pays africain se trouve Lambaréné ?
+Dans quel pays africain fonda-t-il son célèbre hôpital ?
 
 **Réponse :** Gabon
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Gabon; Le Gabon
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Gabon (Afrique équatoriale française à l'époque de la fondation en 1913).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.wikipedia.org/wiki/Albert_Schweitzer_Hospital — Premier paragraphe.; https://hls-dhs-dss.ch/fr/articles/024047/2012-11-27/ — Notice biographique.; https://www.nobelprize.org/laureate/513?from=NobelPress.org — Faits.
 
 
 
@@ -332,29 +332,29 @@ Dans quelle ville fonda-t-il son célèbre hôpital ?
 
 **Réponse :** Lambaréné
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Lambaréné; Lambarene
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Lambaréné (graphie sans accent acceptée). Sur l'Ogooué.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.universalis.fr/encyclopedie/albert-schweitzer/ — Passage sur Lambaréné.; https://www.nobelprize.org/prizes/peace/1952/schweitzer/speedread/ — Résumé.; https://www.wikipedia.org/wiki/Albert_Schweitzer_Hospital — Premier paragraphe.
 
 
 
 ## M09-R06-Q04 — CANTONADE 1
 
-En quelle année reçut-il le prix Nobel de la paix ?
+Quel est le millésime du prix Nobel de la paix qui lui fut décerné ?
 
 **Réponse :** 1952
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** 1952
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter 1952 (millésime du prix Nobel de la paix, officiellement « Nobel Peace Prize 1952 »). Le prix fut réservé en 1952 et remis le 10 décembre 1953 : 1953 n'est pas la réponse attendue à une question portant sur le millésime.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.nobelprize.org/laureate/513?from=NobelPress.org — En-tête.; https://www.nobelprize.org/prizes/peace/1952/schweitzer/biographical/?mm-view=app — Notice biographique.; https://hls-dhs-dss.ch/textes/f/F024047.php — Notice.
 
 
 
@@ -364,13 +364,13 @@ Dans quelle localité d'Alsace est-il né ?
 
 **Réponse :** Kaysersberg
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Kaysersberg
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Kaysersberg (Haut-Rhin). Alors dans l'Empire allemand (Alsace-Lorraine).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.nobelprize.org/laureate/513?from=NobelPress.org — Faits.; https://www.futura-sciences.com/sante/personnalites/medecine-schweitzer-albert-1709/ — Premier paragraphe.; https://hls-dhs-dss.ch/fr/articles/024047/2012-11-27/ — Notice biographique.
 
 
 
@@ -380,13 +380,13 @@ Quel groupe de mots exprime la cause dans « Je viens parce que tu m'appelles »
 
 **Réponse :** Parce que
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Parce que; Parce qu'; parce que
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Parce que (locution conjonctive de subordination exprimant la cause). Le mot « car » exprime aussi la cause en général, mais il n'est pas dans la phrase proposée.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.dictionnaire-academie.fr/article/A9P0572-A — Article parce que.; https://www.digischool.fr/articles/orthographe/parce-que-ou-par-ce-que/ — Premier paragraphe.; https://www.laculturegenerale.com/parce-que-parceque-ou-par-ce-que-difference-orthographe-alternatives-exemples-traductions/ — Points à retenir.
 
 
 
@@ -396,13 +396,13 @@ Quel mot exprime l'opposition dans « Il est fatigué mais il continue » ?
 
 **Réponse :** Mais
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Mais
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Mais (conjonction de coordination exprimant l'opposition).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://kartable.fr/ressources/francais/cours/les-conjonctions-de-coordination-2/60038 — Tableau des conjonctions.; https://www.digischool.fr/cours/les-conjonctions-de-coordination-b8f2 — Section sur le rôle des conjonctions.; https://fr.vikidia.org/wiki/Conjonction_de_coordination — Rôle des conjonctions.
 
 
 
@@ -412,13 +412,13 @@ Quel mot exprime la conséquence dans « Il pleut, donc je reste » ?
 
 **Réponse :** Donc
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Donc
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Donc (conjonction de coordination exprimant la conséquence ou la conclusion).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.digischool.fr/cours/les-conjonctions-de-coordination-1 — Liste et rôle.; https://www.nomadeducation.fr/blog/articles/2025-11-03/francais-conjonctions-de-coordination-definition-exemples — Tableau d'exemples.; https://www.dreamjob.ma/wp-content/uploads/2023/08/coordination-cours-exercices-corriges-francais-3ac.pdf — Tableau des rapports logiques.
 
 
 
@@ -428,13 +428,13 @@ Quel mot exprime l'alternative dans « Tu viens ou tu restes » ?
 
 **Réponse :** Ou
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Ou; ou
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Ou (conjonction de coordination exprimant l'alternative, le choix). « Ni » exprime une négation et n'est pas dans la phrase.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://kartable.fr/ressources/francais/cours/les-conjonctions-de-coordination-2/60038 — Tableau des conjonctions.; https://www.digischool.fr/cours/les-conjonctions-de-coordination-b8f2 — Section sur le rôle des conjonctions.; https://www.dreamjob.ma/wp-content/uploads/2023/08/coordination-cours-exercices-corriges-francais-3ac.pdf — Tableau des rapports logiques.
 
 
 
@@ -444,13 +444,13 @@ Quel savant néerlandais observa des micro-organismes grâce à des microscopes 
 
 **Réponse :** Antonie van Leeuwenhoek
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Antonie van Leeuwenhoek; Van Leeuwenhoek; Leeuwenhoek; Antoni van Leeuwenhoek; Anton van Leeuwenhoek
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Antonie van Leeuwenhoek (Leeuwenhoek seul toléré; graphies Antoni et Anton tolérées). Robert Hooke (anglais) observa des cellules et des moisissures, mais pas de façon aussi célèbre les micro-organismes avec des microscopes qu'il fabriquait lui-même; l'énoncé précise « néerlandais ».
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://Www.Wikipedia.org/wiki/Leeuwenhoek — Premier paragraphe.; https://micro.magnet.fsu.edu/optics/timeline/people/leeuwenhoek.html — Premier paragraphe.; https://tudelft.nl/en/antoni-van-leeuwenhoekjaar/antoni-van-leeuwenhoek/the-microorganisms — Premier paragraphe.
 
 
 
@@ -460,13 +460,13 @@ Quel astronome américain donna son nom à une loi reliant distance et vitesse d
 
 **Réponse :** Edwin Hubble
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Edwin Hubble; Hubble; Edwin Powell Hubble
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Edwin Hubble (nom seul toléré). Loi publiée en 1929; Georges Lemaître (Belge) avait dérivé la relation dès 1927, mais la loi porte le nom de Hubble et l'énoncé précise « astronome américain ».
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://techno-science.net/definition/6636.html — Genèse de la loi.; https://www.futura-sciences.com/sciences/definitions/univers-loi-hubble-978/ — Premier paragraphe.; https://www.universalis.fr/encyclopedie/constante-de-hubble-lemaitre/ — Premier paragraphe.
 
 
 
@@ -476,13 +476,13 @@ Quel chimiste suédois inventa la dynamite et donna son nom à des prix internat
 
 **Réponse :** Alfred Nobel
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Alfred Nobel; Nobel
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Alfred Nobel (nom seul toléré; Alfred Bernhard Nobel). Dynamite brevetée en 1867.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.techno-science.net/fr/definitions/alfred-nobel — Fiche.; https://nobelprize.org/alfred-nobel/alfred-nobels-life-and-work — Paragraphe sur la dynamite.; https://www.universalis.fr/encyclopedie/alfred-nobel/ — Premier paragraphe.
 
 
 
@@ -492,13 +492,13 @@ Quelle particule porte une charge électrique négative ?
 
 **Réponse :** Électron
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Électron; Electron; L'électron; Négaton
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Électron (sans accent accepté). Le proton est positif, le neutron neutre; le positron (antiparticule) est positif.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://ec.europa.eu/health/scientific_committees/opinions_layman/fr/lampes-basse-consommation/glossaire/def/electrons.htm — Définition.; https://www.futura-sciences.com/sciences/definitions/matiere-electron-68/ — Premier paragraphe.; https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8401553/electron — Définition et note.
 
 
 
@@ -508,13 +508,13 @@ Quelle valeur de pH caractérise une solution neutre à environ 25 °C ?
 
 **Réponse :** 7
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** 7; Sept; 7,0
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter 7. À 25 °C, pH = 7 (produit ionique de l'eau 10⁻¹⁴); la valeur neutre varie avec la température, d'où la précision « à environ 25 °C » dans l'énoncé.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.futura-sciences.com/sciences/definitions/chimie-ph-222/ — Premier paragraphe.; https://www.digischool.fr/cours/caracteriser-une-solution-acido-basique — Section 1.; https://www.canada.ca/fr/sante-canada/services/publications/vie-saine/recommandations-pour-qualite-eau-potable-canada-document-technique-ph-eau-potable.html — Section sur l'échelle de pH.
 
 
 
@@ -524,29 +524,29 @@ Qui suis-je ? Philosophe français, je suis l'auteur du Discours de la méthode.
 
 **Réponse :** René Descartes
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** René Descartes; Descartes
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter René Descartes (nom seul toléré). Discours de la méthode, publié anonymement à Leyde en 1637.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.universalis.fr/encyclopedie/rene-descartes/ — Premier paragraphe.; https://www.larousse.fr/encyclopedie/personnage/wd/116208 — Premier paragraphe.; https://www.ebsco.com/research-starters/literature-and-writing/discourse-method-rene-descartes — Premier paragraphe.
 
 
 
 ## M09-R09-Q02 — QUI, QUE, OÙ SUIS-JE ?
 
-Où suis-je ? Ville égyptienne célèbre pour les pyramides de Khéops, Khéphren et Mykérinos.
+Où suis-je ? Ville égyptienne de Haute-Égypte, bâtie sur le Nil près des temples de Karnak et de la Vallée des Rois.
 
-**Réponse :** Gizeh
+**Réponse :** Louxor
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Louxor; Luxor; Louqsor; Thèbes
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Louxor (graphies Luxor et Louqsor tolérées). Thèbes, nom de la cité antique dont la ville moderne occupe le site, est toléré mais la question demande la ville actuelle. Karnak est au nord de la ville, dans l'agglomération; la Vallée des Rois est sur la rive ouest.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://areq.net/lang/fr/Louxor.html — Premier paragraphe.; https://www.lonelyplanet.fr/destinations/afrique/egypte/louxor — Premier paragraphe.; https://www.routard.com/fr/guide/moyen-orient/egypte/vallee-du-nil/louxor — Premier paragraphe.
 
 
 
@@ -556,29 +556,29 @@ Que suis-je ? Mer intérieure d'Asie centrale située entre le Kazakhstan et l'O
 
 **Réponse :** Mer d'Aral
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Mer d'Aral; La mer d'Aral; Aral; Mer d’Aral
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Mer d'Aral (Aral seul toléré). Lac salé qualifié de « mer »; en grande partie asséchée mais l'énoncé ne porte pas sur son état actuel.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://fr.vikidia.org/wiki/Mer_d%27Aral — Premier paragraphe.; https://www.futura-sciences.com/planete/actualites/environnement-plus-grands-lacs-monde-transforme-desert-libere-poussiere-toxique-119486/ — Premier paragraphe.; https://www.futura-sciences.com/planete/actualites/climatologie-terre-vue-espace-aral-glace-sel-18536/ — Premier paragraphe.
 
 
 
 ## M09-R09-Q04 — QUI, QUE, OÙ SUIS-JE ?
 
-Où suis-je ? Ville du nord du Portugal située à l'embouchure du Douro, célèbre pour ses ponts ?
+Où suis-je ? Ville du nord du Portugal située à l'embouchure du Douro, célèbre pour ses ponts.
 
 **Réponse :** Porto
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Porto; Oporto
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Porto (Oporto toléré). Deuxième ville du Portugal, à l'embouchure du Douro; Vila Nova de Gaia est sur la rive sud, hors de la ville.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://all.accor.com/a/fr/limitless/thematics/architecture-design/ponts-porto.html — Premier paragraphe.; https://Www.Wikipedia.org/wiki/Porto — Introduction.; https://areq.net/lang/fr/Porto.html — Premier paragraphe.
 
 
 
@@ -588,13 +588,13 @@ Que suis-je ? Chaîne montagneuse séparant en partie la France et l'Italie.
 
 **Réponse :** Alpes
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Alpes; Les Alpes
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Alpes. Les Pyrénées séparent la France de l'Espagne; l'Apennin est entièrement en Italie.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://fr.vikidia.org/wiki/Alpes_fran%C3%A7aises — Premier paragraphe.; https://www.larousse.fr/encyclopedie/mont/wd/104958 — Premier paragraphe.; https://cnes.fr/geoimage/france-italie-suisse-mont-blanc-un-massif-transfrontalier-entre-desaccords-frontaliers-laboratoire — Premier paragraphe.
 
 
 
@@ -604,13 +604,13 @@ Quel pays a pour capitale Colombo sur le plan économique tandis que Sri Jayawar
 
 **Réponse :** Sri Lanka
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Sri Lanka; Ceylan; Le Sri Lanka
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Sri Lanka (Ceylan, ancien nom jusqu'en 1972, toléré). Colombo est la capitale économique/commerciale et Sri Jayawardenapura Kotte la capitale législative (administrative).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.universalis.fr/encyclopedie/sri-jayawardenapura-kotte/ — Premier paragraphe.; https://www.routard.com/fr/guide/a/carte-d-identite/asie/sri-lanka — Carte d'identité.; https://www.indexmundi.com/fr/sri_lanka/capitale.html — Fiche capitale.
 
 
 
@@ -620,13 +620,13 @@ Quel pays a Minsk pour capitale ?
 
 **Réponse :** Biélorussie
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Biélorussie; Bélarus; Belarus; La Biélorussie
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Biélorussie (Bélarus, Belarus acceptés : même pays).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.universalis.fr/encyclopedie/minsk/ — Premier paragraphe.; https://www.universalis.fr/atlas/europe/bielorussie/ — Fiche pays.; https://fr.vikidia.org/wiki/Minsk — Premier paragraphe.
 
 
 
@@ -636,13 +636,13 @@ Quel pays d'Amérique du Sud a Paramaribo pour capitale ?
 
 **Réponse :** Suriname
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Suriname; Surinam; Le Suriname
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Suriname (Surinam toléré).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.universalis.fr/encyclopedie/paramaribo/ — Premier paragraphe.; https://www.countryreports.org/fr/country/Suriname — Fiche pays.; https://fr.vikidia.org/wiki/Suriname — Premier paragraphe.
 
 
 
@@ -652,13 +652,13 @@ Quel pays africain a Freetown pour capitale ?
 
 **Réponse :** Sierra Leone
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Sierra Leone; La Sierra Leone
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Sierra Leone (Sierra Léone non attendu mais toléré).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.universalis.fr/encyclopedie/freetown/ — Premier paragraphe.; https://fr.vikidia.org/wiki/Freetown — Premier paragraphe.; https://fr.vikidia.org/wiki/Sierra_Leone — Premier paragraphe.
 
 
 
@@ -668,13 +668,13 @@ Quel pays d'Asie a Hanoï pour capitale ?
 
 **Réponse :** Vietnam
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Vietnam; Viêt Nam; Viêt-nam; Viet Nam; Le Vietnam
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Vietnam (graphies Viêt Nam, Viet Nam acceptées).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.senat.fr/europe-et-international/le-senat-et-les-francais-de-letranger/les-dossiers-pays/vietnam.html — Carte d'identité.; https://www.universalis.fr/encyclopedie/hanoi/ — Premier paragraphe.; https://fr.vikidia.org/wiki/Hanoi — Premier paragraphe.
 
 
 
@@ -684,13 +684,13 @@ Quelle est la capitale de l'Albanie ?
 
 **Réponse :** Tirana
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Tirana; Tiranë
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Tirana (Tiranë, forme albanaise, tolérée).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.universalis.fr/encyclopedie/tirana/ — Premier paragraphe.; https://areq.net/lang/fr/Tirana.html — Premier paragraphe.; https://www.lonelyplanet.fr/destinations/europe/albanie/tirana — Premier paragraphe.
 
 
 
@@ -700,13 +700,13 @@ Quel écrivain russe est l'auteur de Guerre et Paix ?
 
 **Réponse :** Léon Tolstoï
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Léon Tolstoï; Tolstoï; Lev Tolstoï; Leo Tolstoy; Tolstoy; Léon Tolstoy
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Léon Tolstoï (Tolstoï seul toléré; graphies Tolstoy, Lev tolérées). Guerre et Paix : feuilleton 1865-1869, volume 1869.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://areq.net/lang/fr/Guerre_et_Paix.html — Premier paragraphe.; https://www.universalis.fr/encyclopedie/leon-nikolaievitch-tolstoi/3-les-grands-romans-1863-1877/ — Section grands romans.; https://fr.vikidia.org/wiki/Guerre_et_Paix — Fiche.
 
 
 
@@ -716,13 +716,13 @@ Quel fleuve traverse Dublin ?
 
 **Réponse :** Liffey
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Liffey; La Liffey; River Liffey; Anna Liffey
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Liffey (La Liffey; River Liffey toléré).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://wikiwand.com/simple/articles/River_Liffey — Premier paragraphe.; https://lepetitjournal.com/dublin/les-ponts-emblematiques-de-dublin-288646 — Premier paragraphe.; https://g.co/kg/m/01902_ — Description.
 
 
 
@@ -732,13 +732,13 @@ Quel peintre français est l'auteur d'Impression, soleil levant ?
 
 **Réponse :** Claude Monet
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Claude Monet; Monet; Oscar-Claude Monet
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Claude Monet (Monet seul toléré). Tableau de 1872, exposé en 1874; il est conservé au musée Marmottan Monet.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://marmottan.fr/en/notice/4014 — Notice.; https://www.timeout.fr/paris/musee/marmottan-monet/impression-soleil-levant — Premier paragraphe.; https://www.nomadeducation.fr/revisions/but-infocom-1re-annee-lb5ee007/impression-soleil-levant-cy539911 — Paragraphe première exposition.
 
 
 
@@ -748,13 +748,13 @@ Quel pays a Abuja pour capitale ?
 
 **Réponse :** Nigeria
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Nigeria; Nigéria; Le Nigeria
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Nigeria (Nigéria accepté). Abuja est capitale depuis le 12 décembre 1991 (Lagos auparavant).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.tresor.economie.gouv.fr/Articles/2021/04/29/abuja-la-ville-nouvelle — Premier paragraphe.; https://www.universalis.fr/encyclopedie/abuja/ — Premier paragraphe.; https://www.laculturegenerale.com/capitale-nigeria-abuja/ — Premier paragraphe.
 
 
 
@@ -764,13 +764,13 @@ Quel scientifique formula les lois de l'électrolyse qui portent son nom ?
 
 **Réponse :** Michael Faraday
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Michael Faraday; Faraday; Michaël Faraday
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Michael Faraday (Faraday seul toléré). Lois énoncées en 1834 (publication 1833-1834).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.universalis.fr/encyclopedie/michael-faraday/3-les-lois-de-l-electrolyse/ — Section lois de l'électrolyse.; https://www.futura-sciences.com/sciences/definitions/matiere-faraday-michael-340/ — Premier paragraphe.; https://www.universalis.fr/encyclopedie/michael-faraday/ — Premier paragraphe.
 
 
 
@@ -780,13 +780,13 @@ Quel pays a Sarajevo pour capitale ?
 
 **Réponse :** Bosnie-Herzégovine
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Bosnie-Herzégovine; Bosnie-et-Herzégovine; Bosnie Herzégovine; Bosnie
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Bosnie-Herzégovine (Bosnie-et-Herzégovine, nom officiel; Bosnie seul toléré).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://areq.net/lang/fr/Sarajevo.html — Premier paragraphe.; https://fr.vikidia.org/wiki/Sarajevo — Premier paragraphe.; https://fr.vikidia.org/wiki/Bosnie-Herz%C3%A9govine — Fiche.
 
 
 
@@ -796,13 +796,13 @@ Combien de faces possède un tétraèdre ?
 
 **Réponse :** 4
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** 4; Quatre
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter 4. Un tétraèdre a 4 faces triangulaires, 6 arêtes, 4 sommets.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/17499565/tetraedre — Définition.; https://sherpas.com/blog/tetraedre-geometrie/ — Caractéristiques.; https://www.techno-science.net/fr/definitions/tetraedre — Premier paragraphe.
 
 
 
@@ -812,29 +812,29 @@ Quel est le symbole chimique du chlore ?
 
 **Réponse :** Cl
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Cl; CL; cl
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Cl (majuscule C, minuscule l). Cl2 est le dichlore, non demandé.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.larousse.fr/encyclopedie/divers/chlore/33477 — Premier paragraphe.; https://www.universalis.fr/encyclopedie/chlore/ — Premier paragraphe.; https://www.futura-sciences.com/sciences/definitions/chimie-chlore-14523/ — Généralités.
 
 
 
 ## M09-R11-Q10 — ÉCLAIR 1
 
-Quel organe humain produit la bile ?
+Quel est l'os le plus long du corps humain ?
 
-**Réponse :** Foie
+**Réponse :** Fémur
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Fémur; Femur; Le fémur; Os de la cuisse
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Fémur (graphie « femur » acceptée; « os de la cuisse » toléré). Os le plus long du squelette humain.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.futura-sciences.com/sante/definitions/medecine-femur-8291/ — Introduction.; https://www.techno-science.net/fr/definitions/femur — Introduction.; https://www.kenhub.com/fr/library/anatomie/femur-fr — Premier paragraphe.
 
 
 
@@ -844,13 +844,13 @@ Quelle province de la RDC a Inongo pour chef-lieu ?
 
 **Réponse :** Mai-Ndombe
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Mai-Ndombe; Maï-Ndombe; Mai Ndombe; Province du Mai-Ndombe
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Mai-Ndombe (Maï-Ndombe, Mai Ndombe acceptés). Province créée en 2015 par le démembrement de l'ancien Bandundu; Inongo en est le chef-lieu.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://fr.vikidia.org/wiki/Mai-Ndombe_(province) — Premier paragraphe.; https://en.wikipedia.org/wiki/Mai-Ndombe_Province — Introduction.; https://acp.cd/province/mai-ndombe-la-rehabilitation-des-infrastructures-routieres-dans-une-commune-a-inongo-saluee/ — Premier paragraphe.
 
 
 
@@ -860,13 +860,13 @@ Quelle province de la RDC a Buta pour chef-lieu ?
 
 **Réponse :** Bas-Uélé
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Bas-Uélé; Bas-Uele; Bas Uélé; Bas Uele; Province du Bas-Uélé
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Bas-Uélé (Bas-Uele, sans accent, accepté). Province créée en 2015 à partir de l'ancienne province Orientale; Buta en est le chef-lieu.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://wikimonde.com/article/Bas-Uele — Fiche.; https://en.wikipedia.org/wiki/Bas-U%C3%A9l%C3%A9 — Introduction.; https://www.mediacongo.net/article-actualite-153696_bas_uele_le_nouveau_commandant_de_la_pnc_recoit_l_etendard_a_buta.html — Premier paragraphe.
 
 
 
@@ -876,13 +876,13 @@ Quelle province de la RDC a Lusambo pour chef-lieu ?
 
 **Réponse :** Sankuru
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Sankuru; Province du Sankuru
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Sankuru. Province créée en 2015 à partir de l'ancien Kasaï-Oriental; Lusambo en est le chef-lieu.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://en.wikipedia.org/wiki/Sankuru — Introduction.; https://franco.wiki/fr/Lusambo.html — Premier paragraphe.; https://acp.cd/province/sankuru-la-relocalisation-des-divisions-provinciales-au-centre-dechange-au-gouvernorat/ — Premier paragraphe.
 
 
 
@@ -892,29 +892,29 @@ Quelle province de la RDC a Kamina pour chef-lieu ?
 
 **Réponse :** Haut-Lomami
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Haut-Lomami; Haut Lomami; Province du Haut-Lomami
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Haut-Lomami. Province créée en 2015 par le démembrement du Katanga; Kamina en est le chef-lieu. À ne pas confondre avec la province voisine de Lomami (chef-lieu Kabinda).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://en.wikipedia.org/wiki/Haut-Lomami — Introduction.; https://www.mediacongo.net/article-actualite-145924_haut_lomami_la_journee_du_1er_janvier_sans_engouement_a_kamina.html — Premier paragraphe.; https://simple.wikipedia.com/wiki/Haut-Lomami — Introduction.
 
 
 
 ## M09-R12-Q05 — CULTURE RÉGIONALE - RDC
 
-Quel musicien congolais est connu comme le fondateur de l'OK Jazz ?
+Quel guitariste congolais, surnommé « le Grand Maître de la musique zaïroise », co-fonda en 1956 l'orchestre OK Jazz ?
 
 **Réponse :** Franco Luambo
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Franco Luambo; Franco; Luambo Makiadi; François Luambo Makiadi; Franco Luambo Makiadi
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Franco Luambo (Franco seul toléré; François Luambo Luanzo Makiadi, nom d'état civil, accepté). OK Jazz fondé en 1956 à Léopoldville par plusieurs musiciens; Franco en devint le chef à partir des années 1960.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://en.wikipedia.org/wiki/Franco_Luambo — Introduction.; https://en.wikipedia.com/wiki/OK_Jazz — Section origine.; https://www.musicinafrica.net/node/192709 — Premier paragraphe.; https://www.musicinafrica.net/node/385244 — Premier paragraphe.
 
 
 
@@ -924,13 +924,13 @@ Quel écrivain français est l'auteur de Candide ?
 
 **Réponse :** Voltaire
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Voltaire; François-Marie Arouet; Arouet
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Voltaire (nom de plume de François-Marie Arouet, accepté). Candide ou l'Optimisme, conte philosophique paru en janvier 1759.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.larousse.fr/dictionnaires/college/Voltaire/42576 — Biographie.; https://www.gutenberg.org/ebooks/4650 — Fiche.; https://bookbeat.com/nl/book/candide-ou-loptimisme-289766 — Description.
 
 
 
@@ -940,13 +940,13 @@ Quel peintre flamand est l'auteur de La Descente de croix conservée à Anvers ?
 
 **Réponse :** Pierre Paul Rubens
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Pierre Paul Rubens; Rubens; Peter Paul Rubens; Pieter Paul Rubens; Pierre-Paul Rubens
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Pierre Paul Rubens (Rubens seul toléré; graphies Peter Paul, Pieter Paul acceptées). Le triptyque de la Descente de croix (1612-1614) est conservé dans la cathédrale Notre-Dame d'Anvers; Rubens a peint d'autres versions du sujet (Lille, Saint-Pétersbourg, Londres), d'où la précision « conservée à Anvers ».
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://utpictura18.univ-amu.fr/en/notice/4584-descent-from-the-cross-antwerp-cathedral-triptych-rubens — Notice.; https://www.finestresullarte.info/fr/oeuvres-et-artistes/rubens-en-flandre-les-quatre-grands-chefs-d-oeuvre-de-la-cathedrale-d-anvers — Premier paragraphe.; https://pba.lille.fr/content/download/2006/16172/file/Rubens,+Descente+de+Croix.pdf — Fiche œuvre.
 
 
 
@@ -956,13 +956,13 @@ Quel écrivain sud-africain reçut le prix Nobel de littérature en 2003 ?
 
 **Réponse :** J. M. Coetzee
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** J. M. Coetzee; John Maxwell Coetzee; Coetzee; J.M. Coetzee; John M. Coetzee
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter J. M. Coetzee (Coetzee seul toléré; John Maxwell Coetzee, nom complet, accepté). Prix Nobel de littérature 2003; Nadine Gordimer (1991) est l'autre Sud-Africaine nobélisée, mais en 1991.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.nobelprize.org/prizes/literature/2003/8013-press-release-french/ — Communiqué de presse du 2 octobre 2003.; https://nobelprize.org/laureate/763 — Faits.; https://www.larousse.fr/encyclopedie/personnage/John_Michael_puis_John_Maxwell_dit_JM_Coetzee/114007 — Biographie.
 
 
 
@@ -972,13 +972,13 @@ Quel écrivain malien est l'auteur de L'Étrange Destin de Wangrin ?
 
 **Réponse :** Amadou Hampâté Bâ
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Amadou Hampâté Bâ; Amadou Hampate Ba; Hampâté Bâ; Hampaté Bâ; Amadou Hampaté Bâ; Hampâté Ba
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Amadou Hampâté Bâ (graphies sans accent acceptées; Hampâté Bâ seul toléré). Roman publié en 1973.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.larousse.fr/encyclopedie/personnage/Bâ/107010 — Biographie.; https://data.bnf.fr/11889752/amadou_hampate_ba/en.pdf — Liste des œuvres.; https://www.nomadeducation.fr/revisions/bac-sciences-senegal-terminale-lb06eb64/le-roman-ahmadou-hampate-ba-letrange-destin-d-cy3e9d78 — Premier paragraphe.
 
 
 
@@ -988,13 +988,13 @@ Comment appelle-t-on un récit bref à visée morale mettant souvent en scène d
 
 **Réponse :** Fable
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Fable; Une fable; La fable; Apologue
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Fable (Apologue toléré : la fable est une forme d'apologue). Le conte, la parabole ne mettent pas « souvent » des animaux avec une morale brève; la définition scolaire de la fable correspond à l'énoncé.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.larousse.fr/encyclopedie/divers/fable/50876 — Premier paragraphe.; https://www.digischool.fr/cours/la-fable — Objectif.; https://www.schoolmouv.fr/definitions/fable/definition — Définition.
 
 
 
@@ -1004,13 +1004,13 @@ Quel président américain lança le New Deal à partir de 1933 ?
 
 **Réponse :** Franklin D. Roosevelt
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Franklin D. Roosevelt; Franklin Delano Roosevelt; Roosevelt; FDR; Franklin Roosevelt
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Franklin D. Roosevelt (Roosevelt seul toléré; Franklin Delano Roosevelt accepté). À ne pas confondre avec Theodore Roosevelt (président 1901-1909), dont le nom seul est donc ambigu; la précision « à partir de 1933 » lève le doute.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.larousse.fr/encyclopedie/divers/New_Deal/135106 — Chronologie.; https://www.universalis.fr/encyclopedie/new-deal-en-bref/ — Premier paragraphe.; https://fr.vikidia.org/wiki/New_Deal — Premier paragraphe.
 
 
 
@@ -1020,13 +1020,13 @@ Quel accord signé en 1998 contribua fortement à pacifier le conflit en Irlande
 
 **Réponse :** Accord du Vendredi saint
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Accord du Vendredi saint; Accords du Vendredi saint; Accord de Belfast; Accord du Vendredi Saint; Good Friday Agreement; Accord de paix du Vendredi saint
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Accord du Vendredi saint (Accord de Belfast, Good Friday Agreement acceptés : même accord). Signé le 10 avril 1998.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.larousse.fr/archives/journaux_annee/1999/26/l_ulster — Section accord du Vendredi saint.; https://www.vaticannews.va/fr/monde/news/2023-04/25-ans-de-paix-en-irlande-du-nord-et-un-perturbateur-le-brexit.html — Premier paragraphe.; https://www.gov.uk/government/publications/the-belfast-agreement?app=true — Détails.
 
 
 
@@ -1036,13 +1036,13 @@ Quel mouvement syndical polonais dirigé par Lech Wałęsa joua un rôle majeur 
 
 **Réponse :** Solidarność
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Solidarność; Solidarnosc; Solidarité; Solidarity
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Solidarność (Solidarnosc sans diacritiques, Solidarité, Solidarity acceptés). Syndicat fondé en août-septembre 1980 à Gdańsk.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.universalis.fr/encyclopedie/lech-walesa/2-la-voix-de-gdansk/ — Section la voix de Gdańsk.; https://www.goethe.de/prj/geg/fr/thm/2xx/26289013.html — Premiers paragraphes.; https://www.larousse.fr/encyclopedie/personnage/wd/149427 — Premier paragraphe.
 
 
 
@@ -1052,13 +1052,13 @@ En quelle année débuta la Seconde Guerre mondiale en Europe ?
 
 **Réponse :** 1939
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** 1939
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter 1939 (1er septembre 1939, invasion de la Pologne par l'Allemagne; France et Royaume-Uni déclarent la guerre le 3 septembre). L'énoncé précise « en Europe » pour écarter la date du début de la guerre en Asie (1937) selon certaines conventions.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://encyclopedia.ushmm.org/narrative/2103/fr — Premier paragraphe.; https://www.herodote.net/histoire/evenement.php?jour=19390901 — Premier paragraphe.; https://www.worldhistory.org/trans/Fr/2-2559/invasion-de-la-pologne-en-1939 — Premier paragraphe.
 
 
 
@@ -1068,13 +1068,13 @@ En quelle année l'Afrique du Sud organisa-t-elle ses premières élections nati
 
 **Réponse :** 1994
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** 1994
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter 1994 (scrutin du 26 au 29 avril 1994, principal jour de vote le 27 avril).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.wikiwand.com/en/1994_South_African_general_election — Introduction.; https://sahistory.org.za/dated-event/south-africas-first-democratic-elections — Fiche.; https://www.universalis.fr/evenement/6-25-mai-1994-election-de-nelson-mandela-a-la-presidence/ — Premier paragraphe.
 
 
 
@@ -1084,13 +1084,13 @@ Quel physicien japonais reçut le prix Nobel de physique 1949 pour sa théorie d
 
 **Réponse :** Hideki Yukawa
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Hideki Yukawa; Yukawa; Yukawa Hideki
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Hideki Yukawa (Yukawa seul toléré). Nobel de physique 1949, prédiction des mésons.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://nobelprize.org/prizes/physics/1949 — Premier paragraphe.; https://www.nobelprize.org/prizes/physics/1949/yukawa/facts/ — Faits.; https://en.wikipedia.org/wiki/Hideki_Yukawa — Introduction.
 
 
 
@@ -1100,13 +1100,13 @@ Quel chimiste américain reçut le Nobel de chimie 1954 puis le Nobel de la paix
 
 **Réponse :** Linus Pauling
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Linus Pauling; Pauling; Linus Carl Pauling
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Linus Pauling (Pauling seul toléré). Chimie 1954; paix 1962 (annoncé et remis en 1963).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://nobelprize.org/laureate/217 — Premier paragraphe.; https://nobelprize.org/prizes/peace/1962/pauling — Faits.; https://profiles.nlm.nih.gov/spotlight/mm/feature/nobel — Premier paragraphe.
 
 
 
@@ -1116,13 +1116,13 @@ Quel physicien indien reçut le Nobel de physique 1930 pour l'effet qui porte so
 
 **Réponse :** C. V. Raman
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** C. V. Raman; Raman; Chandrasekhara Venkata Raman; CV Raman; Venkata Raman; C.V. Raman
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter C. V. Raman (Raman seul toléré; Chandrasekhara Venkata Raman, nom complet, accepté). Effet Raman découvert en 1928; Nobel 1930.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.nobelprize.org/prizes/physics/1930 — Premier paragraphe.; https://www.nobelprize.org/prizes/physics/1930/raman/facts/ — Faits.; https://www.Wikipedia.org/wiki/CV_Raman — Premier paragraphe.
 
 
 
@@ -1132,13 +1132,13 @@ Quelle physicienne germano-américaine reçut le Nobel de physique 1963 pour le 
 
 **Réponse :** Maria Goeppert-Mayer
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Maria Goeppert-Mayer; Maria Goeppert Mayer; Goeppert-Mayer; Maria Mayer; Goeppert Mayer
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Maria Goeppert-Mayer (variantes sans trait d'union acceptées; Goeppert-Mayer seul toléré). Nobel 1963, partagé avec Hans Jensen et Eugene Wigner.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.universalis.fr/encyclopedie/maria-goeppert-mayer/ — Premier paragraphe.; https://www.nobelprize.org/prizes/physics/1963/mayer/ — Faits.; https://en.wikipedia.com/wiki/Maria_Mayer — Introduction.
 
 
 
@@ -1148,13 +1148,13 @@ Quel explorateur et missionnaire écossais est associé à l'exploration de l'Af
 
 **Réponse :** David Livingstone
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** David Livingstone; Livingstone; Dr Livingstone; Docteur Livingstone
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter David Livingstone (Livingstone seul toléré). Missionnaire et explorateur écossais (1813-1873); premier Européen à voir les chutes Victoria (novembre 1855).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.universalis.fr/encyclopedie/david-livingstone/ — Premier paragraphe.; https://static-prod.lib.princeton.edu/visual_materials/maps/websites/africa/livingstone/livingstone.html — Premier paragraphe.; https://fr.vikidia.org/wiki/David_Livingstone — Premier paragraphe.
 
 
 
@@ -1164,29 +1164,29 @@ Quel vaste désert d'Afrique australe traversa-t-il au cours de ses expéditions
 
 **Réponse :** Kalahari
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Kalahari; Désert du Kalahari; Le Kalahari
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Kalahari. Livingstone le traversa en 1849 (avec Oswell et Murray) pour atteindre le lac Ngami.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.universalis.fr/encyclopedie/david-livingstone/ — Biographie.; https://sermonindex.net/books/blaikie-william-garden-the-personal-life-of-david-livingstone/7 — Chapitre 6.; https://static-prod.lib.princeton.edu/visual_materials/maps/websites/africa/livingstone/livingstone.html — Texte.
 
 
 
 ## M09-R16-Q03 — CANTONADE 2
 
-Quel lac d'Afrique orientale explora-t-il en partie au cours de ses voyages ?
+Quel grand lac d'Afrique orientale atteignit-il en 1859 en remontant la rivière Shire ?
 
 **Réponse :** Lac Malawi
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Lac Malawi; Malawi; Lac Nyassa; Nyassa; Lac Nyasa; Nyasa
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Lac Malawi (Lac Nyassa / Nyasa accepté : ancien nom du même lac). Atteint le 17 septembre 1859.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://manuscripts.nls.uk/subjects/3495 — Notice MS.42439.; https://www.sahistory.org.za/dated-event/david-livingstone-discovers-lake-nyasa — Texte.; https://digital.nls.uk/50years/1978.html — Texte.
 
 
 
@@ -1196,13 +1196,13 @@ Quelle ville zambienne porte aujourd'hui son nom ?
 
 **Réponse :** Livingstone
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Livingstone; Ville de Livingstone
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Livingstone. Ville du sud de la Zambie fondée en 1905, près des chutes Victoria.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://fr.vikidia.org/wiki/Livingstone — Premier paragraphe.; https://www.citizendailypost.com/faq/why-is-it-called-livingstone/ — Premier paragraphe.; https://en.wikipedia.com/wiki/Livingstone — Section lieux.
 
 
 
@@ -1212,13 +1212,13 @@ En quelle année mourut-il en Afrique centrale ?
 
 **Réponse :** 1873
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** 1873
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter 1873 (mort le 1er mai 1873 au village du chef Chitambo, près du lac Bangweulu, Zambie actuelle; certaines sources donnent le 4 mai, mais l'année est identique).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.rgs.org/our-collections/stories-from-our-collections/explore-our-collections/photograph-of-mpundu-tree-and-livingstone-tree-bark — Texte.; https://www.wikipedia.com/wiki/Chitambo — Premier paragraphe.; https://westminster-abbey.org/abbey-commemorations/commemorations/david-livingstone — Premier paragraphe.
 
 
 
@@ -1228,13 +1228,13 @@ Quelle est la capitale de la Lettonie ?
 
 **Réponse :** Riga
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Riga; Rīga
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Riga (Rīga accepté). Capitale de la Lettonie.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.larousse.fr/encyclopedie/pays/Lettonie/129652 — Fiche pays.; https://www.coe.int/fr/web/interculturalcities/riga — Premier paragraphe.; https://www.universalis.fr/encyclopedie/lettonie/6-bibliographie/ — Fiche.
 
 
 
@@ -1244,13 +1244,13 @@ Quelle est la capitale de la Slovaquie ?
 
 **Réponse :** Bratislava
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Bratislava; Presbourg
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Bratislava (Presbourg, ancien nom francisé, accepté).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://european-union.europa.eu/principles-countries-history/eu-countries/slovakia_fr — Fiche pays.; https://fr.vikidia.org/wiki/Bratislava — Premier paragraphe.; https://www.universalis.fr/encyclopedie/slovaquie/6-bibliographie/ — Fiche.
 
 
 
@@ -1260,13 +1260,13 @@ Quelle est la capitale de la Moldavie ?
 
 **Réponse :** Chișinău
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Chișinău; Chisinau; Kichinev; Kichinau; Chisinău; Kishinev
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Chișinău (Chisinau sans diacritiques, Kichinev ancien nom russe, acceptés). Capitale de la Moldavie.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.universalis.fr/encyclopedie/chisinau/ — Premier paragraphe.; https://areq.net/lang/fr/Chi%C8%99in%C4%83u.html — Premier paragraphe.; https://www.wikipedia.org/wiki/Moldova — Introduction.
 
 
 
@@ -1276,13 +1276,13 @@ Quelle est la capitale du Monténégro ?
 
 **Réponse :** Podgorica
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Podgorica; Titograd
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Podgorica (Titograd, nom porté de 1946 à 1992, accepté). Capitale du Monténégro; Cetinje n'en est que l'ancienne capitale royale.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.universalis.fr/encyclopedie/podgorica/ — Premier paragraphe.; https://larousse.fr/encyclopedie/ville/Podgorica/138523 — Fiche.; https://www.countryreports.org/country/Montenegro/government.htm — Gouvernement.
 
 
 
@@ -1292,13 +1292,13 @@ Dans la mythologie grecque, quel dieu est le messager des dieux ?
 
 **Réponse :** Hermès
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Hermès; Hermes
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Hermès (Hermes sans accent accepté). Messager des dieux, surtout de Zeus; Iris est aussi messagère mais elle est une déesse, l'énoncé demande « quel dieu ».
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.larousse.fr/encyclopedie/mythologie/Herm%C3%A8s/189818 — Premier paragraphe.; https://fr.vikidia.org/wiki/Hermes — Premier paragraphe.; https://areq.net/lang/fr/Herm%C3%A8s.html — Introduction.
 
 
 
@@ -1308,13 +1308,13 @@ Dans la mythologie nordique, quel lieu accueille les guerriers morts choisis par
 
 **Réponse :** Valhalla
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Valhalla; Walhalla; Valhöll; Valhall; Valhalle
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Valhalla (graphies Walhalla, Valhöll, Valhalle acceptées). Salle d'Odin où séjournent les einherjar, guerriers morts au combat.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.worldhistory.org/trans/fr/1-20067/valhalla/ — Premier paragraphe.; https://www.wikipedia.org/wiki/Valhala — Introduction.; https://fr.vikidia.org/wiki/Valhalla — Premier paragraphe.
 
 
 
@@ -1324,13 +1324,13 @@ Quel lieu de pèlerinage chrétien au Portugal est associé aux apparitions mari
 
 **Réponse :** Fátima
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Fátima; Fatima; Sanctuaire de Fátima; Cova da Iria
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Fátima (Fatima sans accent accepté). Apparitions mariales de 1917 à trois jeunes bergers; Lourdes, en France, correspond à 1858.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.visitportugal.com/fr/content/santuario-de-fatima — Premier paragraphe.; https://www.universalis.fr/encyclopedie/fatima/ — Premier paragraphe.; https://wikipedia.com/wiki/Lady_of_Fatima — Introduction.
 
 
 
@@ -1340,13 +1340,13 @@ Quel lieu de pèlerinage catholique français est associé à Bernadette Soubiro
 
 **Réponse :** Lourdes
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Lourdes; Sanctuaire de Lourdes; Massabielle
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Lourdes. Dix-huit apparitions du 11 février au 16 juillet 1858 à Bernadette Soubirous, grotte de Massabielle.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.universalis.fr/encyclopedie/lourdes/ — Premier paragraphe.; https://www.lourdes-france.org/wp-content/uploads/2025/11/DossierPresse_2026.pdf — Sommaire.; https://en.wikipedia.org/wiki/Lourdes_apparitions — Introduction.
 
 
 
@@ -1356,29 +1356,29 @@ Comment appelle-t-on le mois de jeûne obligatoire dans l'islam ?
 
 **Réponse :** Ramadan
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Ramadan; Ramadân; Ramaḍān; Le ramadan
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Ramadan (graphies Ramadân, Ramaḍān acceptées). Neuvième mois du calendrier hégirien, jeûne obligatoire (quatrième pilier de l'islam).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.universalis.fr/encyclopedie/ramadan — Premier paragraphe.; https://saudipedia.com/fr/le-mois-du-ramadan — Premier paragraphe.; https://www.lalibre.be/belgique/2016/06/06/quest-ce-que-le-ramadan-mois-sacre-pour-les-musulmans-GI4YGAH33VHLVBYWJKTSRHQW2A/ — Premier paragraphe.
 
 
 
 ## M09-R19-Q01 — IDENTIFICATION
 
-40 points : Je suis né en 1913 au Nyassaland. 30 points : Médecin et homme politique, je deviens une figure majeure de la lutte anticoloniale. 20 points : Je dirige le Malawi après son indépendance en 1964. 10 points : Mon prénom est Hastings. Qui suis-je ?
+40 points : Je suis né près de Kasungu, dans l'actuel Malawi, à une date que les historiens ne savent pas fixer avec certitude, et j'ai étudié aux États-Unis puis à Édimbourg. 30 points : Médecin installé en Grande-Bretagne puis en Gold Coast, je rentre au pays pour conduire la lutte anticoloniale. 20 points : Je dirige le Malawi à son indépendance en 1964 et le gouverne jusqu'en 1994. 10 points : Mon prénom est Hastings. Qui suis-je ?
 
 **Réponse :** Hastings Banda
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Hastings Banda; Hastings Kamuzu Banda; Kamuzu Banda; Banda; Ngwazi Banda
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Hastings Banda (Kamuzu Banda, Banda seul tolérés). Indices : 40 = naissance près de Kasungu, études aux États-Unis et à Édimbourg; 30 = médecin au Royaume-Uni puis en Gold Coast, retour au pays; 20 = chef du Malawi de 1964 (indépendance) à 1994; 10 = prénom Hastings. Année de naissance volontairement omise (incertaine : vers 1896-1906).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.vle.lt/Straipsnis/hastings-kamuzu-banda — Notice.; https://www.sahistory.org.za/node/83197 — Fiche.; https://EN.wikipedia.com/wiki/Kamuzu_Banda — Introduction.; https://encyclopedia.com/people/history/african-history-biographies/hastings-kamuzu-banda — Fiche « At a Glance ».
 
 
 
@@ -1388,13 +1388,13 @@ Quelle est la capitale de la Serbie ?
 
 **Réponse :** Belgrade
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Belgrade; Beograd; Београд
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Belgrade (Beograd accepté). Capitale de la Serbie, au confluent de la Save et du Danube.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.universalis.fr/encyclopedie/belgrade/ — Premier paragraphe.; https://www.larousse.fr/encyclopedie/ville/wd/108231 — Premier paragraphe.
 
 
 
@@ -1404,13 +1404,13 @@ Quel écrivain français est l'auteur du Rouge et le Noir ?
 
 **Réponse :** Stendhal
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Stendhal; Henri Beyle; Marie-Henri Beyle
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Stendhal (nom d'état civil Henri Beyle accepté). Le Rouge et le Noir, 1830.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.larousse.fr/dictionnaires/college/Stendhal/38175 — Biographie.; https://Www.Wikipedia.org/wiki/Le_Rouge_et_le_Noir — Fiche.; https://www.universalis.fr/encyclopedie/le-rouge-et-le-noir/ — Premier paragraphe.
 
 
 
@@ -1420,13 +1420,13 @@ Quelle ville italienne est célèbre pour sa tour penchée ?
 
 **Réponse :** Pise
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Pise; Pisa
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Pise (Pisa, nom italien, accepté). Tour penchée, campanile de la cathédrale, Toscane.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://areq.net/lang/fr/Tour_de_Pise.html — Introduction.; https://fr.vikidia.org/wiki/Pise — Premier paragraphe.; https://www.techno-science.net/fr/definitions/tour-de-pise — Introduction.
 
 
 
@@ -1436,13 +1436,13 @@ Quel physicien est associé au principe d'incertitude ?
 
 **Réponse :** Werner Heisenberg
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Werner Heisenberg; Heisenberg; Werner Karl Heisenberg
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Werner Heisenberg (Heisenberg seul toléré). Principe (relations) d'incertitude publié en 1927; Nobel de physique 1932.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.aps.org/apsnews/2008/02/1927-heisenberg-uncertainty-principle — Premier paragraphe.; https://www.universalis.fr/encyclopedie/werner-karl-heisenberg/ — Premier paragraphe.; https://wikipedia.com/wiki/Heisenberg — Introduction.
 
 
 
@@ -1452,13 +1452,13 @@ Quel pays a Tallinn pour capitale ?
 
 **Réponse :** Estonie
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Estonie; L'Estonie; Eesti
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Estonie (Eesti accepté). Tallinn en est la capitale.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.universalis.fr/encyclopedie/tallinn/ — Premier paragraphe.; https://fr.vikidia.org/wiki/Tallinn — Premier paragraphe.; https://areq.net/lang/fr/Tallinn.html — Introduction.
 
 
 
@@ -1468,13 +1468,13 @@ Quel sommet volcanique domine l'île de Tenerife ?
 
 **Réponse :** Teide
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Teide; Le Teide; Pic du Teide; Pico del Teide; Mont Teide
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Teide (pic du Teide, Pico del Teide acceptés). Volcan de Tenerife, point culminant de l'Espagne (3 715 ou 3 718 m selon les sources).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.randozone.com/fiche/1508/pic-de-teide.html — Premier paragraphe.; https://fr.vikidia.org/wiki/Teide — Premier paragraphe.; https://en.wikipedia.com/wiki/Teide — Introduction.
 
 
 
@@ -1484,13 +1484,13 @@ Quel est le symbole chimique du magnésium ?
 
 **Réponse :** Mg
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Mg
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Mg (casse exacte : le symbole s'écrit Mg; « mg » désigne le milligramme).
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.larousse.fr/encyclopedie/divers/magnésium/67387 — Premier paragraphe.; https://www.futura-sciences.com/sciences/definitions/chimie-magnesium-775/ — Généralités.; https://areq.net/lang/fr/Magn%C3%A9sium.html — Introduction.
 
 
 
@@ -1500,13 +1500,13 @@ Combien de minutes compte une heure ?
 
 **Réponse :** 60
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** 60; Soixante
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter 60. Une heure = 60 minutes.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://Www.wikipedia.org/wiki/Minute — Premier paragraphe.; https://kartable.fr/ressources/mathematiques/cours/les-dates-et-les-durees-1/51921 — Cours.; https://www.techno-science.net/fr/definitions/heure — Texte.
 
 
 
@@ -1516,13 +1516,13 @@ Quel est le résultat de 9 × 9 ?
 
 **Réponse :** 81
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** 81; Quatre-vingt-un
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter 81. 9 × 9 = 81.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.nomadeducation.fr/blog/articles/2026-02-26/exercices-multiplication-table-9-primaire — Table de 9.; https://fr.vikidia.org/wiki/Table_de_multiplication — Table de 9.; https://www.pass-education.fr/connaitre-la-table-de-multiplication-par-9-exercices-segpa-erea-niveau-1/ — Astuce 1.
 
 
 
@@ -1532,10 +1532,10 @@ Comment appelle-t-on le passage d'un liquide à l'état gazeux avec formation de
 
 **Réponse :** Ébullition
 
-**Variantes :** Aucune variante consignée.
+**Variantes :** Ébullition; Ebullition; L'ébullition; Vaporisation par ébullition
 
-**Décision :** Contrôles obligatoires ouverts.
+**Décision :** Accepter Ébullition (sans accent accepté). Distinct de l'évaporation, qui se fait à la seule surface du liquide, à toute température.
 
-**Arbitrage :** NON_EXAMINE
+**Arbitrage :** ARBITRAGE_VALIDE
 
-**Preuves :** Contrôle documentaire ouvert.
+**Preuves :** https://www.futura-sciences.com/sciences/definitions/physique-vaporisation-15299/ — Types de vaporisation.; https://aufutur.fr/revisions/physique-chimie/la-fusion-et-lebullition-comprendre-les-changements-detat-et-les-courbes-devolution/ — Section ébullition.; https://www.larousse.fr/encyclopedie/divers/ébullition/45324 — Premier paragraphe.
