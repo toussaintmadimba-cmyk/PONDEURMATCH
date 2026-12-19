@@ -94,6 +94,6 @@ Ne pas lancer M09 sans un nouvel accord après clôture de cette étape.
 - [x] 96 réponses classées; 69 noms propres.
 - [x] Synchronisation, tests exécutés le 19 décembre 2026 (intégrité 193/193; strict : aucun échec propre à M01–M09, restent M10 et la clôture globale des alertes).
 - [x] Rapport MATCH_09.md et deux PDF rendus et inspectés (5 et 32 pages).
-- [ ] Enregistrement GitHub à vérifier sur qc/niveau-1-certification.
+- [x] Enregistrement GitHub vérifié sur qc/niveau-1-certification (commit 6258e19).
 
 Ne pas lancer M10 sans un nouvel accord après clôture de cette étape.
