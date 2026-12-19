@@ -2,11 +2,11 @@
 
 Instruction de l’utilisateur du 18 octobre 2026 : cocher chaque validation et attendre son accord explicite avant de lancer l’étape suivante. Cette consigne remplace l’enchaînement autonome des étapes.
 
-Acquis conservés : matchs 01–05, 480 fiches et dix PDF contrôlés; audit global encore ouvert.
+Acquis conservés : matchs 01–06, 576 fiches et douze PDF contrôlés; audit global encore ouvert.
 
 - [x] Étape 1 : match 04 — TERMINÉE.
 - [x] Étape 2 : match 05 — TERMINÉE le 19 décembre 2026.
-- [ ] Étape 3 : match 06 — attendre l’accord après l’étape 2.
+- [x] Étape 3 : match 06 — TERMINÉE le 19 décembre 2026.
 - [ ] Étape 4 : match 07 — attendre l’accord après l’étape 3.
 - [ ] Étape 5 : match 08 — attendre l’accord après l’étape 4.
 - [ ] Étape 6 : match 09 — attendre l’accord après l’étape 5.
@@ -42,6 +42,18 @@ Résultats : faits/arbitrage/final 96/96; intégrité 193/193; certification glo
 - [x] 96 réponses classées; 68 noms propres.
 - [x] Synchronisation finale et tests réellement exécutés (intégrité 193/193; certification 233/274, aucun échec propre à M01–M05).
 - [x] Rapport MATCH_05.md et deux PDF rendus et inspectés.
+- [x] Enregistrement GitHub vérifié sur qc/niveau-1-certification (commit c6ccabc).
+
+## Validations de l’étape 3
+
+- [x] Accord utilisateur (« LANCES M06 ») et lecture complète des 96 Q/R et des 20 rubriques.
+- [x] 96 preuves documentaires individuelles consignées; 9 questions reformulées (réponses inchangées).
+- [x] Arbitrage complet (96/96 décisions consignées).
+- [x] Déduplication : 307 paires closes le 19 décembre 2026; 5 paires quasi-doublons laissées ouvertes, à traiter dans M09, M10, M16 et M25 (voir MATCH_06.md).
+- [x] Langage A/B, cantonades, relais, quatre indices 40/30/20/10.
+- [x] 96 réponses classées; 68 noms propres.
+- [x] Synchronisation, tests exécutés (intégrité 193/193; strict : aucun échec propre à M01–M06).
+- [x] Rapport MATCH_06.md et deux PDF rendus et inspectés (6 et 27 pages).
 - [ ] Enregistrement GitHub vérifié sur qc/niveau-1-certification.
 
-Ne pas lancer M06 sans un nouvel accord après clôture de cette étape.
+Ne pas lancer M07 sans un nouvel accord après clôture de cette étape.

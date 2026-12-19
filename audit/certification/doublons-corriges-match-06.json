@@ -1,0 +1,141 @@
+{
+  "match": 6,
+  "replaced_question_count": 9,
+  "items": [
+    {
+      "id": "M06-R01-Q01",
+      "before": {
+        "question": "Au 6 octobre 2026, quelle est la capitale du Burundi ?",
+        "answer": "Gitega",
+        "fact_id": "burundi-capital-gitega"
+      },
+      "after": {
+        "question": "Au 19 décembre 2026, quelle est la capitale politique du Burundi ?",
+        "answer": "Gitega",
+        "fact_id": "burundi-capital-gitega"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Réponse concurrente : Bujumbura reste la capitale économique depuis le transfert de la capitale politique à Gitega en 2018; « politique » écarte Bujumbura. Date alignée sur la consultation."
+    },
+    {
+      "id": "M06-R01-Q02",
+      "before": {
+        "question": "Au 6 octobre 2026, quelle monnaie a cours légal à Madagascar ?",
+        "answer": "Ariary",
+        "fact_id": "madagascar-ariary-currency"
+      },
+      "after": {
+        "question": "Au 19 décembre 2026, quelle est la monnaie nationale de Madagascar ?",
+        "answer": "Ariary",
+        "fact_id": "madagascar-ariary-currency"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Limiter la question au nom national corroboré plutôt qu'à une qualification juridique; date alignée sur la consultation."
+    },
+    {
+      "id": "M06-R02-Q01",
+      "before": {
+        "question": "Au 6 octobre 2026, quel sommet constitue le point culminant de l’Algérie ?",
+        "answer": "Mont Tahat",
+        "fact_id": "algeria-highest-mount-tahat"
+      },
+      "after": {
+        "question": "Quel sommet du Hoggar est le point culminant de l'Algérie ?",
+        "answer": "Mont Tahat",
+        "fact_id": "algeria-highest-mount-tahat"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Retirer une date superflue pour une donnée topographique stable; le massif est donné pour écarter les sommets du Tell et des Aurès."
+    },
+    {
+      "id": "M06-R02-Q02",
+      "before": {
+        "question": "Au 6 octobre 2026, quelle est la capitale du Suriname ?",
+        "answer": "Paramaribo",
+        "fact_id": "suriname-capital"
+      },
+      "after": {
+        "question": "Au 19 décembre 2026, quelle est la capitale du Suriname ?",
+        "answer": "Paramaribo",
+        "fact_id": "suriname-capital"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Date de référence alignée sur la consultation."
+    },
+    {
+      "id": "M06-R07-Q04",
+      "before": {
+        "question": "Quel est le participe passé du verbe « résoudre » ?",
+        "answer": "Résolu",
+        "fact_id": "past-participle-resoudre"
+      },
+      "after": {
+        "question": "Quel est le participe passé ordinaire du verbe « résoudre » ?",
+        "answer": "Résolu",
+        "fact_id": "past-participle-resoudre"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Larousse signale une forme rare « résous, résoute » au sens de « transformé en » (brouillard résous en pluie); « ordinaire » écarte cette réponse concurrente."
+    },
+    {
+      "id": "M06-R11-Q06",
+      "before": {
+        "question": "Quelle ville égyptienne se trouve près des pyramides de Gizeh et abrite le Grand Musée égyptien ?",
+        "answer": "Gizeh",
+        "fact_id": "giza-pyramids-gem"
+      },
+      "after": {
+        "question": "Quelle ville égyptienne, banlieue du Caire sur la rive ouest du Nil, a donné son nom au plateau des pyramides de Khéops, Khéphren et Mykérinos ?",
+        "answer": "Gizeh",
+        "fact_id": "giza-pyramids-gem"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "L'énoncé initial contenait déjà la réponse (« pyramides de Gizeh ») et la mention du Grand Musée égyptien créait une réponse concurrente : la presse le situe tantôt à Gizeh, tantôt « au Caire ». Question remplacée par une définition de la ville elle-même."
+    },
+    {
+      "id": "M06-R18-Q05",
+      "before": {
+        "question": "Comment appelle-t-on l’absence de croyance en une divinité ?",
+        "answer": "Athéisme",
+        "fact_id": "atheism-definition"
+      },
+      "after": {
+        "question": "Comment appelle-t-on la doctrine qui nie l'existence de Dieu et de toute divinité ?",
+        "answer": "Athéisme",
+        "fact_id": "atheism-definition"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Question d'origine : « l'absence de croyance en une divinité ». Larousse distingue l'athéisme, qui nie l'existence de Dieu, de l'agnosticisme, refus de prendre parti; « absence de croyance » est une définition plus large, contestée, pouvant faire admettre « agnosticisme » comme réponse concurrente. Reformulée d'après la définition de Larousse."
+    },
+    {
+      "id": "M06-R20-Q03",
+      "before": {
+        "question": "Quelle ville indienne abrite le Fort Rouge et fut longtemps connue comme Delhi impériale ?",
+        "answer": "Delhi",
+        "fact_id": "delhi-red-fort"
+      },
+      "after": {
+        "question": "Quelle ville indienne abrite le Fort Rouge, ancien palais-fort de la capitale moghole Shahjahanabad ?",
+        "answer": "Delhi",
+        "fact_id": "delhi-red-fort"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Formulation fautive : « fut longtemps connue comme Delhi impériale » est approximatif; le Fort Rouge est le palais-fort de Shahjahanabad, ville fondée par Shah Jahan, aujourd'hui quartier de la vieille ville de Delhi. Reformulé d'après la notice UNESCO."
+    },
+    {
+      "id": "M06-R20-Q05",
+      "before": {
+        "question": "Quel biologiste suédois développa la nomenclature binomiale moderne des espèces ?",
+        "answer": "Carl von Linné",
+        "fact_id": "linnaeus-binomial-nomenclature"
+      },
+      "after": {
+        "question": "Quel naturaliste suédois a mis au point la nomenclature binominale des espèces ?",
+        "answer": "Carl von Linné",
+        "fact_id": "linnaeus-binomial-nomenclature"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Terminologie : Larousse et Universalis désignent Linné comme naturaliste et médecin suédois; « biologiste » est anachronique et « moderne » est flou. Reformulé d'après ces sources."
+    }
+  ]
+}

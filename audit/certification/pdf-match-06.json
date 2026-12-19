@@ -1,0 +1,23 @@
+{
+  "match": 6,
+  "reviewed_at": "2026-12-19",
+  "questionnaire_sha256": "d56ddcb031be7c8c172cb99b58224cdd249fb9a3bbf61d63e2d1e29a2c456707",
+  "visual_review": "AUCUN_DEFAUT_DE_MISE_EN_PAGE",
+  "method": "Les 33 pages ont été rendues en PNG puis inspectées sur des planches de contact (zones de texte, 96 questions par édition, absence de corrigé côté lecteur, 96 identifiants côté arbitrage). Inspection à basse résolution : texte tronqué ou chevauchant non observé.",
+  "files": [
+    {
+      "file": "output/pdf/match-06-lecteur.pdf",
+      "sha256": "612676328db5c2b63f902a566b50b2c9809629d4f6b96c98c4c23fc1f19de263",
+      "pages": 6,
+      "question_count": 96,
+      "answer_count": 0
+    },
+    {
+      "file": "output/pdf/match-06-arbitrage.pdf",
+      "sha256": "d8669c12bc3929e8751366a598d7bb2524eaa541c8ff10a0d8e93770e1cb4432",
+      "pages": 27,
+      "question_count": 96,
+      "answer_count": 96
+    }
+  ]
+}

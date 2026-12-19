@@ -8,18 +8,18 @@
 
 ## 1. MANCHETTE A - ÉQUIPE A
 
-**Q1.** Au 6 octobre 2026, quelle est la capitale du Burundi ?
+**Q1.** Au 19 décembre 2026, quelle est la capitale politique du Burundi ?
 **R.** Gitega
 
-**Q2.** Au 6 octobre 2026, quelle monnaie a cours légal à Madagascar ?
+**Q2.** Au 19 décembre 2026, quelle est la monnaie nationale de Madagascar ?
 **R.** Ariary
 
 ## 2. MANCHETTE B - ÉQUIPE B
 
-**Q1.** Au 6 octobre 2026, quel sommet constitue le point culminant de l’Algérie ?
+**Q1.** Quel sommet du Hoggar est le point culminant de l'Algérie ?
 **R.** Mont Tahat
 
-**Q2.** Au 6 octobre 2026, quelle est la capitale du Suriname ?
+**Q2.** Au 19 décembre 2026, quelle est la capitale du Suriname ?
 **R.** Paramaribo
 
 ## 3. SPORTS ET JEUX
@@ -102,7 +102,7 @@
 **Q3.** Quel est le participe passé du verbe « naître » ?
 **R.** Né
 
-**Q4.** Quel est le participe passé du verbe « résoudre » ?
+**Q4.** Quel est le participe passé ordinaire du verbe « résoudre » ?
 **R.** Résolu
 
 ## 8. SCIENCE ET TECHNIQUE
@@ -175,7 +175,7 @@
 **Q5.** Quel astronome danois estima en 1676 que la lumière avait une vitesse finie grâce aux éclipses d'Io ?
 **R.** Ole Rømer
 
-**Q6.** Quelle ville égyptienne se trouve près des pyramides de Gizeh et abrite le Grand Musée égyptien ?
+**Q6.** Quelle ville égyptienne, banlieue du Caire sur la rive ouest du Nil, a donné son nom au plateau des pyramides de Khéops, Khéphren et Mykérinos ?
 **R.** Gizeh
 
 **Q7.** Quel pays a Bogotá pour capitale ?
@@ -306,7 +306,7 @@
 **Q4.** Dans la tradition shinto japonaise, quelle déesse est associée au Soleil ?
 **R.** Amaterasu
 
-**Q5.** Comment appelle-t-on l’absence de croyance en une divinité ?
+**Q5.** Comment appelle-t-on la doctrine qui nie l'existence de Dieu et de toute divinité ?
 **R.** Athéisme
 
 ## 19. IDENTIFICATION
@@ -322,13 +322,13 @@
 **Q2.** Quel écrivain allemand est l’auteur de Faust ?
 **R.** Johann Wolfgang von Goethe
 
-**Q3.** Quelle ville indienne abrite le Fort Rouge et fut longtemps connue comme Delhi impériale ?
+**Q3.** Quelle ville indienne abrite le Fort Rouge, ancien palais-fort de la capitale moghole Shahjahanabad ?
 **R.** Delhi
 
 **Q4.** Quel détroit relie la mer Noire à la mer de Marmara ?
 **R.** Bosphore
 
-**Q5.** Quel biologiste suédois développa la nomenclature binomiale moderne des espèces ?
+**Q5.** Quel naturaliste suédois a mis au point la nomenclature binominale des espèces ?
 **R.** Carl von Linné
 
 **Q6.** Quel pays a La Paz pour siège du gouvernement tandis que Sucre est sa capitale constitutionnelle ?
