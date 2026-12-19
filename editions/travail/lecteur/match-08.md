@@ -10,15 +10,15 @@
 
 ## 1. MANCHETTE A - ÉQUIPE A
 
-**Q1.** Au 6 octobre 2026, quelle est la capitale de la Mauritanie ?
+**Q1.** Au 19 décembre 2026, quelle est la capitale de la Mauritanie ?
 
-**Q2.** Au 6 octobre 2026, quelle monnaie a cours légal en Afrique du Sud ?
+**Q2.** Au 19 décembre 2026, quelle est la monnaie nationale de l'Afrique du Sud ?
 
 ## 2. MANCHETTE B - ÉQUIPE B
 
-**Q1.** Au 6 octobre 2026, quelle est la capitale du Bhoutan ?
+**Q1.** Au 19 décembre 2026, quelle est la capitale du Bhoutan ?
 
-**Q2.** Au 6 octobre 2026, quelle est la capitale du Belize ?
+**Q2.** Au 19 décembre 2026, quelle est la capitale du Belize ?
 
 ## 3. SPORTS ET JEUX
 
@@ -102,7 +102,7 @@
 
 **Q4.** Où suis-je ? Ville égyptienne de Méditerranée fondée par Alexandre le Grand.
 
-**Q5.** Que suis-je ? Lac peu profond partagé par le Tchad, le Cameroun, le Niger et le Nigeria.
+**Q5.** Que suis-je ? Lac peu profond du Sahel dont la superficie varie fortement selon les pluies, partagé par quatre pays dont le Cameroun, le Niger et le Nigeria.
 
 ## 10. DIVERS
 
@@ -182,11 +182,11 @@
 
 **THÈME : EXPLORATION POLAIRE**
 
-**Q1.** Quel explorateur anglo-irlandais mena l’expédition Endurance en Antarctique à partir de 1914 ?
+**Q1.** Quel explorateur mena l’expédition Endurance en Antarctique à partir de 1914 ?
 
 **Q2.** Quel officier britannique atteignit le pôle Sud en janvier 1912 après Roald Amundsen ?
 
-**Q3.** Quel explorateur norvégien traversa le Groenland à ski en 1888 et reçut ensuite le prix Nobel de la paix ?
+**Q3.** Quel explorateur norvégien traversa le Groenland en 1888 et reçut ensuite le prix Nobel de la paix ?
 
 **Q4.** Quel explorateur afro-américain accompagna Robert Peary lors de l’expédition de 1909 vers le pôle Nord ?
 
@@ -198,9 +198,9 @@
 
 **Q3.** Quel instrument jouait-il principalement ?
 
-**Q4.** Quel genre musical est-il devenu l’une des grandes figures mondiales ?
+**Q4.** De quel genre musical est-il devenu l’une des grandes figures mondiales ?
 
-**Q5.** Quelle chanson enregistrée par lui en 1967 commence par le titre What a Wonderful World ?
+**Q5.** Quelle chanson enregistrée par lui en 1967 est restée l’un de ses plus grands succès ?
 
 ## 17. RELAIS B
 

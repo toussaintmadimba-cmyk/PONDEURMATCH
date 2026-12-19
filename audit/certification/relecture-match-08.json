@@ -1,0 +1,16 @@
+{
+  "match": 8,
+  "reviewed_at": "2026-12-19",
+  "cantonades": {
+    "R06": "Rosa Parks: identité par la militante afro-américaine du boycott des bus de Montgomery. Q1 ne donne ni l'État, ni l'année, ni la distinction; Alabama, 1955 et Médaille présidentielle de la Liberté (1996) sont demandés dans l'ordre sans se révéler mutuellement.",
+    "R16": "Louis Armstrong: identité par le surnom Satchmo et l'instrument. Q5 reformulée pour ne plus contenir le titre What a Wonderful World; Q4 corrigée (« De quel genre musical… »). La Nouvelle-Orléans, trompette, jazz et la chanson de 1967 restent indépendants."
+  },
+  "relais": {
+    "R15": "Exploration polaire, quatre explorateurs distincts: Shackleton (Endurance), Scott (pôle Sud 1912), Nansen (Groenland 1888, Nobel 1922), Henson (Peary, 1909). Q1 et Q3 reformulées pour retirer des qualificatifs non étayés (« anglo-irlandais », « à ski »). Atteinte du pôle Nord par Peary et Henson revendiquée mais contestée: la question demande seulement l'accompagnateur.",
+    "R17": "Fleuves d'Europe, quatre fleuves distincts: Rhin, Seine, Pô, Volga. Chaque énoncé donne une relation géographique différente (pays traversés, ville, plaine, longueur)."
+  },
+  "identification": "Kenneth Kaunda: 40 points naissance en 1924 en Rhodésie du Nord; 30 points direction de l'UNIP; 20 points premier président de la Zambie en 1964; 10 points initiales « KK ». Quatre preuves 40/30/20/10.",
+  "oral_reading": "RELECTURE_INTELLECTUELLE_TERMINEE",
+  "arbitration_simulation": "96 énoncés, réponses, variantes et décisions relus. Points examinés pour réponses concurrentes: Scott (17 ou 18 janvier 1912 selon les sources; « janvier 1912 » couvre les deux), Armstrong (naissance 1901 retenue, 1900 revendiquée par lui), Henson (revendication du pôle Nord 1909 contestée), Géorgie (pays, pas l'État américain), Rama (septième avatar), Hégire (date traditionnelle 16 juillet 622). Lecture intellectuelle uniquement, sans répétition physique avec élèves.",
+  "status": "CONTROLE_EDITORIAL_TERMINE"
+}

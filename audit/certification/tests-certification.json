@@ -1,10 +1,10 @@
 {
   "command": "python scripts/certification_niveau1.py check --strict",
-  "executed_at": "2026-12-19T20:15:42.292763+00:00",
+  "executed_at": "2026-12-19T20:24:15.141985+00:00",
   "mode": "certification",
   "test_count": 274,
-  "passed": 249,
-  "failed": 25,
+  "passed": 257,
+  "failed": 17,
   "checks": [
     {
       "test": "M01 fichier",
@@ -1044,46 +1044,46 @@
     {
       "test": "M08 types de réponse calculés",
       "passed": true,
-      "detail": "0 noms propres; 0/96 classés"
+      "detail": "69 noms propres; 96/96 classés"
     },
     {
       "test": "M08 96 validations finales",
-      "passed": false,
+      "passed": true,
       "detail": ""
     },
     {
       "test": "M08 96 classifications",
-      "passed": false,
+      "passed": true,
       "detail": ""
     },
     {
       "test": "M08 objectif noms propres",
-      "passed": false,
-      "detail": "0/96, soit 0.0%"
+      "passed": true,
+      "detail": "69/96, soit 71.9%"
     },
     {
       "test": "M08 preuve localisée complète",
-      "passed": false,
+      "passed": true,
       "detail": ""
     },
     {
       "test": "M08 variantes consignées",
-      "passed": false,
+      "passed": true,
       "detail": ""
     },
     {
       "test": "M08 cantonades et relais relus",
-      "passed": false,
+      "passed": true,
       "detail": ""
     },
     {
       "test": "M08 quatre preuves identification",
-      "passed": false,
+      "passed": true,
       "detail": ""
     },
     {
       "test": "M08 PDF contrôlés et synchronisés",
-      "passed": false,
+      "passed": true,
       "detail": ""
     },
     {

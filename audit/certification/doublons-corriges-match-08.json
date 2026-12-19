@@ -1,0 +1,141 @@
+{
+  "match": 8,
+  "replaced_question_count": 9,
+  "items": [
+    {
+      "id": "M08-R01-Q01",
+      "before": {
+        "question": "Au 6 octobre 2026, quelle est la capitale de la Mauritanie ?",
+        "answer": "Nouakchott",
+        "fact_id": "mauritania-capital-nouakchott"
+      },
+      "after": {
+        "question": "Au 19 décembre 2026, quelle est la capitale de la Mauritanie ?",
+        "answer": "Nouakchott",
+        "fact_id": "mauritania-capital-nouakchott"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Date de consultation alignée sur la vérification du 19 décembre 2026."
+    },
+    {
+      "id": "M08-R01-Q02",
+      "before": {
+        "question": "Au 6 octobre 2026, quelle monnaie a cours légal en Afrique du Sud ?",
+        "answer": "Rand",
+        "fact_id": "south-africa-rand-currency"
+      },
+      "after": {
+        "question": "Au 19 décembre 2026, quelle est la monnaie nationale de l'Afrique du Sud ?",
+        "answer": "Rand",
+        "fact_id": "south-africa-rand-currency"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Date de consultation alignée sur la vérification du 19 décembre 2026. « Cours légal » ouvrait à d'autres devises (le rand a aussi cours légal ailleurs); l'énoncé vise la monnaie nationale."
+    },
+    {
+      "id": "M08-R02-Q01",
+      "before": {
+        "question": "Au 6 octobre 2026, quelle est la capitale du Bhoutan ?",
+        "answer": "Thimphou",
+        "fact_id": "bhutan-capital-thimphu"
+      },
+      "after": {
+        "question": "Au 19 décembre 2026, quelle est la capitale du Bhoutan ?",
+        "answer": "Thimphou",
+        "fact_id": "bhutan-capital-thimphu"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Date de consultation alignée sur la vérification du 19 décembre 2026."
+    },
+    {
+      "id": "M08-R02-Q02",
+      "before": {
+        "question": "Au 6 octobre 2026, quelle est la capitale du Belize ?",
+        "answer": "Belmopan",
+        "fact_id": "belize-capital-belmopan"
+      },
+      "after": {
+        "question": "Au 19 décembre 2026, quelle est la capitale du Belize ?",
+        "answer": "Belmopan",
+        "fact_id": "belize-capital-belmopan"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Date de consultation alignée sur la vérification du 19 décembre 2026."
+    },
+    {
+      "id": "M08-R09-Q05",
+      "before": {
+        "question": "Que suis-je ? Lac peu profond partagé par le Tchad, le Cameroun, le Niger et le Nigeria.",
+        "answer": "Lac Tchad",
+        "fact_id": "lake-chad-four-countries"
+      },
+      "after": {
+        "question": "Que suis-je ? Lac peu profond du Sahel dont la superficie varie fortement selon les pluies, partagé par quatre pays dont le Cameroun, le Niger et le Nigeria.",
+        "answer": "Lac Tchad",
+        "fact_id": "lake-chad-four-countries"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "L'énoncé initial citait « le Tchad » parmi les pays riverains et donnait ainsi le mot-clé de la réponse (Lac Tchad). Le Tchad est retiré de l'énoncé; la réponse reste inchangée."
+    },
+    {
+      "id": "M08-R15-Q01",
+      "before": {
+        "question": "Quel explorateur anglo-irlandais mena l’expédition Endurance en Antarctique à partir de 1914 ?",
+        "answer": "Ernest Shackleton",
+        "fact_id": "shackleton-endurance"
+      },
+      "after": {
+        "question": "Quel explorateur mena l’expédition Endurance en Antarctique à partir de 1914 ?",
+        "answer": "Ernest Shackleton",
+        "fact_id": "shackleton-endurance"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Le qualificatif « anglo-irlandais » n'est pas étayé par les sources consultées et n'apporte rien à l'identification; il est retiré. Réponse inchangée."
+    },
+    {
+      "id": "M08-R15-Q03",
+      "before": {
+        "question": "Quel explorateur norvégien traversa le Groenland à ski en 1888 et reçut ensuite le prix Nobel de la paix ?",
+        "answer": "Fridtjof Nansen",
+        "fact_id": "nansen-greenland-crossing"
+      },
+      "after": {
+        "question": "Quel explorateur norvégien traversa le Groenland en 1888 et reçut ensuite le prix Nobel de la paix ?",
+        "answer": "Fridtjof Nansen",
+        "fact_id": "nansen-greenland-crossing"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Les sources consultées parlent de traîneaux et ne confirment pas « à ski »; le détail est retiré pour ne garder que des éléments vérifiés. Réponse inchangée."
+    },
+    {
+      "id": "M08-R16-Q04",
+      "before": {
+        "question": "Quel genre musical est-il devenu l’une des grandes figures mondiales ?",
+        "answer": "Jazz",
+        "fact_id": "louis-armstrong-jazz"
+      },
+      "after": {
+        "question": "De quel genre musical est-il devenu l’une des grandes figures mondiales ?",
+        "answer": "Jazz",
+        "fact_id": "louis-armstrong-jazz"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Énoncé initial mal formé (« Quel genre musical est-il devenu l'une des grandes figures mondiales ? »); la syntaxe est corrigée sans changer la réponse."
+    },
+    {
+      "id": "M08-R16-Q05",
+      "before": {
+        "question": "Quelle chanson enregistrée par lui en 1967 commence par le titre What a Wonderful World ?",
+        "answer": "What a Wonderful World",
+        "fact_id": "louis-armstrong-wonderful-world"
+      },
+      "after": {
+        "question": "Quelle chanson enregistrée par lui en 1967 est restée l’un de ses plus grands succès ?",
+        "answer": "What a Wonderful World",
+        "fact_id": "louis-armstrong-wonderful-world"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "L'énoncé initial donnait le titre (« commence par le titre What a Wonderful World ») et révélait donc la réponse; il est remplacé par une formulation sans le titre. Réponse inchangée."
+    }
+  ]
+}
