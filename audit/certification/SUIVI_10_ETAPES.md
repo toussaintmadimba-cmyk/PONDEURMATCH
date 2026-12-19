@@ -2,10 +2,10 @@
 
 Instruction de l’utilisateur du 18 octobre 2026 : cocher chaque validation et attendre son accord explicite avant de lancer l’étape suivante. Cette consigne remplace l’enchaînement autonome des étapes.
 
-Acquis conservés : matchs 01–04, 384 fiches et huit PDF contrôlés; audit global encore ouvert.
+Acquis conservés : matchs 01–05, 480 fiches et dix PDF contrôlés; audit global encore ouvert.
 
 - [x] Étape 1 : match 04 — TERMINÉE.
-- [ ] Étape 2 : match 05 — EN COURS; accord « LANCES » reçu le 18 octobre 2026.
+- [x] Étape 2 : match 05 — TERMINÉE le 19 décembre 2026.
 - [ ] Étape 3 : match 06 — attendre l’accord après l’étape 2.
 - [ ] Étape 4 : match 07 — attendre l’accord après l’étape 3.
 - [ ] Étape 5 : match 08 — attendre l’accord après l’étape 4.
@@ -34,14 +34,14 @@ Résultats : faits/arbitrage/final 96/96; intégrité 193/193; certification glo
 
 ## Validations de l’étape 2
 
-- [x] Accord utilisateur et lecture complète des 96 Q/R et 20 rubriques.
-- [ ] 96 preuves documentaires individuelles (75/96 consignées).
-- [ ] Arbitrage complet (75/96 décisions consignées).
-- [ ] Déduplication contre 2 880 Q/R et corrections recontrôlées.
-- [ ] Langage A/B, cantonades, relais, quatre indices.
+- [x] Accord utilisateur et lecture complète des 96 Q/R et des 20 rubriques.
+- [x] 96 preuves documentaires individuelles consignées.
+- [x] Arbitrage complet (96/96 décisions consignées).
+- [x] Déduplication contre 2 880 Q/R; 496 paires clôturées (voir MATCH_05.md pour la méthode).
+- [x] Langage A/B, cantonades, relais, quatre indices.
 - [x] 96 réponses classées; 68 noms propres.
-- [ ] Synchronisation finale et tests réellement exécutés.
-- [ ] Rapport et deux PDF rendus et inspectés.
-- [x] Checkpoint documentaire enregistré sur la branche existante.
+- [x] Synchronisation finale et tests réellement exécutés (intégrité 193/193; certification 233/274, aucun échec propre à M01–M05).
+- [x] Rapport MATCH_05.md et deux PDF rendus et inspectés.
+- [ ] Enregistrement GitHub vérifié sur qc/niveau-1-certification.
 
 Ne pas lancer M06 sans un nouvel accord après clôture de cette étape.

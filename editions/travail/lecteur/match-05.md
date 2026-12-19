@@ -1,4 +1,4 @@
-> ÉDITION DE TRAVAIL — NON CERTIFIÉE.
+> ÉDITION DE TRAVAIL — NON CERTIFIÉE. Questions seules; lecteur uniquement.
 
 # MATCH 05 - NIVEAU 1
 
@@ -124,7 +124,7 @@
 
 **Q2.** Dans quelle ville allemande se trouve la porte de Brandebourg ?
 
-**Q3.** Quelle chaîne montagneuse marque traditionnellement une partie de la limite entre l'Europe et l'Asie en Russie ?
+**Q3.** Quelle chaîne montagneuse russe, qui s'étire depuis la mer de Kara sur plus de 2 000 km, marque traditionnellement la limite entre l'Europe et l'Asie ?
 
 **Q4.** Au 18 octobre 2026, quelle est la capitale de la Roumanie ?
 
@@ -218,7 +218,7 @@
 
 **Q1.** Dans la mythologie grecque, quelle déesse est associée à la chasse et est la sœur jumelle d'Apollon ?
 
-**Q2.** Dans la mythologie nordique, quel dieu est célèbre pour ses ruses et ses métamorphoses ?
+**Q2.** Dans la mythologie nordique, quel personnage, fils d'un géant mais proche des Ases, est célèbre pour ses ruses et ses métamorphoses ?
 
 **Q3.** Quel lieu du Népal est traditionnellement considéré comme le lieu de naissance du Bouddha ?
 

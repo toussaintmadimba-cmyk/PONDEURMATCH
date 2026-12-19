@@ -1,0 +1,81 @@
+{
+  "match": 5,
+  "replaced_question_count": 5,
+  "items": [
+    {
+      "id": "M05-R03-Q04",
+      "before": {
+        "question": "Combien de points rapporte un touchdown au football américain avant la transformation ?",
+        "answer": "6",
+        "fact_id": "american-football-touchdown-six"
+      },
+      "after": {
+        "question": "Selon le glossaire NFL consulté le 18 octobre 2026, quel terme anglais désigne une tentative de jeu, du début de l’action jusqu’au ballon mort ?",
+        "answer": "Down",
+        "fact_id": "football-americain-down-periode-action-ballon-mort"
+      },
+      "decision": "QUESTION_REMPLACEE",
+      "justification": "Précision documentaire et arbitrale du libellé. Comparaison sémantique finale contre 2 880 Q/R : voir doublons-candidats.json."
+    },
+    {
+      "id": "M05-R04-Q05",
+      "before": {
+        "question": "Quel terme italien indique généralement un tempo vif et rapide ?",
+        "answer": "Allegro",
+        "fact_id": "allegro-tempo"
+      },
+      "after": {
+        "question": "À quelle allure faut-il jouer quand une partition indique allegro ?",
+        "answer": "Rapide",
+        "fact_id": "allegro-tempo-rapide"
+      },
+      "decision": "QUESTION_REMPLACEE",
+      "justification": "Précision documentaire et arbitrale du libellé. Comparaison sémantique finale contre 2 880 Q/R : voir doublons-candidats.json."
+    },
+    {
+      "id": "M05-R13-Q03",
+      "before": {
+        "question": "Quel peintre norvégien est l'auteur de Le Cri ?",
+        "answer": "Edvard Munch",
+        "fact_id": "munch-scream"
+      },
+      "after": {
+        "question": "Quel peintre a réalisé La Laitière, conservée au Rijksmuseum d’Amsterdam ?",
+        "answer": "Johannes Vermeer",
+        "fact_id": "vermeer-laitiere-rijksmuseum"
+      },
+      "decision": "QUESTION_REMPLACEE",
+      "justification": "Précision documentaire et arbitrale du libellé. Comparaison sémantique finale contre 2 880 Q/R : voir doublons-candidats.json."
+    },
+    {
+      "id": "M05-R14-Q05",
+      "before": {
+        "question": "En quelle année débuta le génocide contre les Tutsi au Rwanda ?",
+        "answer": "1994",
+        "fact_id": "rwanda-genocide-year-1994"
+      },
+      "after": {
+        "question": "Quel terme économique désigne le transfert à la nation de la propriété d’une entreprise privée ?",
+        "answer": "Nationalisation",
+        "fact_id": "nationalisation-transfert-entreprise-privee-propriete-nationale"
+      },
+      "decision": "QUESTION_REMPLACEE",
+      "justification": "Précision documentaire et arbitrale du libellé. Comparaison sémantique finale contre 2 880 Q/R : voir doublons-candidats.json."
+    },
+    {
+      "id": "M05-R15-Q04",
+      "before": {
+        "question": "Quel Français donna son nom à un ancien procédé photographique présenté publiquement en 1839 ?",
+        "answer": "Louis Daguerre",
+        "fact_id": "daguerre-daguerreotype"
+      },
+      "after": {
+        "question": "Quel pionnier de la photographie a réalisé Point de vue du Gras, pris depuis une fenêtre de sa propriété en Bourgogne ?",
+        "answer": "Nicéphore Niépce",
+        "fact_id": "niepce-point-de-vue-du-gras-photographie"
+      },
+      "decision": "QUESTION_REMPLACEE",
+      "justification": "Précision documentaire et arbitrale du libellé. Comparaison sémantique finale contre 2 880 Q/R : voir doublons-candidats.json."
+    }
+  ]
+}

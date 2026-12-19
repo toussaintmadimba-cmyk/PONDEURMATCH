@@ -1,0 +1,16 @@
+{
+  "match": 5,
+  "reviewed_at": "2026-12-19",
+  "cantonades": {
+    "R06": "Malala Yousafzai: identité par les attaques talibanes de 2012 et la scolarisation des filles. Q1 ne donne ni le pays, ni la vallée, ni l'année du Nobel, ni l'université. Les questions suivantes (pays, vallée de Swat, 2014, Oxford) n'en révèlent pas les réponses les unes aux autres.",
+    "R16": "Harriet Tubman: identité par le nom de naissance Araminta Ross et l'abolitionnisme. Q1 ne donne ni l'État, ni le conflit, ni l'année d'évasion. Maryland, Underground Railroad, guerre de Sécession et 1849 restent indépendants les uns des autres."
+  },
+  "relais": {
+    "R15": "Quatre inventeurs et innovations distincts: Marconi (radio), Morse (code), frères Wright (vol motorisé 1903), Niépce (photographie). Variantes et diacritiques traités.",
+    "R17": "Quatre relations pays-capitale américaines distinctes: Jamaïque-Kingston, Haïti-Port-au-Prince, Costa Rica-San José, Paraguay-Asunción. Situations datées du 18 octobre 2026."
+  },
+  "identification": "Ellen Johnson Sirleaf: 40 points Monrovia 1938; 30 points master d'administration publique à Harvard; 20 points présidente du Liberia en 2006; 10 points prix Nobel de la paix 2011. Quatre preuves 40/30/20/10.",
+  "oral_reading": "RELECTURE_INTELLECTUELLE_TERMINEE",
+  "arbitration_simulation": "96 énoncés, réponses, variantes et décisions relus. Oural, Loki, Artémis, Istanbul, Morse et golfe de Guinée examinés pour réponses concurrentes. Lecture intellectuelle uniquement, sans répétition physique avec élèves.",
+  "status": "CONTROLE_EDITORIAL_TERMINE"
+}

@@ -2,7 +2,7 @@
   "match": 5,
   "level": 1,
   "question_count": 96,
-  "questionnaire_sha256": "61822d6b9744bdcf242cbbbc4c04c87866219c2a849bc3c63ed9661e7ebdae42",
+  "questionnaire_sha256": "eaf5f0f5b18047d54f2e19ca639be2567924f8716bd736913b505b4c61e7e25b",
   "questions": [
     {
       "id": "M05-R01-Q01",
@@ -23,8 +23,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -74,8 +74,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [
         {
@@ -124,8 +124,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -176,8 +176,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -229,8 +229,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -283,8 +283,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -334,8 +334,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -385,8 +385,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [
         {
@@ -437,8 +437,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [
         {
@@ -490,8 +490,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -541,8 +541,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -592,8 +592,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -644,8 +644,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [],
       "decision": "Accepter quatre; le libellé vise l’instrument classique habituel.",
@@ -685,8 +685,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [
         {
@@ -738,8 +738,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [
         {
@@ -789,8 +789,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [
         {
@@ -840,8 +840,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [
         {
@@ -893,8 +893,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [
         {
@@ -945,8 +945,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
       "decision": "Accepter Malala ou son nom complet; l’attaque de 2012 et l’engagement pour les filles discriminent cette militante.",
@@ -980,8 +980,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
       "decision": "Exiger Pakistan, le pays, et non Mingora, la ville.",
@@ -1016,8 +1016,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
       "decision": "Accepter Swat; Pakistan seul est trop large pour une vallée.",
@@ -1051,8 +1051,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [],
       "decision": "Exiger 2014; 2012 est l’année de l’attaque.",
@@ -1088,8 +1088,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
       "decision": "Accepter Oxford ou université d’Oxford; un collège seul demande de préciser l’université.",
@@ -1125,8 +1125,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [],
       "decision": "Accepter active ou forme active; le temps et la voix sont distincts.",
@@ -1162,8 +1162,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [],
       "decision": "Accepter passive ou forme passive; par le professeur désigne l’agent.",
@@ -1198,8 +1198,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [],
       "decision": "Accepter discours direct ou style direct; citation seule peut demander le type de discours.",
@@ -1235,8 +1235,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [
         {
@@ -1286,8 +1286,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -1337,8 +1337,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -1388,8 +1388,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -1440,8 +1440,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [],
       "decision": "Accepter joule ou J; watt mesure la puissance, calorie n’est pas l’unité SI demandée.",
@@ -1477,8 +1477,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [
         {
@@ -1530,8 +1530,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
       "decision": "Accepter Alexandre le Grand ou Alexandre III. Alexandre seul peut demander une précision.",
@@ -1565,8 +1565,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -1617,8 +1617,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
       "decision": "Accepter Pyrénées; ne pas prétendre que toute la frontière suit exactement les sommets ou qu’Andorre n’existe pas.",
@@ -1643,19 +1643,37 @@
       "answer": "Moscou",
       "fact_id": "moscow-kremlin-red-square",
       "tested_fact": "moscow-kremlin-red-square",
-      "accepted_variants": [],
-      "primary_source": null,
-      "secondary_sources": [],
-      "corroboration": null,
-      "consulted_at": null,
-      "factual_status": "NON_EXAMINE",
-      "arbitration_status": "NON_EXAMINE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "accepted_variants": [
+        "Moscou",
+        "Moskva"
+      ],
+      "primary_source": "https://www.larousse.fr/encyclopedie/ville/Moscou/134164",
+      "secondary_sources": [
+        "https://whc.unesco.org/en/list/545/"
+      ],
+      "corroboration": "Moscou est la capitale de la Russie et son noyau historique s'organise autour du Kremlin et de la place Rouge.",
+      "consulted_at": "2026-12-18",
+      "factual_status": "FAIT_VERIFIE",
+      "arbitration_status": "ARBITRAGE_VALIDE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
-      "decision": "Contrôles obligatoires ouverts.",
-      "evidence": [],
+      "decision": "Accepter Moscou. « Capitale russe » écarte les autres kremlins (Kazan, Novgorod) et fixe la ville.",
+      "evidence": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/ville/Moscou/134164",
+          "locator": "Notice Moscou : première ligne (capitale de la Russie) et partie Géographie (noyau historique autour du Kremlin et de la place Rouge).",
+          "support": "Moscou est donnée comme capitale russe, avec le Kremlin et la place Rouge dans son centre historique.",
+          "consulted_at": "2026-12-18"
+        },
+        {
+          "url": "https://whc.unesco.org/en/list/545/",
+          "locator": "Fiche UNESCO n° 545 : Kremlin and Red Square, Moscow, Fédération de Russie.",
+          "support": "L'UNESCO inscrit ensemble le Kremlin et la place Rouge de Moscou.",
+          "consulted_at": "2026-12-18"
+        }
+      ],
       "inherited_references": [],
       "inherited_status": null
     },
@@ -1669,19 +1687,38 @@
       "answer": "Tigre",
       "fact_id": "tigris-baghdad",
       "tested_fact": "tigris-baghdad",
-      "accepted_variants": [],
-      "primary_source": null,
-      "secondary_sources": [],
-      "corroboration": null,
-      "consulted_at": null,
-      "factual_status": "NON_EXAMINE",
-      "arbitration_status": "NON_EXAMINE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "accepted_variants": [
+        "Tigre",
+        "Le Tigre",
+        "Tigris"
+      ],
+      "primary_source": "https://www.larousse.fr/encyclopedie/riviere-lac/Tigre/146772",
+      "secondary_sources": [
+        "https://fr.vikidia.org/wiki/Tigre_(fleuve)"
+      ],
+      "corroboration": "Le Tigre passe à Bagdad puis conflue avec l'Euphrate à al-Qurna, ce qui forme le Chatt al-Arab.",
+      "consulted_at": "2026-12-18",
+      "factual_status": "FAIT_VERIFIE",
+      "arbitration_status": "ARBITRAGE_VALIDE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
-      "decision": "Contrôles obligatoires ouverts.",
-      "evidence": [],
+      "decision": "Accepter Tigre. L'Euphrate ne traverse pas Bagdad et c'est le Tigre qui le rejoint à al-Qurna pour former le Chatt al-Arab.",
+      "evidence": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/riviere-lac/Tigre/146772",
+          "locator": "Notice Tigre : phrase d'ouverture.",
+          "support": "Fleuve de Turquie et d'Irak qui forme avec l'Euphrate le Chatt al-Arab.",
+          "consulted_at": "2026-12-18"
+        },
+        {
+          "url": "https://fr.vikidia.org/wiki/Tigre_(fleuve)",
+          "locator": "Section Géographie.",
+          "support": "Le Tigre traverse l'Irak du nord-ouest au sud-est en passant par Mossoul, Tikrit, Samarra et Bagdad.",
+          "consulted_at": "2026-12-18"
+        }
+      ],
       "inherited_references": [],
       "inherited_status": null
     },
@@ -1695,19 +1732,46 @@
       "answer": "Vallée du Grand Rift",
       "fact_id": "great-rift-valley",
       "tested_fact": "great-rift-valley",
-      "accepted_variants": [],
-      "primary_source": null,
-      "secondary_sources": [],
-      "corroboration": null,
-      "consulted_at": null,
-      "factual_status": "NON_EXAMINE",
-      "arbitration_status": "NON_EXAMINE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "accepted_variants": [
+        "Vallée du Grand Rift",
+        "Grand Rift",
+        "Grande Vallée du Rift",
+        "Rift est-africain"
+      ],
+      "primary_source": "https://www.universalis.fr/encyclopedie/rift-valleys-africains/",
+      "secondary_sources": [
+        "https://fr.vikidia.org/wiki/Grand_rift_africain",
+        "https://www.techno-science.net/fr/definitions/vallee-du-grand-rift"
+      ],
+      "corroboration": "Le rift est-africain est une grande structure d'effondrement orientée nord-sud, depuis la dépression de l'Afar jusqu'à la vallée du Zambèze.",
+      "consulted_at": "2026-12-18",
+      "factual_status": "FAIT_VERIFIE",
+      "arbitration_status": "ARBITRAGE_VALIDE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
-      "decision": "Contrôles obligatoires ouverts.",
-      "evidence": [],
+      "decision": "Accepter les quatre appellations. Rift seul : demander de préciser. La question vise la dépression d'Afrique orientale, pas ses prolongements en Asie.",
+      "evidence": [
+        {
+          "url": "https://www.universalis.fr/encyclopedie/rift-valleys-africains/",
+          "locator": "Article « Rift est-africain » : phrase d'ouverture.",
+          "support": "Le rift parcourt sur plusieurs milliers de kilomètres la partie orientale de l'Afrique, depuis le golfe de Tadjourah au nord.",
+          "consulted_at": "2026-12-18"
+        },
+        {
+          "url": "https://fr.vikidia.org/wiki/Grand_rift_africain",
+          "locator": "Section « La vallée du Grand Rift ».",
+          "support": "Immense vallée d'effondrement d'Afrique de l'Est, d'environ 6 300 km du nord au sud, entre la mer Rouge et la vallée du Zambèze.",
+          "consulted_at": "2026-12-18"
+        },
+        {
+          "url": "https://www.techno-science.net/fr/definitions/vallee-du-grand-rift",
+          "locator": "Introduction de l'article.",
+          "support": "Elle va du sud de la mer Rouge au Zambèze sur plus de 6 000 km.",
+          "consulted_at": "2026-12-18"
+        }
+      ],
       "inherited_references": [],
       "inherited_status": null
     },
@@ -1721,19 +1785,30 @@
       "answer": "Lac Supérieur",
       "fact_id": "lake-superior-largest-great-lake",
       "tested_fact": "lake-superior-largest-great-lake",
-      "accepted_variants": [],
-      "primary_source": null,
+      "accepted_variants": [
+        "Lac Supérieur",
+        "Superior",
+        "Lake Superior"
+      ],
+      "primary_source": "https://archive.epa.gov/airquality/gr8water/web/html/lakes.html",
       "secondary_sources": [],
-      "corroboration": null,
-      "consulted_at": null,
-      "factual_status": "NON_EXAMINE",
-      "arbitration_status": "NON_EXAMINE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "corroboration": "Le tableau de l'EPA donne 31 700 mi² pour Superior, devant Huron (23 000) et Michigan (22 300).",
+      "consulted_at": "2026-12-18",
+      "factual_status": "FAIT_VERIFIE",
+      "arbitration_status": "ARBITRAGE_VALIDE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
-      "decision": "Contrôles obligatoires ouverts.",
-      "evidence": [],
+      "decision": "Accepter Lac Supérieur. Le critère (superficie) est donné; le lac Michigan est plus petit et le lac Huron aussi.",
+      "evidence": [
+        {
+          "url": "https://archive.epa.gov/airquality/gr8water/web/html/lakes.html",
+          "locator": "Tableau des caractéristiques physiques, ligne « Surface area (mi2) » : 31 700 / 22 300 / 23 000 / 9 910 / 7 340 pour Superior, Michigan, Huron, Erie, Ontario.",
+          "support": "Superior a la plus grande superficie des cinq Grands Lacs.",
+          "consulted_at": "2026-12-18"
+        }
+      ],
       "inherited_references": [],
       "inherited_status": null
     },
@@ -1747,19 +1822,31 @@
       "answer": "Détroit de Béring",
       "fact_id": "bering-strait-alaska-siberia",
       "tested_fact": "bering-strait-alaska-siberia",
-      "accepted_variants": [],
-      "primary_source": null,
+      "accepted_variants": [
+        "Détroit de Béring",
+        "Béring",
+        "Détroit de Behring",
+        "Bering Strait"
+      ],
+      "primary_source": "https://www.defense.gouv.fr/sites/default/files/cesm/BM234_Dtroit_de_Bring.pdf",
       "secondary_sources": [],
-      "corroboration": null,
-      "consulted_at": null,
-      "factual_status": "NON_EXAMINE",
-      "arbitration_status": "NON_EXAMINE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "corroboration": "Le détroit de Béring sépare la Sibérie orientale de l'Alaska.",
+      "consulted_at": "2026-12-18",
+      "factual_status": "FAIT_VERIFIE",
+      "arbitration_status": "ARBITRAGE_VALIDE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
-      "decision": "Contrôles obligatoires ouverts.",
-      "evidence": [],
+      "decision": "Accepter Détroit de Béring. Béring seul accepté car aucun autre détroit n'est en jeu.",
+      "evidence": [
+        {
+          "url": "https://www.defense.gouv.fr/sites/default/files/cesm/BM234_Dtroit_de_Bring.pdf",
+          "locator": "Premier paragraphe de la note du CESM.",
+          "support": "Il sépare l'Eurasie (cap Dejnev, Sibérie orientale) du continent américain (cap du Prince-de-Galles, Alaska).",
+          "consulted_at": "2026-12-18"
+        }
+      ],
       "inherited_references": [],
       "inherited_status": null
     },
@@ -1773,19 +1860,31 @@
       "answer": "Péninsule Arabique",
       "fact_id": "arabian-peninsula-countries",
       "tested_fact": "arabian-peninsula-countries",
-      "accepted_variants": [],
-      "primary_source": null,
+      "accepted_variants": [
+        "Péninsule Arabique",
+        "Péninsule arabique",
+        "Arabie",
+        "Péninsule d'Arabie"
+      ],
+      "primary_source": "https://www.larousse.fr/encyclopedie/autre-region/wd/105881",
       "secondary_sources": [],
-      "corroboration": null,
-      "consulted_at": null,
-      "factual_status": "NON_EXAMINE",
-      "arbitration_status": "NON_EXAMINE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "corroboration": "L'Arabie est une péninsule partagée notamment entre l'Arabie saoudite, le Yémen et Oman.",
+      "consulted_at": "2026-12-18",
+      "factual_status": "FAIT_VERIFIE",
+      "arbitration_status": "ARBITRAGE_VALIDE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
-      "decision": "Contrôles obligatoires ouverts.",
-      "evidence": [],
+      "decision": "Accepter les quatre formes. La question donne trois États de la péninsule; aucune autre entité ne les regroupe.",
+      "evidence": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/autre-region/wd/105881",
+          "locator": "Notice Arabie : définition et partage entre États.",
+          "support": "Péninsule du sud-ouest de l'Asie répartie entre l'Arabie saoudite, le Yémen, Oman et d'autres États.",
+          "consulted_at": "2026-12-18"
+        }
+      ],
       "inherited_references": [],
       "inherited_status": null
     },
@@ -1799,19 +1898,36 @@
       "answer": "Golfe de Guinée",
       "fact_id": "gulf-guinea-location",
       "tested_fact": "gulf-guinea-location",
-      "accepted_variants": [],
-      "primary_source": null,
-      "secondary_sources": [],
-      "corroboration": null,
-      "consulted_at": null,
-      "factual_status": "NON_EXAMINE",
-      "arbitration_status": "NON_EXAMINE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "accepted_variants": [
+        "Golfe de Guinée"
+      ],
+      "primary_source": "https://wikimonde.com/article/Golfe_de_Guin%C3%A9e",
+      "secondary_sources": [
+        "https://www.eeas.europa.eu/eeas/eu-maritime-security-factsheet-gulf-guinea_fr"
+      ],
+      "corroboration": "Le golfe de Guinée est une mer bordière de l'Atlantique le long de l'Afrique occidentale et centrale.",
+      "consulted_at": "2026-12-18",
+      "factual_status": "FAIT_VERIFIE",
+      "arbitration_status": "ARBITRAGE_VALIDE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
-      "decision": "Contrôles obligatoires ouverts.",
-      "evidence": [],
+      "decision": "Accepter Golfe de Guinée. Golfe du Bénin et golfe du Biafra sont des subdivisions plus petites, donc ne répondent pas.",
+      "evidence": [
+        {
+          "url": "https://wikimonde.com/article/Golfe_de_Guin%C3%A9e",
+          "locator": "Premier paragraphe de l'article.",
+          "support": "Mer bordière de l'Atlantique qui occupe l'angle occidental de l'Afrique, à l'ouest de sa partie centrale.",
+          "consulted_at": "2026-12-18"
+        },
+        {
+          "url": "https://www.eeas.europa.eu/eeas/eu-maritime-security-factsheet-gulf-guinea_fr",
+          "locator": "Fiche de l'UE, présentation de la zone.",
+          "support": "Zone maritime concernant l'Afrique occidentale et centrale.",
+          "consulted_at": "2026-12-18"
+        }
+      ],
       "inherited_references": [],
       "inherited_status": null
     },
@@ -1835,8 +1951,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -1885,8 +2001,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -1922,23 +2038,57 @@
       "section_number": 11,
       "section": "ÉCLAIR 1",
       "number": 3,
-      "question": "Quelle chaîne montagneuse marque traditionnellement une partie de la limite entre l'Europe et l'Asie en Russie ?",
+      "question": "Quelle chaîne montagneuse russe, qui s'étire depuis la mer de Kara sur plus de 2 000 km, marque traditionnellement la limite entre l'Europe et l'Asie ?",
       "answer": "Oural",
       "fact_id": "ural-europe-asia",
       "tested_fact": "ural-europe-asia",
-      "accepted_variants": [],
-      "primary_source": null,
-      "secondary_sources": [],
-      "corroboration": null,
-      "consulted_at": null,
-      "factual_status": "NON_EXAMINE",
-      "arbitration_status": "NON_EXAMINE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "accepted_variants": [
+        "Oural",
+        "Monts Oural",
+        "L'Oural"
+      ],
+      "primary_source": "https://wikimonde.com/article/Oural",
+      "secondary_sources": [
+        "https://www.larousse.fr/encyclopedie/mont/wd/136596"
+      ],
+      "corroboration": "Les monts Oural, longs de plus de 2 000 km depuis la mer de Kara, marquent traditionnellement la limite Europe-Asie.",
+      "consulted_at": "2026-12-18",
+      "factual_status": "FAIT_VERIFIE",
+      "arbitration_status": "ARBITRAGE_VALIDE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
-      "corrections": [],
-      "decision": "Contrôles obligatoires ouverts.",
-      "evidence": [],
+      "corrections": [
+        {
+          "before": {
+            "question": "Quelle chaîne montagneuse marque traditionnellement une partie de la limite entre l'Europe et l'Asie en Russie ?",
+            "answer": "Oural",
+            "fact_id": "ural-europe-asia"
+          },
+          "after": {
+            "question": "Quelle chaîne montagneuse russe, qui s'étire depuis la mer de Kara sur plus de 2 000 km, marque traditionnellement la limite entre l'Europe et l'Asie ?",
+            "answer": "Oural",
+            "fact_id": "ural-europe-asia"
+          },
+          "reason": "Réponse concurrente légitime : l'énoncé d'origine (« une partie de la limite ... en Russie ») pouvait aussi viser le Caucase. L'indice mer de Kara et la longueur désignent l'Oural seul.",
+          "reviewed_at": "2026-12-18"
+        }
+      ],
+      "decision": "Accepter Oural. Le Caucase est écarté par l'indice « depuis la mer de Kara ».",
+      "evidence": [
+        {
+          "url": "https://wikimonde.com/article/Oural",
+          "locator": "Paragraphe d'introduction.",
+          "support": "Chaîne de 2 300 km environ, de la mer de Kara à la rivière Oural ; elle marque traditionnellement la limite entre l'Europe et l'Asie.",
+          "consulted_at": "2026-12-18"
+        },
+        {
+          "url": "https://www.larousse.fr/encyclopedie/mont/wd/136596",
+          "locator": "Notice « chaîne de l'Oural », passage final.",
+          "support": "Elle se situe à la jonction de l'Europe et de l'Asie.",
+          "consulted_at": "2026-12-18"
+        }
+      ],
       "inherited_references": [],
       "inherited_status": null
     },
@@ -1963,8 +2113,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -2004,19 +2154,30 @@
       "answer": "Sicile",
       "fact_id": "sicily-largest-mediterranean-island",
       "tested_fact": "sicily-largest-mediterranean-island",
-      "accepted_variants": [],
-      "primary_source": null,
+      "accepted_variants": [
+        "Sicile",
+        "La Sicile",
+        "Sicilia"
+      ],
+      "primary_source": "https://www.larousse.fr/encyclopedie/autre-region/Sicile/144226",
       "secondary_sources": [],
-      "corroboration": null,
-      "consulted_at": null,
-      "factual_status": "NON_EXAMINE",
-      "arbitration_status": "NON_EXAMINE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "corroboration": "La Sicile (25 708 km²) est la plus grande île de la Méditerranée, devant la Sardaigne et Chypre.",
+      "consulted_at": "2026-12-18",
+      "factual_status": "FAIT_VERIFIE",
+      "arbitration_status": "ARBITRAGE_VALIDE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
-      "decision": "Contrôles obligatoires ouverts.",
-      "evidence": [],
+      "decision": "Accepter Sicile. Sardaigne est la deuxième et Chypre la troisième; le critère de superficie est donné.",
+      "evidence": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/autre-region/Sicile/144226",
+          "locator": "Notice Sicile : première phrase de la partie Géographie.",
+          "support": "La Sicile est la plus grande île de la Méditerranée, avec 25 708 km².",
+          "consulted_at": "2026-12-18"
+        }
+      ],
       "inherited_references": [],
       "inherited_status": null
     },
@@ -2043,8 +2204,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -2093,8 +2254,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -2144,8 +2305,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [],
       "decision": "Accepter onze. Huit, neuf et dix sont composés; un n’est pas premier.",
@@ -2181,8 +2342,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [
         {
@@ -2233,8 +2394,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [
         {
@@ -2285,8 +2446,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -2335,8 +2496,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -2385,8 +2546,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -2436,8 +2597,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -2486,8 +2647,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -2537,8 +2698,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -2589,8 +2750,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -2641,8 +2802,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -2695,8 +2856,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -2746,8 +2907,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [],
       "decision": "Accepter triptyque; polyptyque est plus général et diptyque correspond à deux panneaux.",
@@ -2785,8 +2946,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
       "decision": "Accepter plan Marshall ou le nom développé; doctrine Truman est une politique distincte.",
@@ -2811,19 +2972,30 @@
       "answer": "Hô Chi Minh",
       "fact_id": "ho-chi-minh-vietnam-independence",
       "tested_fact": "ho-chi-minh-vietnam-independence",
-      "accepted_variants": [],
-      "primary_source": null,
+      "accepted_variants": [
+        "Hô Chi Minh",
+        "Ho Chi Minh",
+        "Nguyên Ai Quôc (nom antérieur)"
+      ],
+      "primary_source": "https://www.larousse.fr/encyclopedie/personnage/H%C3%B4_Chi_Minh/124051",
       "secondary_sources": [],
-      "corroboration": null,
-      "consulted_at": null,
-      "factual_status": "NON_EXAMINE",
-      "arbitration_status": "NON_EXAMINE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "corroboration": "Hô Chi Minh proclame la République démocratique du Viêt Nam le 2 septembre 1945.",
+      "consulted_at": "2026-12-18",
+      "factual_status": "FAIT_VERIFIE",
+      "arbitration_status": "ARBITRAGE_VALIDE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
-      "decision": "Contrôles obligatoires ouverts.",
-      "evidence": [],
+      "decision": "Accepter Hô Chi Minh, avec ou sans accents. Bao Dai avait proclamé une autre indépendance en mars 1945, mais la question vise la République démocratique.",
+      "evidence": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/personnage/H%C3%B4_Chi_Minh/124051",
+          "locator": "Notice Hô Chi Minh, passage sur la capitulation japonaise.",
+          "support": "À Hanoi, il proclame le 2 septembre 1945 l'indépendance de la République.",
+          "consulted_at": "2026-12-18"
+        }
+      ],
       "inherited_references": [],
       "inherited_status": null
     },
@@ -2849,8 +3021,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
       "decision": "Accepter traité de Maastricht ou traité sur l’Union européenne. Distinguer signature de 1992 et entrée en vigueur de 1993.",
@@ -2885,8 +3057,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [],
       "decision": "Exiger 1969; les vols autour de la Lune ne sont pas des marches sur son sol.",
@@ -2923,8 +3095,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [
         {
@@ -2964,19 +3136,29 @@
       "answer": "Guglielmo Marconi",
       "fact_id": "marconi-radio",
       "tested_fact": "marconi-radio",
-      "accepted_variants": [],
-      "primary_source": null,
+      "accepted_variants": [
+        "Guglielmo Marconi",
+        "Marconi"
+      ],
+      "primary_source": "https://www.nobelprize.org/prizes/physics/1909/marconi/facts/",
       "secondary_sources": [],
-      "corroboration": null,
-      "consulted_at": null,
-      "factual_status": "NON_EXAMINE",
-      "arbitration_status": "NON_EXAMINE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "corroboration": "Marconi, né à Bologne, a reçu le prix Nobel de physique 1909 pour ses apports à la télégraphie sans fil.",
+      "consulted_at": "2026-12-18",
+      "factual_status": "FAIT_VERIFIE",
+      "arbitration_status": "ARBITRAGE_VALIDE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
-      "decision": "Contrôles obligatoires ouverts.",
-      "evidence": [],
+      "decision": "Accepter Marconi. Le thème Inventeurs est annoncé; Braun, associé au même prix Nobel, est allemand.",
+      "evidence": [
+        {
+          "url": "https://www.nobelprize.org/prizes/physics/1909/marconi/facts/",
+          "locator": "Page Facts : naissance à Bologne (Italie) et motivation du prix.",
+          "support": "Marconi est né à Bologne et a été récompensé pour ses travaux sur la télégraphie sans fil.",
+          "consulted_at": "2026-12-18"
+        }
+      ],
       "inherited_references": [],
       "inherited_status": null
     },
@@ -2990,19 +3172,38 @@
       "answer": "Samuel Morse",
       "fact_id": "samuel-morse-code",
       "tested_fact": "samuel-morse-code",
-      "accepted_variants": [],
-      "primary_source": null,
-      "secondary_sources": [],
-      "corroboration": null,
-      "consulted_at": null,
-      "factual_status": "NON_EXAMINE",
-      "arbitration_status": "NON_EXAMINE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "accepted_variants": [
+        "Samuel Morse",
+        "Morse",
+        "Samuel Finley Breese Morse"
+      ],
+      "primary_source": "https://www.larousse.fr/encyclopedie/personnage/Samuel_Finley_Breese_Morse/134128",
+      "secondary_sources": [
+        "https://www.larousse.fr/dictionnaires/francais/code_Morse/52702"
+      ],
+      "corroboration": "Samuel Morse, Américain, est l'inventeur du télégraphe électrique et son nom désigne le code de traits et de points.",
+      "consulted_at": "2026-12-18",
+      "factual_status": "FAIT_VERIFIE",
+      "arbitration_status": "ARBITRAGE_VALIDE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
-      "decision": "Contrôles obligatoires ouverts.",
-      "evidence": [],
+      "decision": "Accepter Morse. Le code porte son nom; Alfred Vail ne répond pas car le code n'est pas appelé « code Vail ».",
+      "evidence": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/personnage/Samuel_Finley_Breese_Morse/134128",
+          "locator": "Première ligne de la notice.",
+          "support": "Peintre américain, inventeur du télégraphe électrique qui porte son nom.",
+          "consulted_at": "2026-12-18"
+        },
+        {
+          "url": "https://www.larousse.fr/dictionnaires/francais/code_Morse/52702",
+          "locator": "Définition du code Morse.",
+          "support": "Code télégraphique où les caractères sont représentés par des groupes de traits et de points.",
+          "consulted_at": "2026-12-18"
+        }
+      ],
       "inherited_references": [],
       "inherited_status": null
     },
@@ -3029,8 +3230,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -3083,8 +3284,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -3135,8 +3336,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -3185,8 +3386,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
       "decision": "Exiger l’État du Maryland; Dorchester est le comté.",
@@ -3222,8 +3423,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
       "decision": "Accepter le nom anglais ou ces traductions; il ne s’agit pas d’un véritable chemin de fer.",
@@ -3259,8 +3460,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
       "decision": "Accepter guerre de Sécession ou guerre civile américaine; distinguer la guerre d’Indépendance.",
@@ -3294,8 +3495,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [],
       "decision": "Exiger 1849; ses missions d’aide aux évasions sont postérieures.",
@@ -3329,8 +3530,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -3380,8 +3581,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -3431,8 +3632,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -3482,8 +3683,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -3523,19 +3724,37 @@
       "answer": "Artémis",
       "fact_id": "artemis-hunt-apollo",
       "tested_fact": "artemis-hunt-apollo",
-      "accepted_variants": [],
-      "primary_source": null,
-      "secondary_sources": [],
-      "corroboration": null,
-      "consulted_at": null,
-      "factual_status": "NON_EXAMINE",
-      "arbitration_status": "NON_EXAMINE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "accepted_variants": [
+        "Artémis",
+        "Artemis"
+      ],
+      "primary_source": "https://www.larousse.fr/encyclopedie/mythologie/Art%C3%A9mis/189049",
+      "secondary_sources": [
+        "https://www.larousse.fr/encyclopedie/mythologie/L%C3%A9to/190057"
+      ],
+      "corroboration": "Artémis est la déesse grecque de la chasse et la sœur jumelle d'Apollon.",
+      "consulted_at": "2026-12-18",
+      "factual_status": "FAIT_VERIFIE",
+      "arbitration_status": "ARBITRAGE_VALIDE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
-      "decision": "Contrôles obligatoires ouverts.",
-      "evidence": [],
+      "decision": "Accepter Artémis. Diane est le nom romain : la question demande la mythologie grecque, donc demander le nom grec. L'ordre de naissance n'est pas en jeu.",
+      "evidence": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/mythologie/Art%C3%A9mis/189049",
+          "locator": "Notice Artémis.",
+          "support": "Déesse grecque de la chasse, fille de Léto et sœur jumelle d'Apollon.",
+          "consulted_at": "2026-12-18"
+        },
+        {
+          "url": "https://www.larousse.fr/encyclopedie/mythologie/L%C3%A9to/190057",
+          "locator": "Passage sur l'accouchement de Léto.",
+          "support": "Léto met au monde les jumeaux Apollon et Artémis.",
+          "consulted_at": "2026-12-18"
+        }
+      ],
       "inherited_references": [],
       "inherited_status": null
     },
@@ -3545,23 +3764,63 @@
       "section_number": 18,
       "section": "MYTHOLOGIE ET RELIGION",
       "number": 2,
-      "question": "Dans la mythologie nordique, quel dieu est célèbre pour ses ruses et ses métamorphoses ?",
+      "question": "Dans la mythologie nordique, quel personnage, fils d'un géant mais proche des Ases, est célèbre pour ses ruses et ses métamorphoses ?",
       "answer": "Loki",
       "fact_id": "loki-trickster",
       "tested_fact": "loki-trickster",
-      "accepted_variants": [],
-      "primary_source": null,
-      "secondary_sources": [],
-      "corroboration": null,
-      "consulted_at": null,
-      "factual_status": "NON_EXAMINE",
-      "arbitration_status": "NON_EXAMINE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "accepted_variants": [
+        "Loki",
+        "Loke"
+      ],
+      "primary_source": "https://www.larousse.fr/encyclopedie/divers/Loki/130260",
+      "secondary_sources": [
+        "https://www.larousse.fr/encyclopedie/divers/mythologies_nordiques/185867",
+        "https://www.worldhistory.org/trans/fr/1-16424/loki/"
+      ],
+      "corroboration": "Loki est proche des Ases, fils d'un géant, fauteur de troubles et se transforme en plusieurs êtres (jument, saumon).",
+      "consulted_at": "2026-12-18",
+      "factual_status": "FAIT_VERIFIE",
+      "arbitration_status": "ARBITRAGE_VALIDE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
-      "corrections": [],
-      "decision": "Contrôles obligatoires ouverts.",
-      "evidence": [],
+      "corrections": [
+        {
+          "before": {
+            "question": "Dans la mythologie nordique, quel dieu est célèbre pour ses ruses et ses métamorphoses ?",
+            "answer": "Loki",
+            "fact_id": "loki-trickster"
+          },
+          "after": {
+            "question": "Dans la mythologie nordique, quel personnage, fils d'un géant mais proche des Ases, est célèbre pour ses ruses et ses métamorphoses ?",
+            "answer": "Loki",
+            "fact_id": "loki-trickster"
+          },
+          "reason": "Ambiguïté de statut : Larousse classe Loki comme géant proche des Ases et non comme dieu, et Odin, également rusé, était une réponse concurrente. L'indice « fils d'un géant » distingue Loki (père : le géant Fárbauti).",
+          "reviewed_at": "2026-12-18"
+        }
+      ],
+      "decision": "Accepter Loki. Odin est écarté par « fils d'un géant ».",
+      "evidence": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/divers/Loki/130260",
+          "locator": "Notice Loki, définition.",
+          "support": "Géant de la mythologie scandinave, proche des Ases, ennemi des dieux.",
+          "consulted_at": "2026-12-18"
+        },
+        {
+          "url": "https://www.larousse.fr/encyclopedie/divers/mythologies_nordiques/185867",
+          "locator": "Partie sur les Ases.",
+          "support": "Odin est aussi décrit comme fourbe et rusé ; cette notice confirme donc que la ruse seule ne désigne pas Loki.",
+          "consulted_at": "2026-12-18"
+        },
+        {
+          "url": "https://www.worldhistory.org/trans/fr/1-16424/loki/",
+          "locator": "Passages sur sa famille et ses transformations.",
+          "support": "Selon l'Edda en prose de Snorri, son père est le géant Fárbauti ; il se serait transformé en faucon, en mouche, en puce, et en jument.",
+          "consulted_at": "2026-12-18"
+        }
+      ],
       "inherited_references": [],
       "inherited_status": null
     },
@@ -3575,19 +3834,29 @@
       "answer": "Lumbini",
       "fact_id": "lumbini-buddha-birth",
       "tested_fact": "lumbini-buddha-birth",
-      "accepted_variants": [],
-      "primary_source": null,
+      "accepted_variants": [
+        "Lumbini",
+        "Lumbinî"
+      ],
+      "primary_source": "https://whc.unesco.org/en/list/666/",
       "secondary_sources": [],
-      "corroboration": null,
-      "consulted_at": null,
-      "factual_status": "NON_EXAMINE",
-      "arbitration_status": "NON_EXAMINE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "corroboration": "L'UNESCO situe la naissance du Bouddha à Lumbini, dans le sud du Népal.",
+      "consulted_at": "2026-12-18",
+      "factual_status": "FAIT_VERIFIE",
+      "arbitration_status": "ARBITRAGE_VALIDE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
-      "decision": "Contrôles obligatoires ouverts.",
-      "evidence": [],
+      "decision": "Accepter Lumbini. Le pays est donné (Népal).",
+      "evidence": [
+        {
+          "url": "https://whc.unesco.org/en/list/666/",
+          "locator": "Texte de présentation du bien.",
+          "support": "Le Bouddha serait né en 623 av. J.-C. à Lumbini, dans la plaine du Terai, au sud du Népal.",
+          "consulted_at": "2026-12-18"
+        }
+      ],
       "inherited_references": [],
       "inherited_status": null
     },
@@ -3601,19 +3870,29 @@
       "answer": "Bethléem",
       "fact_id": "bethlehem-jesus-birth",
       "tested_fact": "bethlehem-jesus-birth",
-      "accepted_variants": [],
-      "primary_source": null,
+      "accepted_variants": [
+        "Bethléem",
+        "Bethlehem"
+      ],
+      "primary_source": "https://www.larousse.fr/encyclopedie/ville/Bethl%C3%A9em/108709",
       "secondary_sources": [],
-      "corroboration": null,
-      "consulted_at": null,
-      "factual_status": "NON_EXAMINE",
-      "arbitration_status": "NON_EXAMINE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "corroboration": "Bethléem est une ville de Cisjordanie, lieu de naissance de Jésus selon les Évangiles.",
+      "consulted_at": "2026-12-18",
+      "factual_status": "FAIT_VERIFIE",
+      "arbitration_status": "ARBITRAGE_VALIDE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
-      "decision": "Contrôles obligatoires ouverts.",
-      "evidence": [],
+      "decision": "Accepter Bethléem. La mention « la tradition chrétienne » rend la réponse arbitrable malgré le caractère évangélique du récit.",
+      "evidence": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/ville/Bethl%C3%A9em/108709",
+          "locator": "Notice Bethléem, première phrase.",
+          "support": "Ville de Cisjordanie, au sud de Jérusalem, lieu de naissance de Jésus selon les évangélistes.",
+          "consulted_at": "2026-12-18"
+        }
+      ],
       "inherited_references": [],
       "inherited_status": null
     },
@@ -3627,19 +3906,38 @@
       "answer": "Baptême",
       "fact_id": "baptism-rite",
       "tested_fact": "baptism-rite",
-      "accepted_variants": [],
-      "primary_source": null,
-      "secondary_sources": [],
-      "corroboration": null,
-      "consulted_at": null,
-      "factual_status": "NON_EXAMINE",
-      "arbitration_status": "NON_EXAMINE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "accepted_variants": [
+        "Baptême",
+        "Le baptême",
+        "Sacrement du baptême"
+      ],
+      "primary_source": "https://www.larousse.fr/encyclopedie/divers/bapt%C3%AAme/25545",
+      "secondary_sources": [
+        "https://www.larousse.fr/dictionnaires/college/bapt%C3%AAme/3740"
+      ],
+      "corroboration": "Le baptême, rite d'eau, marque l'entrée dans l'Église chrétienne.",
+      "consulted_at": "2026-12-18",
+      "factual_status": "FAIT_VERIFIE",
+      "arbitration_status": "ARBITRAGE_VALIDE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [],
-      "decision": "Contrôles obligatoires ouverts.",
-      "evidence": [],
+      "decision": "Accepter Baptême. L'eucharistie ou la confirmation ne répondent pas à « entrée par l'eau ».",
+      "evidence": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/divers/bapt%C3%AAme/25545",
+          "locator": "Définition d'ouverture.",
+          "support": "Sacrement fondamental qui marque l'insertion dans l'Église du Christ.",
+          "consulted_at": "2026-12-18"
+        },
+        {
+          "url": "https://www.larousse.fr/dictionnaires/college/bapt%C3%AAme/3740",
+          "locator": "Définition du dictionnaire collège.",
+          "support": "Sacrement qui marque l'entrée dans l'Église chrétienne, conféré avec de l'eau.",
+          "consulted_at": "2026-12-18"
+        }
+      ],
       "inherited_references": [],
       "inherited_status": null
     },
@@ -3669,8 +3967,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -3742,8 +4040,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -3794,8 +4092,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -3835,19 +4133,37 @@
       "answer": "Istanbul",
       "fact_id": "istanbul-hagia-sophia-blue-mosque",
       "tested_fact": "istanbul-hagia-sophia-blue-mosque",
-      "accepted_variants": [],
-      "primary_source": null,
-      "secondary_sources": [],
-      "corroboration": null,
-      "consulted_at": null,
-      "factual_status": "NON_EXAMINE",
-      "arbitration_status": "NON_EXAMINE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "accepted_variants": [
+        "Istanbul",
+        "Constantinople (ancien nom de la même ville)"
+      ],
+      "primary_source": "https://whc.unesco.org/en/list/356/",
+      "secondary_sources": [
+        "https://whc.unesco.org/document/216600"
+      ],
+      "corroboration": "Sainte-Sophie et la Mosquée bleue se trouvent dans le secteur historique inscrit d'Istanbul.",
+      "consulted_at": "2026-12-18",
+      "factual_status": "FAIT_VERIFIE",
+      "arbitration_status": "ARBITRAGE_VALIDE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
-      "decision": "Contrôles obligatoires ouverts.",
-      "evidence": [],
+      "decision": "Accepter Istanbul. Constantinople accepté comme ancien nom de la même ville. Ankara ne répond pas.",
+      "evidence": [
+        {
+          "url": "https://whc.unesco.org/en/list/356/",
+          "locator": "Présentation du bien Historic Areas of Istanbul.",
+          "support": "Parmi ses chefs-d'œuvre : l'Hippodrome, Sainte-Sophie (VIe s.) et la mosquée Süleymaniye.",
+          "consulted_at": "2026-12-18"
+        },
+        {
+          "url": "https://whc.unesco.org/document/216600",
+          "locator": "Passage sur la zone de Sultanahmet.",
+          "support": "La zone comprend la mosquée Sainte-Sophie, le palais de Topkapı et la Mosquée bleue.",
+          "consulted_at": "2026-12-18"
+        }
+      ],
       "inherited_references": [],
       "inherited_status": null
     },
@@ -3861,19 +4177,29 @@
       "answer": "Anders Celsius",
       "fact_id": "anders-celsius-temperature-scale",
       "tested_fact": "anders-celsius-temperature-scale",
-      "accepted_variants": [],
-      "primary_source": null,
+      "accepted_variants": [
+        "Anders Celsius",
+        "Celsius"
+      ],
+      "primary_source": "https://www.larousse.fr/encyclopedie/personnage/Anders_Celsius/112308",
       "secondary_sources": [],
-      "corroboration": null,
-      "consulted_at": null,
-      "factual_status": "NON_EXAMINE",
-      "arbitration_status": "NON_EXAMINE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "corroboration": "Anders Celsius, astronome et physicien suédois, a créé en 1742 l'échelle qui porte son nom.",
+      "consulted_at": "2026-12-18",
+      "factual_status": "FAIT_VERIFIE",
+      "arbitration_status": "ARBITRAGE_VALIDE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
-      "decision": "Contrôles obligatoires ouverts.",
-      "evidence": [],
+      "decision": "Accepter Anders Celsius. Le nom de famille seul suffit; la nationalité suédoise est donnée.",
+      "evidence": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/personnage/Anders_Celsius/112308",
+          "locator": "Notice, dernière phrase.",
+          "support": "Il créa en 1742 l'échelle thermométrique à laquelle on a donné son nom.",
+          "consulted_at": "2026-12-18"
+        }
+      ],
       "inherited_references": [],
       "inherited_status": null
     },
@@ -3887,19 +4213,30 @@
       "answer": "Mont Blanc",
       "fact_id": "mont-blanc-highest-alps",
       "tested_fact": "mont-blanc-highest-alps",
-      "accepted_variants": [],
-      "primary_source": null,
+      "accepted_variants": [
+        "Mont Blanc",
+        "Mont-Blanc",
+        "Monte Bianco"
+      ],
+      "primary_source": "https://www.larousse.fr/encyclopedie/mont/mont_Blanc/109035",
       "secondary_sources": [],
-      "corroboration": null,
-      "consulted_at": null,
-      "factual_status": "NON_EXAMINE",
-      "arbitration_status": "NON_EXAMINE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "corroboration": "Le mont Blanc est le point culminant des Alpes (environ 4 810 m).",
+      "consulted_at": "2026-12-18",
+      "factual_status": "FAIT_VERIFIE",
+      "arbitration_status": "ARBITRAGE_VALIDE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [],
-      "decision": "Contrôles obligatoires ouverts.",
-      "evidence": [],
+      "decision": "Accepter Mont Blanc. L'altitude exacte (4 807 ou 4 810 m selon les sources) n'est pas demandée. Le massif du Mont-Blanc seul n'est pas le sommet.",
+      "evidence": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/mont/mont_Blanc/109035",
+          "locator": "Première phrase de la notice.",
+          "support": "Point culminant des Alpes, 4 810 m environ.",
+          "consulted_at": "2026-12-18"
+        }
+      ],
       "inherited_references": [],
       "inherited_status": null
     },
@@ -3923,8 +4260,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "nom_propre",
       "corrections": [
         {
@@ -3964,19 +4301,29 @@
       "answer": "Na",
       "fact_id": "sodium-symbol-na",
       "tested_fact": "sodium-symbol-na",
-      "accepted_variants": [],
-      "primary_source": null,
+      "accepted_variants": [
+        "Na",
+        "Na (natrium)"
+      ],
+      "primary_source": "https://www.larousse.fr/encyclopedie/divers/sodium/92376",
       "secondary_sources": [],
-      "corroboration": null,
-      "consulted_at": null,
-      "factual_status": "NON_EXAMINE",
-      "arbitration_status": "NON_EXAMINE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "corroboration": "Na est le symbole chimique du sodium, issu de natrium.",
+      "consulted_at": "2026-12-18",
+      "factual_status": "FAIT_VERIFIE",
+      "arbitration_status": "ARBITRAGE_VALIDE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [],
-      "decision": "Contrôles obligatoires ouverts.",
-      "evidence": [],
+      "decision": "Accepter Na. La casse stricte (Na) est celle du symbole; « NA » est accepté à l'oral.",
+      "evidence": [
+        {
+          "url": "https://www.larousse.fr/encyclopedie/divers/sodium/92376",
+          "locator": "Première phrase de la notice.",
+          "support": "Métal alcalin de symbole Na, numéro atomique 11.",
+          "consulted_at": "2026-12-18"
+        }
+      ],
       "inherited_references": [],
       "inherited_status": null
     },
@@ -4001,8 +4348,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [],
       "decision": "Accepter cent; l’unité est déjà donnée.",
@@ -4040,8 +4387,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [],
       "decision": "Accepter 180 degrés ou pi radians. 180 seul est recevable à l’oral dans ce contexte; euclidien exclut le cas sphérique.",
@@ -4076,8 +4423,8 @@
       "consulted_at": "2026-10-18",
       "factual_status": "FAIT_VERIFIE",
       "arbitration_status": "ARBITRAGE_VALIDE",
-      "deduplication_status": "NON_EXAMINE",
-      "final_status": "NON_EXAMINE",
+      "deduplication_status": "DOUBLON_CONTROLE",
+      "final_status": "VALIDE_FINAL",
       "response_type": "autre",
       "corrections": [],
       "decision": "Accepter peau; le foie est un organe interne et ne répond pas au plus grand organe du corps considéré dans son ensemble.",

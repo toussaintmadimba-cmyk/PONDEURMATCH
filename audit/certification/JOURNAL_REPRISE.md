@@ -1,12 +1,14 @@
-# Point de reprise actif — étape 2 / M05 en cours
+# Point de reprise actif — étape 2 terminée, accord attendu
 
-Accord « LANCES » reçu le 18 octobre 2026. M05 : 75/96 faits documentés avec décisions d’arbitrage, 68 noms propres sur 96 réponses classées. Aucun statut final M05 attribué. Les quatre répétitions déjà identifiées ont des remplacements documentés; comparaison sémantique finale encore ouverte.
+19 décembre 2026 : match 05 contrôlé à 96/96, 20 rubriques conservées, 68 noms propres. 496 paires candidates closes; deux réponses concurrentes corrigées (Oural, Loki). Rapport MATCH_05.md; deux PDF (lecteur 6 pages, arbitrage 21 pages) rendus et inspectés.
 
-Incident : le serveur local a perdu sa connexion pendant l’enregistrement du lot suivant. Les 48 fiches déjà écrites localement ont été reconstruites depuis les données vérifiées de cette conversation; 27 autres ont été ajoutées via le connecteur GitHub. Le registre, le questionnaire et les éditions provisoires du présent checkpoint constituent la reprise durable. Ne pas écraser ce commit avec les 48 fiches locales anciennes.
+**ARRÊT : attendre l'accord explicite de l'utilisateur avant l'étape 3 / match 06.** Après accord, point exact : M06-R01-Q01.
 
-Les tests Python M05 et ses PDF n’ont pas été exécutés à ce stade. Derniers résultats antérieurs, propres au checkpoint M04 : intégrité 193/193 et certification 225/274. Ils ne valident pas les nouvelles modifications M05.
+Décisions du 19 décembre 2026 : relation inversée tolérée (Chili/Santiago M05-M10); même protocole pour les 30 matchs, niveaux 2 et 3 inclus.
 
-À poursuivre : les 21 fiches dont factual_status diffère de FAIT_VERIFIE, puis déduplication, relecture complète, tests et deux PDF. Ne pas lancer M06 sans un nouvel accord explicite après clôture M05. Collection NON CERTIFIÉE; aucune fusion vers main.
+Derniers tests réels : 19 décembre 2026; intégrité 193/193, certification 233/274, aucun échec propre à M01–M05.
+
+Enregistrement sur qc/niveau-1-certification; PR #1 en brouillon, aucune fusion vers main.
 
 ---
 
