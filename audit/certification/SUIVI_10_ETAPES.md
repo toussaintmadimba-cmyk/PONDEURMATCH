@@ -80,6 +80,6 @@ Ne pas lancer M08 sans un nouvel accord après clôture de cette étape.
 - [x] 96 réponses classées; 69 noms propres.
 - [x] Synchronisation, tests exécutés (intégrité 193/193; strict : aucun échec propre à M01–M08).
 - [x] Rapport MATCH_08.md et deux PDF rendus et inspectés (6 et 31 pages).
-- [ ] Enregistrement GitHub vérifié sur qc/niveau-1-certification.
+- [x] Enregistrement GitHub vérifié sur qc/niveau-1-certification (commit b6b645e).
 
 Ne pas lancer M09 sans un nouvel accord après clôture de cette étape.
