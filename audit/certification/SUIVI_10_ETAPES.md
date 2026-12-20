@@ -128,6 +128,6 @@ Ne pas lancer l’étape 9 (21 PDF officiels) sans un nouvel accord après clôt
 - [x] 20 PDF de matchs régénérés avec --official, texte extrait contrôlé, pages inspectées (voir PDF_OFFICIELS.md).
 - [x] 21e PDF : sommaire du niveau 1 (contenu choisi faute de définition dans le suivi).
 - [x] Tests exécutés le 20 décembre 2026 : intégrité 193/193; strict 274/274.
-- [ ] Enregistrement GitHub vérifié sur qc/niveau-1-certification.
+- [x] Enregistrement GitHub vérifié sur qc/niveau-1-certification (commit 4a91a0b).
 
 Ne pas lancer l’étape 10 (contrôles finaux, décision de certification, PR) sans un nouvel accord après clôture de cette étape.
