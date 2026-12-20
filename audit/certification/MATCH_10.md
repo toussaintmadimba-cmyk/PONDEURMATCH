@@ -13,6 +13,6 @@ Date de clôture individuelle : 20 décembre 2026.
 - Relu : cantonades Amílcar Cabral et Valentina Terechkova, relais romanciers africains et capitales du Caucase et d'Asie centrale, identification Maurice Yaméogo (40/30/20/10), voir relecture-match-10.json.
 - PDF lecteur : 6 pages, 96 questions, aucun corrigé. PDF arbitrage : 31 pages, 96 corrigés. Pages rendues et inspectées sur planche de contact à basse résolution; empreintes dans pdf-match-10.json.
 - Tests exécutés le 20 décembre 2026 : intégrité 193/193; strict : 273/274, seule la clôture globale des alertes sémantiques échoue.
-- Acquis cumulés : 960/960 fiches contrôlées et vingt PDF. Les 30 matchs du niveau 1 ne sont pas tous certifiés : l'audit transversal (étape 8) et les PDF officiels (étape 9) restent à faire.
+- Acquis cumulés : 960/960 fiches contrôlées et vingt PDF. Les dix matchs du niveau 1 sont contrôlés individuellement; l'audit transversal (étape 8), les PDF officiels (étape 9) et la clôture (étape 10) restent à faire.
 - Pas de répétition physique avec élèves; relecture intellectuelle uniquement.
 - Branche qc/niveau-1-certification; aucune fusion vers main. Prochaine action conditionnée à l'accord de l'utilisateur : étape 8.

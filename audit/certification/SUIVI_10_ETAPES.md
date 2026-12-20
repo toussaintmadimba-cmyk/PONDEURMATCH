@@ -108,6 +108,6 @@ Ne pas lancer M10 sans un nouvel accord après clôture de cette étape.
 - [x] 96 réponses classées; 68 noms propres.
 - [x] Synchronisation, tests exécutés le 20 décembre 2026 (intégrité 193/193; strict : seule échoue la clôture globale des alertes sémantiques).
 - [x] Rapport MATCH_10.md et deux PDF rendus et inspectés (6 et 31 pages).
-- [ ] Enregistrement GitHub vérifié sur qc/niveau-1-certification.
+- [x] Enregistrement GitHub vérifié sur qc/niveau-1-certification (commit c830d93).
 
 Ne pas lancer l’étape 8 (audit transversal des 960 questions) sans un nouvel accord après clôture de cette étape.
