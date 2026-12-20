@@ -10,7 +10,7 @@ Acquis conservés : matchs 01–06, 576 fiches et douze PDF contrôlés; audit g
 - [x] Étape 4 : match 07 — TERMINÉE le 19 décembre 2026.
 - [x] Étape 5 : match 08 terminé; attendre l’accord avant le match 09.
 - [x] Étape 6 : match 09 terminé; attendre l’accord avant le match 10.
-- [ ] Étape 7 : match 10 — attendre l’accord après l’étape 6.
+- [x] Étape 7 : match 10 terminé; attendre l’accord avant l’étape 8.
 - [ ] Étape 8 : audit transversal des 960 questions contre les 30 matchs.
 - [ ] Étape 9 : génération et inspection des 21 PDF officiels.
 - [ ] Étape 10 : contrôles finaux, décision de certification et PR prête à examiner; aucune fusion vers main.
@@ -97,3 +97,17 @@ Ne pas lancer M09 sans un nouvel accord après clôture de cette étape.
 - [x] Enregistrement GitHub vérifié sur qc/niveau-1-certification (commit 6258e19).
 
 Ne pas lancer M10 sans un nouvel accord après clôture de cette étape.
+
+## Validations de l’étape 7
+
+- [x] Accord utilisateur (« LANCES M10 ») et lecture complète des 96 Q/R et des 20 rubriques.
+- [x] 96 preuves documentaires individuelles consignées; 18 questions reformulées ou remplacées (voir doublons-corriges-match-10.json).
+- [x] Arbitrage complet (96/96 décisions consignées).
+- [x] Déduplication : 274 paires candidates closes le 20 décembre 2026; 3 paires laissées ouvertes vers M22, M24 et M26 (même fait, énoncé différent), à traiter à ces étapes.
+- [x] Langage A/B, cantonades, relais, quatre indices 40/30/20/10 (indices Yaméogo réécrits).
+- [x] 96 réponses classées; 68 noms propres.
+- [x] Synchronisation, tests exécutés le 20 décembre 2026 (intégrité 193/193; strict : seule échoue la clôture globale des alertes sémantiques).
+- [x] Rapport MATCH_10.md et deux PDF rendus et inspectés (6 et 31 pages).
+- [ ] Enregistrement GitHub vérifié sur qc/niveau-1-certification.
+
+Ne pas lancer l’étape 8 (audit transversal des 960 questions) sans un nouvel accord après clôture de cette étape.

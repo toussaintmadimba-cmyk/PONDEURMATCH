@@ -10,15 +10,15 @@
 
 ## 1. MANCHETTE A - ÉQUIPE A
 
-**Q1.** Au 7 octobre 2026, quelle ville est la capitale administrative de l'Eswatini ?
+**Q1.** Au 20 décembre 2026, quelle ville est la capitale administrative de l'Eswatini ?
 
-**Q2.** Au 7 octobre 2026, quelle monnaie a cours légal au Ghana ?
+**Q2.** Au 20 décembre 2026, quelle monnaie a cours légal au Ghana ?
 
 ## 2. MANCHETTE B - ÉQUIPE B
 
-**Q1.** Au 7 octobre 2026, quelle est la capitale du Timor oriental ?
+**Q1.** Au 20 décembre 2026, quelle est la capitale du Timor oriental ?
 
-**Q2.** Au 7 octobre 2026, quelle est la capitale du Tadjikistan ?
+**Q2.** Au 20 décembre 2026, quelle est la capitale du Tadjikistan ?
 
 ## 3. SPORTS ET JEUX
 
@@ -30,7 +30,7 @@
 
 **Q4.** Combien de pierres chaque équipe lance-t-elle au total dans une manche classique de curling ?
 
-**Q5.** Quel sport de raquette se pratique dans un court fermé entouré de murs ?
+**Q5.** Quel sport de raquette, né vers 1830 à l'école de Harrow en Angleterre, se joue avec une petite balle de caoutchouc creuse dans un court à quatre murs ?
 
 ## 4. CINÉMA ET MUSIQUE
 
@@ -40,7 +40,7 @@
 
 **Q3.** Quel réalisateur néo-zélandais réalisa la trilogie Le Seigneur des anneaux ?
 
-**Q4.** Quel instrument à vent en bois utilise une anche double ?
+**Q4.** Quel instrument à vent de la famille des bois, à anche double et à perce conique, donne traditionnellement le la d'accord à l'orchestre ?
 
 **Q5.** Quel terme musical italien désigne un ralentissement progressif du tempo ?
 
@@ -60,7 +60,7 @@
 
 **Q1.** Quel agronome et dirigeant anticolonial africain né en 1924 organisa une lutte de libération contre le Portugal ?
 
-**Q2.** Quel parti fonda-t-il en 1956 ?
+**Q2.** Quel parti cofonda-t-il en 1956 ?
 
 **Q3.** Quel pays d'Afrique de l'Ouest fut au cœur de sa lutte armée contre le Portugal ?
 
@@ -88,9 +88,9 @@
 
 **Q3.** Quel scientifique italien construisit en 1800 une pile électrique qui porte son nom ?
 
-**Q4.** Quelle unité du Système international mesure la puissance ?
+**Q4.** Quelle unité du Système international mesure la température thermodynamique ?
 
-**Q5.** Combien d'éléments chimiques sont officiellement reconnus dans le tableau périodique en 2026 ?
+**Q5.** Au 20 décembre 2026, combien d'éléments chimiques sont officiellement reconnus dans le tableau périodique ?
 
 ## 9. QUI, QUE, OÙ SUIS-JE ?
 
@@ -138,7 +138,7 @@
 
 **Q9.** Quel est le symbole chimique du zinc ?
 
-**Q10.** Quel organe filtre le sang et participe à la formation de l'urine ?
+**Q10.** Quel organe digestif en forme de poche, relié à l'œsophage, reçoit les aliments et sécrète le suc gastrique ?
 
 # MI-TEMPS
 
@@ -150,7 +150,7 @@
 
 **Q3.** Quel grand stade de Kinshasa fut inauguré en 1994 ?
 
-**Q4.** Quel est le principal aéroport international situé à l'est de Kinshasa ?
+**Q4.** Quel est le principal aéroport international de Kinshasa ?
 
 **Q5.** Quel musicien congolais est surnommé « Mopao Mokonzi » ?
 
@@ -164,7 +164,7 @@
 
 **Q4.** Quelle écrivaine sud-africaine reçut le prix Nobel de littérature en 1991 ?
 
-**Q5.** Comment appelle-t-on un poème de quatorze vers ?
+**Q5.** Comment appelle-t-on une strophe de quatre vers ?
 
 ## 14. MONDE CONTEMPORAIN
 
@@ -182,13 +182,13 @@
 
 **THÈME : ROMANCIERS AFRICAINS**
 
-**Q1.** Quelle écrivaine nigériane est l'auteure de Les Enfants sont une bénédiction, traduit de The Joys of Motherhood ?
+**Q1.** Quelle écrivaine nigériane est l'auteure du roman The Joys of Motherhood, publié en 1979 ?
 
 **Q2.** Quel écrivain somalien est l'auteur du roman Maps ?
 
 **Q3.** Quelle écrivaine sénégalaise est l'auteure de La Grève des bàttu ?
 
-**Q4.** Quel écrivain congolais est l'auteur de Le Pleurer-rire ?
+**Q4.** Quel écrivain de la République du Congo est l'auteur du roman Le Pleurer-rire, publié en 1982 ?
 
 ## 16. CANTONADE 2
 
@@ -212,7 +212,7 @@
 
 **Q3.** Quelle est la capitale du Turkménistan ?
 
-**Q4.** Quelle est la capitale du Turkménistan, en Asie centrale ?
+**Q4.** Quel pays du Caucase a Bakou pour capitale ?
 
 ## 18. MYTHOLOGIE ET RELIGION
 
@@ -228,7 +228,7 @@
 
 ## 19. IDENTIFICATION
 
-**Q1.** 40 points : Je suis né en 1898 à Bwaké, en Haute-Volta. 30 points : Instituteur puis responsable politique, je joue un rôle majeur dans la vie de mon territoire. 20 points : Je deviens le premier président de la Haute-Volta indépendante en 1960. 10 points : Mon prénom est Maurice. Qui suis-je ?
+**Q1.** 40 points : Je suis né en 1921 à Koudougou, dans une famille paysanne mossi, avec une sœur jumelle. 30 points : Employé de l'administration coloniale française puis dirigeant syndical chrétien, je suis élu à l'assemblée territoriale en 1946. 20 points : Je suis le premier président de la Haute-Volta, en fonction à l'indépendance, le 5 août 1960, et je quitte le pouvoir en janvier 1966 après une grève générale. 10 points : Mon prénom est Maurice. Qui suis-je ?
 
 ## 20. ÉCLAIR 2
 
@@ -242,7 +242,7 @@
 
 **Q5.** Quel pays a La Valette pour capitale ?
 
-**Q6.** Quel volcan sicilien est l'un des plus actifs d'Europe ?
+**Q6.** Quelle île volcanique des îles Éoliennes, au nord de la Sicile, est surnommée le « phare de la Méditerranée » en raison de ses éruptions quasi continues ?
 
 **Q7.** Quel est le symbole chimique du cuivre ?
 
@@ -250,4 +250,4 @@
 
 **Q9.** Quelle est la moitié de 144 ?
 
-**Q10.** Comment appelle-t-on le passage de l'état gazeux à l'état liquide ?
+**Q10.** Comment appelle-t-on le phénomène par lequel la vapeur d'eau de l'air se transforme en gouttelettes liquides sur une vitre froide, formant de la buée ?

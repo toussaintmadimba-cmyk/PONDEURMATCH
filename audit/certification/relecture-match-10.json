@@ -1,0 +1,16 @@
+{
+  "match": 10,
+  "reviewed_at": "2026-12-20",
+  "cantonades": {
+    "R06": "Amílcar Cabral: identité par l'agronome et dirigeant anticolonial né en 1924, assassiné en 1973. Q2 reformulée (« Quel parti cofonda-t-il en 1956 ? ») car Cabral a fondé le PAIGC avec cinq autres militants et non seul; Guinée-Bissau, Cap-Vert et 1973 restent indépendants.",
+    "R16": "Valentina Terechkova: identité par l'ancienne ouvrière du textile, première femme dans l'espace. Vostok 6, URSS, 1963 et Iaroslavl (région de naissance) restent des faits indépendants; aucune question ne révèle la réponse d'une autre."
+  },
+  "relais": {
+    "R15": "Romanciers africains, quatre auteurs distincts: Buchi Emecheta (Nigeria, The Joys of Motherhood, 1979), Nuruddin Farah (Somalie, Maps, 1986), Aminata Sow Fall (Sénégal, La Grève des bàttu, 1979), Henri Lopes (République du Congo, Le Pleurer-rire, 1982). Q1 s'appuie sur le titre original vérifié, le titre français n'ayant pu être confirmé; Q4 précise « République du Congo » pour lever la confusion avec la RDC.",
+    "R17": "Capitales du Caucase et d'Asie centrale, quatre réponses distinctes: Erevan, Tbilissi, Achgabat et, pour Q4, l'Azerbaïdjan (relation inversée, « pays dont Bakou est la capitale »). L'ancienne Q4 répétait Q3 dans le même match."
+  },
+  "identification": "Maurice Yaméogo: 40 points né en 1921 à Koudougou, famille paysanne mossi, sœur jumelle; 30 points employé de l'administration coloniale puis dirigeant syndical chrétien, élu à l'assemblée territoriale en 1946; 20 points premier président de la Haute-Volta, en fonction à l'indépendance (5 août 1960), départ en janvier 1966 après une grève générale; 10 points prénom Maurice. L'énoncé d'origine (« né en 1898 à Bwaké », « instituteur ») n'était pas confirmé par les sources (31 décembre 1921, Koudougou) et a été réécrit. Quatre preuves 40/30/20/10.",
+  "oral_reading": "RELECTURE_INTELLECTUELLE_TERMINEE",
+  "arbitration_simulation": "96 énoncés, réponses, variantes et décisions relus. Points examinés pour réponses concurrentes: Stade des Martyrs (ancien nom Stade Kamanyola, inauguration en 1994, jour variable selon les sources), aéroport de N'Djili (orientation « est » ou « sud-est » selon les sources, retirée de l'énoncé), Koffi Olomidé (« Mopao Mokonzi » est l'un de ses surnoms), Haram al-Sharif (nom musulman de l'esplanade des Mosquées; Mont du Temple est le nom juif), condensation (« liquéfaction » dans les programmes scolaires français pour gaz → liquide; l'énoncé est précisé par l'exemple de la buée), Buchi Emecheta (titre français non confirmé), Henri Lopes (République du Congo), Cabral (PAIGC cofondé), Hadès (Pluton est le nom romain). Lecture intellectuelle uniquement, sans répétition physique avec élèves.",
+  "status": "CONTROLE_EDITORIAL_TERMINE"
+}

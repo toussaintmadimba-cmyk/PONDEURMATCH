@@ -1,0 +1,276 @@
+{
+  "match": 10,
+  "replaced_question_count": 18,
+  "items": [
+    {
+      "id": "M10-R01-Q01",
+      "before": {
+        "question": "Au 7 octobre 2026, quelle ville est la capitale administrative de l'Eswatini ?",
+        "answer": "Mbabane",
+        "fact_id": "eswatini-mbabane"
+      },
+      "after": {
+        "question": "Au 20 décembre 2026, quelle ville est la capitale administrative de l'Eswatini ?",
+        "answer": "Mbabane",
+        "fact_id": "eswatini-mbabane"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Date de consultation alignée sur la vérification du 20 décembre 2026."
+    },
+    {
+      "id": "M10-R01-Q02",
+      "before": {
+        "question": "Au 7 octobre 2026, quelle monnaie a cours légal au Ghana ?",
+        "answer": "Cedi",
+        "fact_id": "ghana-cedi-currency"
+      },
+      "after": {
+        "question": "Au 20 décembre 2026, quelle monnaie a cours légal au Ghana ?",
+        "answer": "Cedi",
+        "fact_id": "ghana-cedi-currency"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Date de consultation alignée sur la vérification du 20 décembre 2026."
+    },
+    {
+      "id": "M10-R02-Q01",
+      "before": {
+        "question": "Au 7 octobre 2026, quelle est la capitale du Timor oriental ?",
+        "answer": "Dili",
+        "fact_id": "timor-leste-capital"
+      },
+      "after": {
+        "question": "Au 20 décembre 2026, quelle est la capitale du Timor oriental ?",
+        "answer": "Dili",
+        "fact_id": "timor-leste-capital"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Date de consultation alignée sur la vérification du 20 décembre 2026."
+    },
+    {
+      "id": "M10-R02-Q02",
+      "before": {
+        "question": "Au 7 octobre 2026, quelle est la capitale du Tadjikistan ?",
+        "answer": "Douchanbé",
+        "fact_id": "tajikistan-capital"
+      },
+      "after": {
+        "question": "Au 20 décembre 2026, quelle est la capitale du Tadjikistan ?",
+        "answer": "Douchanbé",
+        "fact_id": "tajikistan-capital"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Date de consultation alignée sur la vérification du 20 décembre 2026."
+    },
+    {
+      "id": "M10-R03-Q05",
+      "before": {
+        "question": "Quel sport de raquette se pratique dans un court fermé entouré de murs ?",
+        "answer": "Squash",
+        "fact_id": "squash-walled-court"
+      },
+      "after": {
+        "question": "Quel sport de raquette, né vers 1830 à l'école de Harrow en Angleterre, se joue avec une petite balle de caoutchouc creuse dans un court à quatre murs ?",
+        "answer": "Squash",
+        "fact_id": "squash-walled-court"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "La formulation initiale (« court fermé entouré de murs ») convenait aussi au racquetball et à d'autres sports; l'origine à Harrow et la balle creuse lèvent l'ambiguïté."
+    },
+    {
+      "id": "M10-R04-Q04",
+      "before": {
+        "question": "Quel instrument à vent en bois utilise une anche double ?",
+        "answer": "Hautbois",
+        "fact_id": "oboe-double-reed"
+      },
+      "after": {
+        "question": "Quel instrument à vent de la famille des bois, à anche double et à perce conique, donne traditionnellement le la d'accord à l'orchestre ?",
+        "answer": "Hautbois",
+        "fact_id": "oboe-double-reed"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "« Anche double » convenait aussi au basson et au cor anglais; la perce conique et le la d'accord désignent le hautbois seul."
+    },
+    {
+      "id": "M10-R06-Q02",
+      "before": {
+        "question": "Quel parti fonda-t-il en 1956 ?",
+        "answer": "PAIGC",
+        "fact_id": "cabral-paigc"
+      },
+      "after": {
+        "question": "Quel parti cofonda-t-il en 1956 ?",
+        "answer": "PAIGC",
+        "fact_id": "cabral-paigc"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Cabral a fondé le PAIGC avec cinq autres militants (dont son demi-frère Luís); « fonda » seul est trop exclusif."
+    },
+    {
+      "id": "M10-R08-Q04",
+      "before": {
+        "question": "Quelle unité du Système international mesure la puissance ?",
+        "answer": "Watt",
+        "fact_id": "si-power-watt"
+      },
+      "after": {
+        "question": "Quelle unité du Système international mesure la température thermodynamique ?",
+        "answer": "Kelvin",
+        "fact_id": "unite-si-temperature-kelvin"
+      },
+      "decision": "QUESTION_ET_REPONSE_REFORMULEES",
+      "justification": "Chevauchement interne : l'ancienne réponse « Watt » (unité de puissance) recoupait la réponse « James Watt » de Q2 de la même rubrique; remplacement par un fait distinct (le kelvin) non posé au niveau 1."
+    },
+    {
+      "id": "M10-R08-Q05",
+      "before": {
+        "question": "Combien d'éléments chimiques sont officiellement reconnus dans le tableau périodique en 2026 ?",
+        "answer": "118",
+        "fact_id": "periodic-table-118"
+      },
+      "after": {
+        "question": "Au 20 décembre 2026, combien d'éléments chimiques sont officiellement reconnus dans le tableau périodique ?",
+        "answer": "118",
+        "fact_id": "periodic-table-118"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Date de consultation alignée sur la vérification du 20 décembre 2026; la tournure « en 2026 » est remplacée par une date explicite."
+    },
+    {
+      "id": "M10-R11-Q10",
+      "before": {
+        "question": "Quel organe filtre le sang et participe à la formation de l'urine ?",
+        "answer": "Reins",
+        "fact_id": "kidneys-form-urine"
+      },
+      "after": {
+        "question": "Quel organe digestif en forme de poche, relié à l'œsophage, reçoit les aliments et sécrète le suc gastrique ?",
+        "answer": "Estomac",
+        "fact_id": "organe-digestif-estomac"
+      },
+      "decision": "QUESTION_ET_REPONSE_REFORMULEES",
+      "justification": "Quasi-doublon fermé par remplacement : l'ancienne question « Quel organe filtre le sang et participe à la formation de l'urine ? » (réponse Reins) répétait M06-R11-Q10 (Rein) avec le même fait; remplacement par un fait non posé au niveau 1 (l'estomac)."
+    },
+    {
+      "id": "M10-R12-Q04",
+      "before": {
+        "question": "Quel est le principal aéroport international situé à l'est de Kinshasa ?",
+        "answer": "Aéroport de N'Djili",
+        "fact_id": "kinshasa-ndjili-airport"
+      },
+      "after": {
+        "question": "Quel est le principal aéroport international de Kinshasa ?",
+        "answer": "Aéroport de N'Djili",
+        "fact_id": "kinshasa-ndjili-airport"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Précision d'orientation retirée : les sources divergent entre « à l'est » et « au sud-est » de la ville; l'énoncé est simplifié sans changer le fait testé (aéroport de N'Djili)."
+    },
+    {
+      "id": "M10-R13-Q05",
+      "before": {
+        "question": "Comment appelle-t-on un poème de quatorze vers ?",
+        "answer": "Sonnet",
+        "fact_id": "sonnet-definition-14"
+      },
+      "after": {
+        "question": "Comment appelle-t-on une strophe de quatre vers ?",
+        "answer": "Quatrain",
+        "fact_id": "strophe-quatre-vers-quatrain"
+      },
+      "decision": "QUESTION_ET_REPONSE_REFORMULEES",
+      "justification": "Quasi-doublon fermé par remplacement : l'ancienne question « Comment appelle-t-on un poème de quatorze vers ? » (réponse Sonnet) répétait M07-R13-Q05 avec le même fait; remplacement par un fait non posé au niveau 1 (le quatrain)."
+    },
+    {
+      "id": "M10-R15-Q01",
+      "before": {
+        "question": "Quelle écrivaine nigériane est l'auteure de Les Enfants sont une bénédiction, traduit de The Joys of Motherhood ?",
+        "answer": "Buchi Emecheta",
+        "fact_id": "buche-emecheta-joys-motherhood"
+      },
+      "after": {
+        "question": "Quelle écrivaine nigériane est l'auteure du roman The Joys of Motherhood, publié en 1979 ?",
+        "answer": "Buchi Emecheta",
+        "fact_id": "buche-emecheta-joys-motherhood"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Le titre français « Les Enfants sont une bénédiction » n'a pu être confirmé par aucune source consultée; l'énoncé s'appuie désormais sur le titre original vérifié (The Joys of Motherhood, 1979)."
+    },
+    {
+      "id": "M10-R15-Q04",
+      "before": {
+        "question": "Quel écrivain congolais est l'auteur de Le Pleurer-rire ?",
+        "answer": "Henri Lopes",
+        "fact_id": "henri-lopes-pleurer-rire"
+      },
+      "after": {
+        "question": "Quel écrivain de la République du Congo est l'auteur du roman Le Pleurer-rire, publié en 1982 ?",
+        "answer": "Henri Lopes",
+        "fact_id": "henri-lopes-pleurer-rire"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Précision de nationalité : Henri Lopes est de la République du Congo (Brazzaville), pas de la RDC; l'adjectif « congolais » seul prêtait à confusion dans une rubrique à contexte RDC."
+    },
+    {
+      "id": "M10-R17-Q04",
+      "before": {
+        "question": "Quelle est la capitale du Turkménistan, en Asie centrale ?",
+        "answer": "Achgabat",
+        "fact_id": "turkmenistan-capital-ashgabat"
+      },
+      "after": {
+        "question": "Quel pays du Caucase a Bakou pour capitale ?",
+        "answer": "Azerbaïdjan",
+        "fact_id": "pays-capitale-bakou-azerbaidjan"
+      },
+      "decision": "QUESTION_ET_REPONSE_REFORMULEES",
+      "justification": "Q4 répétait Q3 (capitale du Turkménistan, Achgabat) dans le même match, ce qui est interdit; remplacée par la relation inversée « pays dont Bakou est la capitale ». La relation directe (capitale de l'Azerbaïdjan → Bakou) figure dans M09 : l'énoncé n'est donc pas identique et l'inversion est tolérée par décision du 2026-12-19."
+    },
+    {
+      "id": "M10-R19-Q01",
+      "before": {
+        "question": "40 points : Je suis né en 1898 à Bwaké, en Haute-Volta. 30 points : Instituteur puis responsable politique, je joue un rôle majeur dans la vie de mon territoire. 20 points : Je deviens le premier président de la Haute-Volta indépendante en 1960. 10 points : Mon prénom est Maurice. Qui suis-je ?",
+        "answer": "Maurice Yaméogo",
+        "fact_id": "maurice-yameogo-identification"
+      },
+      "after": {
+        "question": "40 points : Je suis né en 1921 à Koudougou, dans une famille paysanne mossi, avec une sœur jumelle. 30 points : Employé de l'administration coloniale française puis dirigeant syndical chrétien, je suis élu à l'assemblée territoriale en 1946. 20 points : Je suis le premier président de la Haute-Volta, en fonction à l'indépendance, le 5 août 1960, et je quitte le pouvoir en janvier 1966 après une grève générale. 10 points : Mon prénom est Maurice. Qui suis-je ?",
+        "answer": "Maurice Yaméogo",
+        "fact_id": "maurice-yameogo-identification"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Exactitude : l'énoncé d'origine donnait « né en 1898 à Bwaké » (lieu et date non confirmés par les sources, qui donnent le 31 décembre 1921 à Koudougou) et « instituteur » (les sources parlent d'employé de l'administration coloniale). Les quatre indices sont réécrits à partir des seules informations vérifiées; la progression 40-30-20-10 est conservée."
+    },
+    {
+      "id": "M10-R20-Q06",
+      "before": {
+        "question": "Quel volcan sicilien est l'un des plus actifs d'Europe ?",
+        "answer": "Etna",
+        "fact_id": "etna-sicily-m10"
+      },
+      "after": {
+        "question": "Quelle île volcanique des îles Éoliennes, au nord de la Sicile, est surnommée le « phare de la Méditerranée » en raison de ses éruptions quasi continues ?",
+        "answer": "Stromboli",
+        "fact_id": "volcan-eoliennes-stromboli"
+      },
+      "decision": "QUESTION_ET_REPONSE_REFORMULEES",
+      "justification": "Quasi-doublon fermé par remplacement : l'ancienne question « Quel volcan sicilien est l'un des plus actifs d'Europe ? » (réponse Etna) répétait M06-R20-Q06 avec le même fait; remplacement par un fait non posé au niveau 1 (Stromboli)."
+    },
+    {
+      "id": "M10-R20-Q10",
+      "before": {
+        "question": "Comment appelle-t-on le passage de l'état gazeux à l'état liquide ?",
+        "answer": "Condensation",
+        "fact_id": "condensation-definition"
+      },
+      "after": {
+        "question": "Comment appelle-t-on le phénomène par lequel la vapeur d'eau de l'air se transforme en gouttelettes liquides sur une vitre froide, formant de la buée ?",
+        "answer": "Condensation",
+        "fact_id": "condensation-definition"
+      },
+      "decision": "QUESTION_REFORMULEE_MEME_REPONSE",
+      "justification": "Ambiguïté de vocabulaire : selon les programmes scolaires français, le passage gaz → liquide se nomme « liquéfaction » et « condensation » désigne le passage gaz → solide, alors que l'usage courant et l'OQLF emploient condensation pour gaz → liquide. L'énoncé est précisé par l'exemple de la buée sur une vitre, que la réponse Condensation désigne sans ambiguïté."
+    }
+  ]
+}
