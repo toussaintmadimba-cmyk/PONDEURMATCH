@@ -12,7 +12,7 @@ Acquis conservés : matchs 01–06, 576 fiches et douze PDF contrôlés; audit g
 - [x] Étape 6 : match 09 terminé; attendre l’accord avant le match 10.
 - [x] Étape 7 : match 10 terminé; attendre l’accord avant l’étape 8.
 - [x] Étape 8 : audit transversal des 960 questions contre les 30 matchs terminé; attendre l’accord avant l’étape 9.
-- [ ] Étape 9 : génération et inspection des 21 PDF officiels.
+- [x] Étape 9 : 21 PDF officiels générés et inspectés; attendre l’accord avant l’étape 10.
 - [ ] Étape 10 : contrôles finaux, décision de certification et PR prête à examiner; aucune fusion vers main.
 
 ## Validations de l’étape 1
@@ -121,3 +121,13 @@ Ne pas lancer l’étape 8 (audit transversal des 960 questions) sans un nouvel 
 - [x] Enregistrement GitHub vérifié sur qc/niveau-1-certification (commit 4d17c47).
 
 Ne pas lancer l’étape 9 (21 PDF officiels) sans un nouvel accord après clôture de cette étape.
+
+## Validations de l’étape 9
+
+- [x] Accord utilisateur (« LANCES L ETAPE 9 »).
+- [x] 20 PDF de matchs régénérés avec --official, texte extrait contrôlé, pages inspectées (voir PDF_OFFICIELS.md).
+- [x] 21e PDF : sommaire du niveau 1 (contenu choisi faute de définition dans le suivi).
+- [x] Tests exécutés le 20 décembre 2026 : intégrité 193/193; strict 274/274.
+- [ ] Enregistrement GitHub vérifié sur qc/niveau-1-certification.
+
+Ne pas lancer l’étape 10 (contrôles finaux, décision de certification, PR) sans un nouvel accord après clôture de cette étape.

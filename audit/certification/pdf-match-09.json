@@ -1,20 +1,21 @@
 {
   "match": 9,
-  "reviewed_at": "2026-12-19",
+  "reviewed_at": "2026-12-20",
   "questionnaire_sha256": "cc80b7ed338acf7515d18d67ceba919f304497678ea9232144071d3fcedc4727",
   "visual_review": "AUCUN_DEFAUT_DE_MISE_EN_PAGE",
-  "method": "Les 37 pages ont été rendues en PNG puis inspectées sur planche de contact (zones de texte, 96 questions par édition, absence de corrigé côté lecteur, 96 identifiants côté arbitrage). Inspection à basse résolution : texte tronqué ou chevauchant non observé.",
+  "edition": "OFFICIELLE",
+  "method": "Édition officielle générée le 20 décembre 2026 (étape 9) avec --official. Pages rendues en PNG et inspectées sur planche de contact (zones de texte, 96 questions par édition, absence de corrigé côté lecteur, 96 identifiants côté arbitrage, mention « Édition officielle »). Contrôle automatique du texte extrait de chaque PDF. Inspection à basse résolution : texte tronqué ou chevauchant non observé.",
   "files": [
     {
       "file": "output/pdf/match-09-lecteur.pdf",
-      "sha256": "39ad4036beb71d8646e6f8b52806f008fa6bc98b7145632e9afef3187531681d",
+      "sha256": "ab9c1ff406193e19bd65543a974581135c688ebd460f66006f689e4a5f707bc0",
       "pages": 5,
       "question_count": 96,
       "answer_count": 0
     },
     {
       "file": "output/pdf/match-09-arbitrage.pdf",
-      "sha256": "f2f0f57705bb9726a275a097a12458d8938ee2dea1f9c8813586350d9102c7ed",
+      "sha256": "3d162b265b3b251b455376c34cbba6c338ac5d110a212d9d686946d9b5d200f4",
       "pages": 32,
       "question_count": 96,
       "answer_count": 96

@@ -1,22 +1,24 @@
 {
   "match": 2,
+  "reviewed_at": "2026-12-20",
+  "questionnaire_sha256": "2e91b0b44fc24589b2ed58b9b5113e68d7c8ca727ebb59a2408a35d414109135",
+  "visual_review": "AUCUN_DEFAUT_DE_MISE_EN_PAGE",
+  "edition": "OFFICIELLE",
+  "method": "Édition officielle générée le 20 décembre 2026 (étape 9) avec --official. Pages rendues en PNG et inspectées sur planche de contact (zones de texte, 96 questions par édition, absence de corrigé côté lecteur, 96 identifiants côté arbitrage, mention « Édition officielle »). Contrôle automatique du texte extrait de chaque PDF. Inspection à basse résolution : texte tronqué ou chevauchant non observé.",
   "files": [
     {
       "file": "output/pdf/match-02-lecteur.pdf",
-      "sha256": "fd471218251ce6d07120702384a526eda732567b69edbeec0d4eeee741cfde2f",
+      "sha256": "714c6d5021dc8144eff97352cc8f891ea6543e7f309710803ede22eba858f666",
       "pages": 6,
-      "questions": 96
+      "question_count": 96,
+      "answer_count": 0
     },
     {
       "file": "output/pdf/match-02-arbitrage.pdf",
-      "sha256": "2176c276c19370e000e4d2da0357587237ae700f00124658fc90445c439e3525",
+      "sha256": "72543a1a26f817d21fd288443efabe2c3fb3b9c1c8a8664df56c8edb494c96aa",
       "pages": 22,
-      "questions": 96
+      "question_count": 96,
+      "answer_count": 96
     }
-  ],
-  "questionnaire_sha256": "2e91b0b44fc24589b2ed58b9b5113e68d7c8ca727ebb59a2408a35d414109135",
-  "visual_review": "AUCUN_DEFAUT_DE_MISE_EN_PAGE",
-  "method": "Toutes les pages rendues à 72 dpi et examinées en planches ; contrôle du contenu textuel et des 96 identifiants.",
-  "reviewed_at": "2026-10-11",
-  "edition_status": "CONTROLEE_REVUE_GLOBALE_EN_COURS"
+  ]
 }

@@ -72,3 +72,5 @@ Branche qc/niveau-1-certification, PR #1 en brouillon. Ne pas fusionner vers mai
 2026-12-20 : match 10 terminé (96 VALIDE_FINAL, 68 noms propres, 18 reformulations ou remplacements, 3 paires ouvertes vers M22/M24/M26). Attente de l'accord avant l'étape 8.
 
 2026-12-20 : étape 8 terminée (audit transversal, strict 274/274, 6 répétitions identiques autorisées). Attente de l'accord avant l'étape 9.
+
+2026-12-20 : étape 9 terminée (20 PDF officiels + sommaire, strict 274/274). Attente de l'accord avant l'étape 10.
