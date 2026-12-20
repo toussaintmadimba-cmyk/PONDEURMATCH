@@ -118,6 +118,6 @@ Ne pas lancer l’étape 8 (audit transversal des 960 questions) sans un nouvel 
 - [x] 3 942 paires candidates décidées : 3 936 faits distincts, 6 répétitions identiques autorisées, aucune ouverte (voir AUDIT_TRANSVERSAL.md).
 - [x] Six quasi-doublons vers les niveaux 2 et 3 résolus par énoncé strictement identique.
 - [x] Tests exécutés le 20 décembre 2026 : intégrité 193/193; strict 274/274.
-- [ ] Enregistrement GitHub vérifié sur qc/niveau-1-certification.
+- [x] Enregistrement GitHub vérifié sur qc/niveau-1-certification (commit 4d17c47).
 
 Ne pas lancer l’étape 9 (21 PDF officiels) sans un nouvel accord après clôture de cette étape.
