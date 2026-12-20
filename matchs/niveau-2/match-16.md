@@ -424,7 +424,7 @@
 
 **R.** Bâtons de Napier
 
-**Q6.** Quelle ville indienne abrite le fort rouge et la tombe de Humayun ?
+**Q6.** Quelle ville indienne abrite le Fort Rouge, ancien palais-fort de la capitale moghole Shahjahanabad ?
 
 **R.** Delhi
 

@@ -38,7 +38,7 @@
 
 **R.** Javier Sotomayor
 
-**Q4.** Au curling classique à quatre joueurs, combien de pierres chaque équipe lance-t-elle pendant une manche ?
+**Q4.** Combien de pierres chaque équipe lance-t-elle au total dans une manche classique de curling ?
 
 **R.** 8
 

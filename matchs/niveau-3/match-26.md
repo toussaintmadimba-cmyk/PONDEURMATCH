@@ -12,7 +12,7 @@
 
 **R.** Doha
 
-**Q2.** Au 11 octobre 2026, quelle monnaie est utilisée au Ghana ?
+**Q2.** Au 20 décembre 2026, quelle monnaie a cours légal au Ghana ?
 
 **R.** Cedi
 

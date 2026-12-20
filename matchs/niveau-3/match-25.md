@@ -42,7 +42,7 @@
 
 **R.** 3
 
-**Q5.** Au water-polo, combien de joueurs d'une même équipe sont normalement dans l'eau, gardien compris ?
+**Q5.** Combien de joueurs une équipe de water-polo aligne-t-elle dans l’eau en même temps, gardien compris ?
 
 **R.** 7
 

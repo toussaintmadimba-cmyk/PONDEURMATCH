@@ -378,7 +378,7 @@
 
 **R.** Éris
 
-**Q3.** Quel dieu nordique brandit le marteau Mjöllnir contre les géants ?
+**Q3.** Dans la mythologie nordique, quel dieu manie le marteau Mjöllnir ?
 
 **R.** Thor
 

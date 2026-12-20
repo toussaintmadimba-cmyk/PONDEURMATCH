@@ -6,7 +6,7 @@
 
 ## 1. MANCHETTE A — ÉQUIPE A
 
-**Q1.** Au 11 octobre 2026, quelle ville est la capitale du Timor-Leste, État indépendant depuis 2002 ?
+**Q1.** Au 20 décembre 2026, quelle est la capitale du Timor oriental ?
 
 **R.** Dili
 
